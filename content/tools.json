@@ -91,5 +91,36 @@
         "de": "Löst den Konflikt mit dem Windows-Zeitdienst, Excel-Export"
       }
     ]
+  },
+  {
+    "name": "Technoscope DNS Sunucusu",
+    "repo": "Technoscope-Tv/dns-sunucusu",
+    "shot_light": "/assets/img/dns-acik.webp",
+    "shot_dark": "/assets/img/dns-koyu.webp",
+    "desc_tr": "Yayın ağında cihazlara IP yerine isim kullandırır (kamera1.yayin) ve NMOS cihazlarının registry'yi DNS-SD ile kendiliğinden bulmasını sağlar.",
+    "desc_en": "Lets devices on the broadcast network use names instead of IP addresses (camera1.yayin) and lets NMOS devices find the registry by themselves via DNS-SD.",
+    "desc_de": "Geräte im Sendenetz nutzen Namen statt IP-Adressen (kamera1.yayin), und NMOS-Geräte finden die Registry selbst per DNS-SD.",
+    "features": [
+      {
+        "tr": "Yerel isim tablosu (A + PTR), CSV / hosts içe-dışa aktarma",
+        "en": "Local name table (A + PTR), CSV / hosts import and export",
+        "de": "Lokale Namenstabelle (A + PTR), CSV-/hosts-Import und -Export"
+      },
+      {
+        "tr": "NMOS IS-04 unicast DNS-SD: PTR, SRV, TXT tek tıkla; öncelikli / yedek registry",
+        "en": "NMOS IS-04 unicast DNS-SD: PTR, SRV, TXT in one click; primary / backup registry",
+        "de": "NMOS IS-04 Unicast-DNS-SD: PTR, SRV, TXT per Klick; primäre / Backup-Registry"
+      },
+      {
+        "tr": "Üst DNS'e iletme ya da kapalı ağ modu (bilinmeyen isme hemen NXDOMAIN)",
+        "en": "Forwarding to an upstream DNS or closed-network mode (instant NXDOMAIN)",
+        "de": "Weiterleitung an Upstream-DNS oder geschlossenes Netz (sofort NXDOMAIN)"
+      },
+      {
+        "tr": "Canlı sorgu kaydı; 53 numaralı portu tutan programı gösterir",
+        "en": "Live query log; names the program holding port 53",
+        "de": "Live-Abfrageprotokoll; zeigt, welches Programm Port 53 belegt"
+      }
+    ]
   }
 ]
