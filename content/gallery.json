@@ -64,14 +64,6 @@
     "multiviewer": "none"
   },
   {
-    "image": "/photos/reji/16.webp",
-    "category": "reji",
-    "caption_tr": "Yayın merkezi taşıma projesi",
-    "caption_en": "Broadcast centre relocation",
-    "caption_de": "Umzug eines Sendezentrums",
-    "multiviewer": "none"
-  },
-  {
     "image": "/photos/reji/18.webp",
     "category": "reji",
     "caption_tr": "Görüntü mikseri masası",
@@ -202,14 +194,6 @@
   {
     "image": "/photos/ob/04.webp",
     "category": "egitim",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/saha/32.webp",
-    "category": "saha",
     "caption_tr": "",
     "caption_en": "",
     "caption_de": "",
