@@ -1,0 +1,34 @@
+[
+  {
+    "title_tr": "İnternet Nasıl Çalışır?",
+    "desc_tr": "IP adresi, NAT, IPv6, CGNAT: kısa ve sade bölümler.",
+    "title_en": "How the Internet works",
+    "desc_en": "IP addresses, NAT, IPv6, CGNAT in short, plain episodes.",
+    "title_de": "Wie das Internet funktioniert",
+    "desc_de": "IP-Adressen, NAT, IPv6, CGNAT in kurzen, klaren Folgen."
+  },
+  {
+    "title_tr": "Futbolda Teknoloji",
+    "desc_tr": "VAR, ofsayt animasyonları, gol çizgisi, örümcek kamera.",
+    "title_en": "Technology in football",
+    "desc_en": "VAR, offside animations, goal-line technology, spidercam.",
+    "title_de": "Technik im Fußball",
+    "desc_de": "VAR, Abseits-Animationen, Torlinientechnik, Spidercam."
+  },
+  {
+    "title_tr": "Dante ve IP ses",
+    "desc_tr": "IP temellerinden Dante ağına, uygulamalı anlatım.",
+    "title_en": "Dante and IP audio",
+    "desc_en": "From IP basics to a Dante network, hands-on.",
+    "title_de": "Dante und IP-Audio",
+    "desc_de": "Von IP-Grundlagen zum Dante-Netz, praxisnah."
+  },
+  {
+    "title_tr": "vMix A'dan Z'ye",
+    "desc_tr": "Ayarlardan SRT ve NDI'ya kadar canlı yayın eğitimi.",
+    "title_en": "vMix from A to Z",
+    "desc_en": "Live production training from settings to SRT and NDI.",
+    "title_de": "vMix von A bis Z",
+    "desc_de": "Live-Produktion von den Einstellungen bis SRT und NDI."
+  }
+]

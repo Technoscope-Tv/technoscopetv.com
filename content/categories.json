@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ob",
+    "tr": "Yayın araçları",
+    "en": "Broadcast vehicles",
+    "de": "Übertragungswagen"
+  },
+  {
+    "id": "reji",
+    "tr": "Reji ve stüdyo",
+    "en": "Control rooms & studios",
+    "de": "Regie & Studio"
+  },
+  {
+    "id": "kablo",
+    "tr": "Kablolama ve entegrasyon",
+    "en": "Cabling & integration",
+    "de": "Verkabelung & Integration"
+  },
+  {
+    "id": "saha",
+    "tr": "Uydu ve saha",
+    "en": "Satellite & field",
+    "de": "Satellit & Feld"
+  },
+  {
+    "id": "egitim",
+    "tr": "Eğitim",
+    "en": "Training",
+    "de": "Schulung"
+  }
+]

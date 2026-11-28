@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>technoscope · Kamil Özgen</title>
+<meta name="description" content="Kamil Özgen'in yayın teknolojisi kanalı: vMix, Dante, canlı yayın, ücretsiz Windows araçları ve yayın mühendisliği deneyimi.">
+<meta property="og:title" content="technoscope · Kamil Özgen">
+<meta property="og:description" content="Yayın teknolojisi, anlaşılır Türkçeyle. vMix, Dante, canlı yayın ve ücretsiz Windows araçları.">
+<meta property="og:image" content="https://technoscopetv.com/assets/img/logo.webp">
+<meta property="og:url" content="https://technoscopetv.com/">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>try{var t=localStorage.getItem('ts-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="/assets/img/logo.webp" alt="">technoscope</a>
+    <div class="links">
+      <a href="#araclar" data-t="nTools">Araçlar</a>
+      <a href="#videolar" data-t="nVideos">Videolar</a>
+      <a href="#projeler" data-t="nProjects">Sahadan</a>
+      <a href="#hakkinda" data-t="nAbout">Hakkımda</a>
+      <a href="#iletisim" data-t="nContact">İletişim</a>
+    </div>
+    <div class="tools" id="langs">
+      <button data-l="tr" aria-pressed="true">TR</button><button data-l="en" aria-pressed="false">EN</button><button data-l="de" aria-pressed="false">DE</button>
+      <button id="theme" aria-label="Tema" title="Tema">☾</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1 data-t="h1">Yayın teknolojisi, anlaşılır Türkçeyle</h1>
+        <p class="lead" data-t="lead"></p>
+      </div>
+      <div class="acts">
+        <a class="btn p" id="ytBtn" href="https://www.youtube.com/@Technoscope_Tv" data-t="watch">YouTube'da izle</a>
+        <a class="btn" href="#araclar" data-t="getTools">Ücretsiz araçlar</a>
+      </div>
+    </div>
+    <div class="mv" id="mv" aria-label="Proje fotoğrafları"></div>
+  </div>
+</header>
+
+<section class="band" id="araclar">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 data-t="toolsH">Ücretsiz araçlar</h2>
+        <p class="lead" data-t="toolsLead"></p>
+      </div>
+    </div>
+    <div class="grid2" id="toolList"></div>
+    <p class="small" data-t="toolsNote"></p>
+  </div>
+</section>
+
+<section class="band alt" id="videolar">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 data-t="vidH">Videolar</h2>
+        <p class="lead" data-t="vidLead"></p>
+      </div>
+      <a class="btn p" id="subBtn" href="https://www.youtube.com/@Technoscope_Tv?sub_confirmation=1" data-t="sub">Kanala abone ol</a>
+    </div>
+    <div class="vid">
+      <div>
+        <div class="frame"><iframe id="player" src="https://www.youtube-nocookie.com/embed/videoseries?list=UUFT0PSUIzKeBP981Xa8xgOg" title="technoscope YouTube" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <ul class="vlist" id="vlist"></ul>
+      </div>
+      <ul class="series" id="series"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="projeler">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 data-t="prH">Sahadan</h2>
+        <p class="lead" data-t="prLead"></p>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section class="band alt" id="hakkinda">
+  <div class="wrap about">
+    <div>
+      <div class="big"><span id="years"></span><small data-t="years">yıl yayın mühendisliği</small></div>
+      <h2 style="margin-top:22px" id="pname">Kamil Özgen</h2>
+      <p class="lead" id="role"></p>
+    </div>
+    <div>
+      <p data-t="ab1"></p>
+      <div class="cols">
+        <div><h3 data-t="fH">Uzmanlık alanları</h3><ul id="expertise"></ul></div>
+        <div><h3 data-t="cH">Çalıştığım ülkeler</h3><div class="countries" id="countries"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="iletisim">
+  <div class="wrap">
+    <div>
+      <h2 data-t="ctH">İletişim</h2>
+      <p class="lead" style="color:#a9bbd4" data-t="ctLead"></p>
+      <div class="mails" id="mails"></div>
+    </div>
+    <div class="soc" id="soc"></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Kamil Özgen · technoscope</span><span>technoscopetv.com</span></div></footer>
+
+<dialog id="dlg"><img id="dimg" alt=""><div class="dlg-bar"><button id="prev" aria-label="Önceki">‹</button><p id="dcap"></p><button id="next" aria-label="Sonraki">›</button><button id="close" aria-label="Kapat">✕</button></div></dialog>
+
+<script src="/assets/js/site.js"></script>
+</body>
+</html>

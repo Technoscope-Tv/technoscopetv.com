@@ -1,0 +1,531 @@
+# Pages CMS ayarları — https://app.pagescms.org
+media:
+- name: photos
+  label: Saha fotoğrafları
+  input: photos
+  output: /photos
+  rename: safe
+  categories:
+  - image
+- name: assets
+  label: Site görselleri
+  input: assets/img
+  output: /assets/img
+  categories:
+  - image
+content:
+- name: gallery
+  label: Sahadan (galeri)
+  type: file
+  path: content/gallery.json
+  format: json
+  list: true
+  view:
+    primary: caption_tr
+  fields:
+  - name: image
+    label: Fotoğraf
+    type: image
+    options:
+      media: photos
+  - name: category
+    label: Kategori
+    type: select
+    options:
+      values:
+      - name: ob
+        label: Yayın araçları
+      - name: reji
+        label: Reji ve stüdyo
+      - name: kablo
+        label: Kablolama ve entegrasyon
+      - name: saha
+        label: Uydu ve saha
+      - name: egitim
+        label: Eğitim
+  - name: caption_tr
+    label: Başlık (Türkçe)
+    type: string
+  - name: caption_en
+    label: Başlık (English)
+    type: string
+  - name: caption_de
+    label: Başlık (Deutsch)
+    type: string
+  - name: multiviewer
+    label: Multiviewer (üst bölüm)
+    type: select
+    options:
+      values:
+      - name: none
+        label: Gösterme
+      - name: pgm
+        label: PGM (kırmızı çerçeve)
+      - name: pvw
+        label: PVW (yeşil çerçeve)
+      - name: tile
+        label: Normal kare
+- name: categories
+  label: Galeri kategorileri
+  type: file
+  path: content/categories.json
+  format: json
+  list: true
+  fields:
+  - name: id
+    label: Kısa ad (küçük harf, boşluksuz)
+    type: string
+  - name: tr
+    label: Türkçe
+    type: string
+  - name: en
+    label: English
+    type: string
+  - name: de
+    label: Deutsch
+    type: string
+- name: profile
+  label: Hakkımda ve iletişim
+  type: file
+  path: content/profile.json
+  format: json
+  fields:
+  - name: name
+    label: Ad
+    type: string
+  - name: years
+    label: Deneyim (yıl)
+    type: number
+  - name: role
+    label: Unvan
+    type: string
+  - name: expertise
+    label: Uzmanlık alanları
+    type: object
+    list: true
+    fields:
+    - name: tr
+      label: Türkçe
+      type: string
+    - name: en
+      label: English
+      type: string
+    - name: de
+      label: Deutsch
+      type: string
+  - name: countries
+    label: Çalıştığım ülkeler
+    type: object
+    list: true
+    fields:
+    - name: tr
+      label: Türkçe
+      type: string
+    - name: en
+      label: English
+      type: string
+    - name: de
+      label: Deutsch
+      type: string
+  - name: email_info
+    label: Genel e-posta
+    type: string
+  - name: email_personal
+    label: Kişisel e-posta
+    type: string
+  - name: youtube
+    label: YouTube adresi
+    type: string
+  - name: youtube_channel_id
+    label: YouTube kanal kimliği (UC...)
+    type: string
+  - name: instagram
+    label: Instagram
+    type: string
+  - name: facebook
+    label: Facebook
+    type: string
+  - name: github
+    label: GitHub
+    type: string
+- name: tools
+  label: Araçlar
+  type: file
+  path: content/tools.json
+  format: json
+  list: true
+  view:
+    primary: name
+  fields:
+  - name: name
+    label: Program adı
+    type: string
+  - name: repo
+    label: GitHub reposu (hesap/repo)
+    type: string
+  - name: shot_light
+    label: Ekran görüntüsü (açık tema)
+    type: image
+    options:
+      media: assets
+  - name: shot_dark
+    label: Ekran görüntüsü (koyu tema)
+    type: image
+    options:
+      media: assets
+  - name: desc_tr
+    label: Açıklama (Türkçe)
+    type: text
+  - name: desc_en
+    label: Açıklama (English)
+    type: text
+  - name: desc_de
+    label: Açıklama (Deutsch)
+    type: text
+  - name: features
+    label: Özellikler
+    type: object
+    list: true
+    fields:
+    - name: tr
+      label: Türkçe
+      type: string
+    - name: en
+      label: English
+      type: string
+    - name: de
+      label: Deutsch
+      type: string
+- name: series
+  label: Video serileri
+  type: file
+  path: content/series.json
+  format: json
+  list: true
+  view:
+    primary: title_tr
+  fields:
+  - name: title_tr
+    label: Seri adı (Türkçe)
+    type: string
+  - name: title_en
+    label: Seri adı (English)
+    type: string
+  - name: title_de
+    label: Seri adı (Deutsch)
+    type: string
+  - name: desc_tr
+    label: Kısa açıklama (Türkçe)
+    type: string
+  - name: desc_en
+    label: Kısa açıklama (English)
+    type: string
+  - name: desc_de
+    label: Kısa açıklama (Deutsch)
+    type: string
+- name: texts_tr
+  label: Site metinleri · Türkçe
+  type: file
+  path: content/i18n/tr.json
+  format: json
+  fields:
+  - name: nTools
+    label: Araçlar
+    type: text
+  - name: nVideos
+    label: Videolar
+    type: text
+  - name: nProjects
+    label: Projeler
+    type: text
+  - name: nAbout
+    label: Hakkımda
+    type: text
+  - name: nContact
+    label: İletişim
+    type: text
+  - name: h1
+    label: Yayın teknolojisi, anlaşılır Türkçeyle
+    type: text
+  - name: lead
+    label: '{years} yıldır canlı yayın araçları, rejiler ve IP ses/görün…'
+    type: text
+  - name: watch
+    label: YouTube'da izle
+    type: text
+  - name: getTools
+    label: Ücretsiz araçlar
+    type: text
+  - name: toolsH
+    label: Ücretsiz araçlar
+    type: text
+  - name: toolsLead
+    label: Sahada her gün işime yarayan iki küçük Windows programı. Kur…
+    type: text
+  - name: dl
+    label: İndir
+    type: text
+  - name: src
+    label: Kaynak kodu
+    type: text
+  - name: toolsNote
+    label: Windows 10 ve 11 · ücretsiz ve açık kaynak (MIT) · Program i…
+    type: text
+  - name: vidH
+    label: Videolar
+    type: text
+  - name: vidLead
+    label: Kanalın son videoları. Yeni video yüklendikçe burası kendili…
+    type: text
+  - name: sub
+    label: Kanala abone ol
+    type: text
+  - name: prH
+    label: Sahadan
+    type: text
+  - name: prLead
+    label: Yıllar içinde kurulumunda çalıştığım canlı yayın araçları, r…
+    type: text
+  - name: years
+    label: yıl yayın mühendisliği
+    type: text
+  - name: ab1
+    label: Kariyerim boyunca canlı yayın araçlarının tasarımından TV ka…
+    type: text
+  - name: fH
+    label: Uzmanlık alanları
+    type: text
+  - name: cH
+    label: Çalıştığım ülkeler
+    type: text
+  - name: ctH
+    label: İletişim
+    type: text
+  - name: ctLead
+    label: Soru, öneri ya da iş birliği için yazabilirsin.
+    type: text
+  - name: write
+    label: Mail gönder
+    type: text
+  - name: copy
+    label: Adresi kopyala
+    type: text
+  - name: copied
+    label: Kopyalandı
+    type: text
+  - name: clockLabel
+    label: YAYIN SAATİ
+    type: text
+  - name: latest
+    label: Son videolar
+    type: text
+  - name: kamilMail
+    label: Kişisel
+    type: text
+  - name: infoMail
+    label: Genel
+    type: text
+- name: texts_en
+  label: Site metinleri · English
+  type: file
+  path: content/i18n/en.json
+  format: json
+  fields:
+  - name: nTools
+    label: Araçlar
+    type: text
+  - name: nVideos
+    label: Videolar
+    type: text
+  - name: nProjects
+    label: Projeler
+    type: text
+  - name: nAbout
+    label: Hakkımda
+    type: text
+  - name: nContact
+    label: İletişim
+    type: text
+  - name: h1
+    label: Yayın teknolojisi, anlaşılır Türkçeyle
+    type: text
+  - name: lead
+    label: '{years} yıldır canlı yayın araçları, rejiler ve IP ses/görün…'
+    type: text
+  - name: watch
+    label: YouTube'da izle
+    type: text
+  - name: getTools
+    label: Ücretsiz araçlar
+    type: text
+  - name: toolsH
+    label: Ücretsiz araçlar
+    type: text
+  - name: toolsLead
+    label: Sahada her gün işime yarayan iki küçük Windows programı. Kur…
+    type: text
+  - name: dl
+    label: İndir
+    type: text
+  - name: src
+    label: Kaynak kodu
+    type: text
+  - name: toolsNote
+    label: Windows 10 ve 11 · ücretsiz ve açık kaynak (MIT) · Program i…
+    type: text
+  - name: vidH
+    label: Videolar
+    type: text
+  - name: vidLead
+    label: Kanalın son videoları. Yeni video yüklendikçe burası kendili…
+    type: text
+  - name: sub
+    label: Kanala abone ol
+    type: text
+  - name: prH
+    label: Sahadan
+    type: text
+  - name: prLead
+    label: Yıllar içinde kurulumunda çalıştığım canlı yayın araçları, r…
+    type: text
+  - name: years
+    label: yıl yayın mühendisliği
+    type: text
+  - name: ab1
+    label: Kariyerim boyunca canlı yayın araçlarının tasarımından TV ka…
+    type: text
+  - name: fH
+    label: Uzmanlık alanları
+    type: text
+  - name: cH
+    label: Çalıştığım ülkeler
+    type: text
+  - name: ctH
+    label: İletişim
+    type: text
+  - name: ctLead
+    label: Soru, öneri ya da iş birliği için yazabilirsin.
+    type: text
+  - name: write
+    label: Mail gönder
+    type: text
+  - name: copy
+    label: Adresi kopyala
+    type: text
+  - name: copied
+    label: Kopyalandı
+    type: text
+  - name: clockLabel
+    label: YAYIN SAATİ
+    type: text
+  - name: latest
+    label: Son videolar
+    type: text
+  - name: kamilMail
+    label: Kişisel
+    type: text
+  - name: infoMail
+    label: Genel
+    type: text
+- name: texts_de
+  label: Site metinleri · Deutsch
+  type: file
+  path: content/i18n/de.json
+  format: json
+  fields:
+  - name: nTools
+    label: Araçlar
+    type: text
+  - name: nVideos
+    label: Videolar
+    type: text
+  - name: nProjects
+    label: Projeler
+    type: text
+  - name: nAbout
+    label: Hakkımda
+    type: text
+  - name: nContact
+    label: İletişim
+    type: text
+  - name: h1
+    label: Yayın teknolojisi, anlaşılır Türkçeyle
+    type: text
+  - name: lead
+    label: '{years} yıldır canlı yayın araçları, rejiler ve IP ses/görün…'
+    type: text
+  - name: watch
+    label: YouTube'da izle
+    type: text
+  - name: getTools
+    label: Ücretsiz araçlar
+    type: text
+  - name: toolsH
+    label: Ücretsiz araçlar
+    type: text
+  - name: toolsLead
+    label: Sahada her gün işime yarayan iki küçük Windows programı. Kur…
+    type: text
+  - name: dl
+    label: İndir
+    type: text
+  - name: src
+    label: Kaynak kodu
+    type: text
+  - name: toolsNote
+    label: Windows 10 ve 11 · ücretsiz ve açık kaynak (MIT) · Program i…
+    type: text
+  - name: vidH
+    label: Videolar
+    type: text
+  - name: vidLead
+    label: Kanalın son videoları. Yeni video yüklendikçe burası kendili…
+    type: text
+  - name: sub
+    label: Kanala abone ol
+    type: text
+  - name: prH
+    label: Sahadan
+    type: text
+  - name: prLead
+    label: Yıllar içinde kurulumunda çalıştığım canlı yayın araçları, r…
+    type: text
+  - name: years
+    label: yıl yayın mühendisliği
+    type: text
+  - name: ab1
+    label: Kariyerim boyunca canlı yayın araçlarının tasarımından TV ka…
+    type: text
+  - name: fH
+    label: Uzmanlık alanları
+    type: text
+  - name: cH
+    label: Çalıştığım ülkeler
+    type: text
+  - name: ctH
+    label: İletişim
+    type: text
+  - name: ctLead
+    label: Soru, öneri ya da iş birliği için yazabilirsin.
+    type: text
+  - name: write
+    label: Mail gönder
+    type: text
+  - name: copy
+    label: Adresi kopyala
+    type: text
+  - name: copied
+    label: Kopyalandı
+    type: text
+  - name: clockLabel
+    label: YAYIN SAATİ
+    type: text
+  - name: latest
+    label: Son videolar
+    type: text
+  - name: kamilMail
+    label: Kişisel
+    type: text
+  - name: infoMail
+    label: Genel
+    type: text

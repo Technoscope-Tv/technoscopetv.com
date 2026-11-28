@@ -1,0 +1,134 @@
+/* technoscopetv.com — tüm içerik /content ve /data altındaki JSON dosyalarından okunur. */
+(async () => {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const load = async (p, fb) => { try { const r = await fetch(p, { cache: 'no-cache' }); if (!r.ok) throw 0; return await r.json(); } catch (e) { return fb; } };
+  const url = p => !p ? '' : /^https?:/.test(p) ? p : '/' + String(p).replace(/^\/+/, '');
+  const thumb = p => url(p).replace(/^\/photos\//, '/thumbs/');
+
+  const [i18n_tr, i18n_en, i18n_de, profile, cats, gallery, tools, series, releases, videos] = await Promise.all([
+    load('/content/i18n/tr.json', {}), load('/content/i18n/en.json', {}), load('/content/i18n/de.json', {}),
+    load('/content/profile.json', {}), load('/content/categories.json', []), load('/content/gallery.json', []),
+    load('/content/tools.json', []), load('/content/series.json', []),
+    load('/data/releases.json', {}), load('/data/videos.json', [])
+  ]);
+  const T = { tr: i18n_tr, en: i18n_en, de: i18n_de };
+  let lang = 'tr', cat = 'all', cur = 0, list = [];
+  const t = k => (T[lang][k] ?? T.tr[k] ?? '').replace('{years}', profile.years ?? '');
+  const pick = (o, base) => o[base ? base + '_' + lang : lang] || o[base ? base + '_tr' : 'tr'] || '';
+  const cap = g => pick(g, 'caption');
+  const locale = () => lang === 'en' ? 'en-GB' : lang === 'de' ? 'de-DE' : 'tr-TR';
+
+  /* multiviewer */
+  function renderMV() {
+    const sel = gallery.filter(g => g.multiviewer && g.multiviewer !== 'none');
+    sel.sort((a, b) => ({ pgm: 0, pvw: 1 }[a.multiviewer] ?? 2) - ({ pgm: 0, pvw: 1 }[b.multiviewer] ?? 2));
+    const six = sel.slice(0, 6);
+    const tiles = six.map((g, i) => {
+      const tag = g.multiviewer === 'pgm' ? 'PGM' : g.multiviewer === 'pvw' ? 'PVW' : '';
+      const cls = tag === 'PGM' ? ' t-pgm' : tag === 'PVW' ? ' t-pvw' : '';
+      return `<div class="tile${cls}${i > 3 ? ' hide-s' : ''}"><img src="${esc(thumb(g.image))}" onerror="this.onerror=null;this.src='${esc(url(g.image))}'" alt="${esc(cap(g))}">${tag ? `<span class="tag">${tag}</span>` : ''}<span class="umd">${esc(cap(g))}</span></div>`;
+    });
+    const meters = [78, 64, 88, 70, 92, 60, 82, 74].map((h, i) => `<i style="--h:${h}%;--d:${(i * .17).toFixed(2)}s"></i>`).join('');
+    tiles.splice(Math.min(3, tiles.length), 0, `<div class="tile clock"><b id="clk">--:--:--</b><span id="dat"></span><span class="umd">${esc(t('clockLabel'))}</span></div>`);
+    tiles.push(`<div class="tile"><div class="meters">${meters}</div><span class="umd">AUDIO 1–8</span></div>`);
+    $('mv').innerHTML = tiles.join(''); tick();
+  }
+  function tick() { const d = new Date(), c = $('clk'), dt = $('dat'); if (!c) return; c.textContent = d.toLocaleTimeString('de-DE', { hour12: false }); dt.textContent = d.toLocaleDateString(locale(), { weekday: 'short', day: 'numeric', month: 'short' }); }
+  setInterval(tick, 1000);
+
+  /* tools */
+  function renderTools() {
+    $('toolList').innerHTML = tools.map(a => {
+      const r = releases[a.repo] || {};
+      const dl = r.download || `https://github.com/${a.repo}/releases/latest`;
+      const name = esc(a.name);
+      return `<article class="app">
+        <div><img class="shot l" src="${esc(url(a.shot_light))}" alt="${name}" loading="lazy"><img class="shot d" src="${esc(url(a.shot_dark || a.shot_light))}" alt="${name}" loading="lazy"></div>
+        <div><h3>${name}${r.version ? `<span class="ver">${esc(r.version)}</span>` : ''}</h3>
+          <p>${esc(pick(a, 'desc'))}</p>
+          <ul>${(a.features || []).map(f => `<li>${esc(pick(f))}</li>`).join('')}</ul>
+          <div class="acts"><a class="btn p" href="${esc(dl)}">${esc(t('dl'))}</a><a class="btn" href="https://github.com/${esc(a.repo)}">${esc(t('src'))}</a></div>
+        </div></article>`;
+    }).join('');
+  }
+
+  /* videos */
+  let vidCur = 0;
+  function renderVideos() {
+    $('series').innerHTML = series.map(s => `<li><b>${esc(pick(s, 'title'))}</b><span>${esc(pick(s, 'desc'))}</span></li>`).join('');
+    if (!videos.length) { $('vlist').innerHTML = ''; return; }
+    $('vlist').innerHTML = videos.slice(0, 6).map((v, i) => `<li><button data-v="${i}" aria-current="${i === vidCur}"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><span>${esc(v.title)}</span></button></li>`).join('');
+  }
+  function playVideo(i, autoplay) {
+    const v = videos[i]; if (!v) return; vidCur = i;
+    $('player').src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.id)}${autoplay ? '?autoplay=1' : ''}`;
+    $('player').title = v.title; renderVideos();
+  }
+  $('vlist').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) playVideo(+b.dataset.v, true); });
+
+  /* gallery */
+  function renderChips() {
+    const all = [{ id: 'all', tr: 'Tümü', en: 'All', de: 'Alle' }, ...cats];
+    $('chips').innerHTML = all.filter(c => c.id === 'all' || gallery.some(g => g.category === c.id))
+      .map(c => `<button data-c="${esc(c.id)}" aria-pressed="${c.id === cat}">${esc(pick(c))}</button>`).join('');
+  }
+  function renderGal() {
+    list = gallery.filter(g => g.image && (cat === 'all' || g.category === cat));
+    $('gal').innerHTML = list.map((g, i) => `<figure data-i="${i}"><img src="${esc(thumb(g.image))}" onerror="this.onerror=null;this.src='${esc(url(g.image))}'" alt="${esc(cap(g))}" loading="lazy">${cap(g) ? `<figcaption>${esc(cap(g))}</figcaption>` : ''}</figure>`).join('');
+  }
+  const dlg = $('dlg');
+  function show(i) { cur = (i + list.length) % list.length; const g = list[cur]; $('dimg').src = url(g.image); $('dimg').alt = cap(g); $('dcap').textContent = cap(g); }
+  $('gal').addEventListener('click', e => { const f = e.target.closest('figure'); if (!f) return; show(+f.dataset.i); dlg.showModal ? dlg.showModal() : dlg.setAttribute('open', ''); });
+  $('prev').onclick = () => show(cur - 1); $('next').onclick = () => show(cur + 1); $('close').onclick = () => dlg.close();
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  document.addEventListener('keydown', e => { if (!dlg.open) return; if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+  $('chips').addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (!b) return; cat = b.dataset.c; renderChips(); renderGal(); });
+
+  /* about + contact */
+  function renderAbout() {
+    $('years').textContent = profile.years ?? '';
+    $('pname').textContent = profile.name || 'Kamil Özgen';
+    $('role').textContent = profile.role || '';
+    $('expertise').innerHTML = (profile.expertise || []).map(x => `<li>${esc(pick(x))}</li>`).join('');
+    $('countries').innerHTML = (profile.countries || []).map(c => `<span>${esc(pick(c))}</span>`).join('');
+  }
+  function renderContact() {
+    const rows = [['infoMail', profile.email_info], ['kamilMail', profile.email_personal]].filter(r => r[1]);
+    $('mails').innerHTML = rows.map(([k, m], i) => `<div><small>${esc(t(k))}</small><span class="mail">${esc(m)}</span>
+      <div class="row"><a class="btn${i ? '' : ' p'}" href="mailto:${esc(m)}">${esc(t('write'))}</a><button class="btn" data-copy="${esc(m)}">${esc(t('copy'))}</button></div></div>`).join('');
+    const soc = [['YouTube', profile.youtube], ['Instagram', profile.instagram], ['Facebook', profile.facebook], ['GitHub', profile.github]].filter(s => s[1]);
+    $('soc').innerHTML = soc.map(([n, h]) => `<a class="btn" href="${esc(h)}">${n}</a>`).join('');
+    if (profile.youtube) { $('ytBtn').href = profile.youtube; $('subBtn').href = profile.youtube + '?sub_confirmation=1'; }
+  }
+  $('mails').addEventListener('click', async e => {
+    const b = e.target.closest('[data-copy]'); if (!b) return;
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = t('copied'); } catch (err) { prompt('', b.dataset.copy); }
+    setTimeout(() => b.textContent = t('copy'), 2000);
+  });
+
+  /* language + theme */
+  function setLang(l) {
+    lang = T[l] && Object.keys(T[l]).length ? l : 'tr';
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-t]').forEach(e => { const v = t(e.dataset.t); if (v) e.textContent = v; });
+    document.querySelectorAll('#langs [data-l]').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === lang));
+    renderMV(); renderTools(); renderVideos(); renderChips(); renderGal(); renderAbout(); renderContact();
+    try { localStorage.setItem('ts-lang', lang); } catch (e) { }
+  }
+  $('langs').addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (b) setLang(b.dataset.l); });
+  const root = document.documentElement, tb = $('theme');
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  const syncTheme = () => tb.textContent = isDark() ? '☀' : '☾';
+  tb.onclick = () => { root.dataset.theme = isDark() ? 'light' : 'dark'; syncTheme(); try { localStorage.setItem('ts-theme', root.dataset.theme); } catch (e) { } };
+  syncTheme();
+  $('yr').textContent = new Date().getFullYear();
+
+  let start = 'tr';
+  let saved = null;
+  try { saved = localStorage.getItem('ts-lang'); } catch (e) { }
+  if (saved && T[saved]) start = saved;
+  else { const n = (navigator.language || '').slice(0, 2); if (n === 'de' || n === 'en') start = n; }
+  setLang(start);
+  if (videos.length) playVideo(Math.max(0, videos.findIndex(v => !v.short)), false);
+})();

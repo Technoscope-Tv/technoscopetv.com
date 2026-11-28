@@ -1,0 +1,30 @@
+name: Fotoğrafları işle
+on:
+  push:
+    branches: [main]
+    paths: ["photos/**", "content/gallery.json", "scripts/process_photos.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: content-bot
+  cancel-in-progress: false
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow pillow-heif
+      - run: python scripts/process_photos.py
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "technoscope-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A photos thumbs content/gallery.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Fotoğraflar işlendi (WebP, EXIF silindi, küçük kopyalar)"
+          git pull --rebase
+          git push

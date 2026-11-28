@@ -1,0 +1,106 @@
+{
+  "name": "Kamil Özgen",
+  "years": 33,
+  "role": "Senior Broadcast Engineer · System Design Engineer",
+  "expertise": [
+    {
+      "tr": "OB ve uydu yayın araçları",
+      "en": "OB and satellite vehicles",
+      "de": "Übertragungs- und SNG-Wagen"
+    },
+    {
+      "tr": "Reji ve stüdyo sistemleri",
+      "en": "Control room and studio systems",
+      "de": "Regie- und Studiosysteme"
+    },
+    {
+      "tr": "Dante, AES67, SMPTE ST 2110",
+      "en": "Dante, AES67, SMPTE ST 2110",
+      "de": "Dante, AES67, SMPTE ST 2110"
+    },
+    {
+      "tr": "Sistem entegrasyonu ve kablolama",
+      "en": "System integration and cabling",
+      "de": "Systemintegration und Verkabelung"
+    },
+    {
+      "tr": "vMix ve canlı yayın",
+      "en": "vMix and live production",
+      "de": "vMix und Live-Produktion"
+    }
+  ],
+  "countries": [
+    {
+      "tr": "Türkiye",
+      "en": "Türkiye",
+      "de": "Türkei"
+    },
+    {
+      "tr": "Azerbaycan",
+      "en": "Azerbaijan",
+      "de": "Aserbaidschan"
+    },
+    {
+      "tr": "Türkmenistan",
+      "en": "Turkmenistan",
+      "de": "Turkmenistan"
+    },
+    {
+      "tr": "Kırgızistan",
+      "en": "Kyrgyzstan",
+      "de": "Kirgisistan"
+    },
+    {
+      "tr": "Afganistan",
+      "en": "Afghanistan",
+      "de": "Afghanistan"
+    },
+    {
+      "tr": "Irak",
+      "en": "Iraq",
+      "de": "Irak"
+    },
+    {
+      "tr": "Kuveyt",
+      "en": "Kuwait",
+      "de": "Kuwait"
+    },
+    {
+      "tr": "Bahreyn",
+      "en": "Bahrain",
+      "de": "Bahrain"
+    },
+    {
+      "tr": "BAE",
+      "en": "UAE",
+      "de": "VAE"
+    },
+    {
+      "tr": "Yemen",
+      "en": "Yemen",
+      "de": "Jemen"
+    },
+    {
+      "tr": "Sudan",
+      "en": "Sudan",
+      "de": "Sudan"
+    },
+    {
+      "tr": "Papua Yeni Gine",
+      "en": "Papua New Guinea",
+      "de": "Papua-Neuguinea"
+    },
+    {
+      "tr": "İngiltere",
+      "en": "United Kingdom",
+      "de": "Großbritannien"
+    }
+  ],
+  "email_info": "info@technoscopetv.com",
+  "email_personal": "kamil@technoscopetv.com",
+  "youtube": "https://www.youtube.com/@Technoscope_Tv",
+  "youtube_channel_id": "UCFT0PSUIzKeBP981Xa8xgOg",
+  "instagram": "https://www.instagram.com/technoscope_tv/",
+  "facebook": "https://www.facebook.com/profile.php?id=61595733611951",
+  "github": "https://github.com/Technoscope-Tv"
+}

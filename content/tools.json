@@ -1,0 +1,64 @@
+[
+  {
+    "name": "Technoscope IP Ayarla",
+    "repo": "Technoscope-Tv/ip-ayarla",
+    "shot_light": "/assets/img/ip-acik.webp",
+    "shot_dark": "/assets/img/ip-koyu.webp",
+    "desc_tr": "Ağ kartına tek tıkla statik IP, Dante için 169.254 adresi ya da otomatik IP (DHCP) verir.",
+    "desc_en": "Gives your network card a static IP, a 169.254 address for Dante or automatic IP (DHCP) with one click.",
+    "desc_de": "Gibt der Netzwerkkarte mit einem Klick eine statische IP, eine 169.254-Adresse für Dante oder automatische IP (DHCP).",
+    "features": [
+      {
+        "tr": "Ağı tarayıp ilk boş adresi bulur",
+        "en": "Scans the network and finds the first free address",
+        "de": "Scannt das Netz und findet die erste freie Adresse"
+      },
+      {
+        "tr": "Adresi kimin kullandığını gösterir: cihaz adı ve üretici",
+        "en": "Shows who uses an address: device name and manufacturer",
+        "de": "Zeigt, wer eine Adresse nutzt: Gerätename und Hersteller"
+      },
+      {
+        "tr": "Tarama sonucunu Excel'e aktarır",
+        "en": "Exports the scan to Excel",
+        "de": "Exportiert den Scan nach Excel"
+      },
+      {
+        "tr": "Aynı karta ikinci IP ekler, ayarları hatırlar",
+        "en": "Adds a second IP to the same card and remembers settings",
+        "de": "Zweite IP auf derselben Karte, merkt sich Einstellungen"
+      }
+    ]
+  },
+  {
+    "name": "Technoscope DHCP Sunucusu",
+    "repo": "Technoscope-Tv/dhcp-sunucusu",
+    "shot_light": "/assets/img/dhcp-acik.webp",
+    "shot_dark": "/assets/img/dhcp-koyu.webp",
+    "desc_tr": "Router olmayan izole ağlarda cihazlara otomatik IP dağıtır.",
+    "desc_en": "Hands out IP addresses to devices on isolated networks without a router.",
+    "desc_de": "Vergibt IP-Adressen an Geräte in isolierten Netzen ohne Router.",
+    "features": [
+      {
+        "tr": "Control, Dante Primary, Dante Secondary ve bir serbest ağ, aynı anda",
+        "en": "Control, Dante Primary, Dante Secondary and one free network, at the same time",
+        "de": "Control, Dante Primary, Dante Secondary und ein freies Netz gleichzeitig"
+      },
+      {
+        "tr": "Ağda başka DHCP sunucusu varsa çalışmaz, çakışma yaratmaz",
+        "en": "Will not run if another DHCP server exists, so no conflicts",
+        "de": "Startet nicht, wenn es schon einen DHCP-Server gibt, keine Konflikte"
+      },
+      {
+        "tr": "Adres alan cihazlar listesi ve Excel'e aktarma",
+        "en": "List of devices with an address, export to Excel",
+        "de": "Liste der Geräte mit Adresse, Excel-Export"
+      },
+      {
+        "tr": "Süresiz kira ve mask seçimi",
+        "en": "Unlimited lease and subnet mask selection",
+        "de": "Unbegrenzte Lease und Wahl der Subnetzmaske"
+      }
+    ]
+  }
+]

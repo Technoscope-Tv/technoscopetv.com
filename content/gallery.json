@@ -1,0 +1,314 @@
+[
+  {
+    "image": "/photos/ob/00.webp",
+    "category": "ob",
+    "caption_tr": "OB araç kasa imalatı",
+    "caption_en": "OB truck body build",
+    "caption_de": "OB-Aufbau",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/01.webp",
+    "category": "ob",
+    "caption_tr": "OB araç güç ve dağıtım paneli",
+    "caption_en": "OB truck power distribution",
+    "caption_de": "Stromverteilung im Ü-Wagen",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/02.webp",
+    "category": "ob",
+    "caption_tr": "Canlı yayın aracı içi · Türkiye",
+    "caption_en": "Live broadcast van interior · Türkiye",
+    "caption_de": "Übertragungswagen innen · Türkei",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/03.webp",
+    "category": "ob",
+    "caption_tr": "OB van reji masası · Türkiye",
+    "caption_en": "OB van production desk · Türkiye",
+    "caption_de": "Regiepult im Ü-Wagen · Türkei",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/04.webp",
+    "category": "ob",
+    "caption_tr": "OB van entegrasyonu · Orta Doğu",
+    "caption_en": "OB van integration · Middle East",
+    "caption_de": "Ü-Wagen-Integration · Naher Osten",
+    "multiviewer": "tile"
+  },
+  {
+    "image": "/photos/ob/05.webp",
+    "category": "ob",
+    "caption_tr": "Uydu yayın aracı sahada · Körfez",
+    "caption_en": "Satellite van on site · Gulf",
+    "caption_de": "SNG-Wagen im Einsatz · Golf",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/06.webp",
+    "category": "ob",
+    "caption_tr": "OB araç patch panel · Türkiye",
+    "caption_en": "OB truck patch panel · Türkiye",
+    "caption_de": "Steckfeld im Ü-Wagen · Türkei",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/07.webp",
+    "category": "ob",
+    "caption_tr": "OB araç ses ve izleme rack'i",
+    "caption_en": "OB truck audio & monitoring rack",
+    "caption_de": "Audio- und Monitoring-Rack",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/08.webp",
+    "category": "ob",
+    "caption_tr": "Atölyede araç entegrasyonu",
+    "caption_en": "Vehicle integration in the workshop",
+    "caption_de": "Fahrzeugintegration in der Werkstatt",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/09.webp",
+    "category": "ob",
+    "caption_tr": "OB van iç düzeni · Orta Doğu",
+    "caption_en": "OB van layout · Middle East",
+    "caption_de": "Ü-Wagen-Layout · Naher Osten",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/10.webp",
+    "category": "ob",
+    "caption_tr": "Canlı yayın aracı rack'leri",
+    "caption_en": "Live van equipment racks",
+    "caption_de": "Geräteracks im Übertragungswagen",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/11.webp",
+    "category": "ob",
+    "caption_tr": "OB araç tasarımı (3D)",
+    "caption_en": "OB truck design (3D)",
+    "caption_de": "Ü-Wagen-Entwurf (3D)",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/reji/12.webp",
+    "category": "reji",
+    "caption_tr": "TV kanalı rejisi · Türkiye",
+    "caption_en": "TV channel control room · Türkiye",
+    "caption_de": "Senderegie · Türkei",
+    "multiviewer": "pgm"
+  },
+  {
+    "image": "/photos/reji/13.webp",
+    "category": "reji",
+    "caption_tr": "Yayın rejisi · Orta Asya",
+    "caption_en": "Broadcast control room · Central Asia",
+    "caption_de": "Sendekontrollraum · Zentralasien",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/reji/14.webp",
+    "category": "reji",
+    "caption_tr": "Yeni TV kanalı kurulumu",
+    "caption_en": "New TV channel build",
+    "caption_de": "Aufbau eines TV-Senders",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/reji/15.webp",
+    "category": "reji",
+    "caption_tr": "IPTV yayın merkezi · Türkiye",
+    "caption_en": "IPTV playout centre · Türkiye",
+    "caption_de": "IPTV-Sendezentrum · Türkei",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/reji/16.webp",
+    "category": "reji",
+    "caption_tr": "Yayın merkezi taşıma projesi",
+    "caption_en": "Broadcast centre relocation",
+    "caption_de": "Umzug eines Sendezentrums",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/reji/17.webp",
+    "category": "reji",
+    "caption_tr": "Reji mobilyası tasarımı",
+    "caption_en": "Control room furniture design",
+    "caption_de": "Regiemöbel-Design",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/reji/18.webp",
+    "category": "reji",
+    "caption_tr": "Görüntü mikseri masası",
+    "caption_en": "Vision mixer desk",
+    "caption_de": "Bildmischer-Pult",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/reji/19.webp",
+    "category": "reji",
+    "caption_tr": "Haber stüdyosu · Türkiye",
+    "caption_en": "News studio · Türkiye",
+    "caption_de": "Nachrichtenstudio · Türkei",
+    "multiviewer": "tile"
+  },
+  {
+    "image": "/photos/reji/20.webp",
+    "category": "reji",
+    "caption_tr": "Görüntü mikseri paneli",
+    "caption_en": "Vision mixer panel",
+    "caption_de": "Bildmischer-Bedienfeld",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/reji/21.webp",
+    "category": "reji",
+    "caption_tr": "Stüdyo kamera kurulumu",
+    "caption_en": "Studio camera setup",
+    "caption_de": "Studiokamera-Aufbau",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/22.webp",
+    "category": "kablo",
+    "caption_tr": "Teknik merkez kablolama · Türkiye",
+    "caption_en": "Technical centre cabling · Türkiye",
+    "caption_de": "Verkabelung Technikzentrale · Türkei",
+    "multiviewer": "pvw"
+  },
+  {
+    "image": "/photos/kablo/23.webp",
+    "category": "kablo",
+    "caption_tr": "Rack içi kablo düzeni",
+    "caption_en": "Rack cable dressing",
+    "caption_de": "Kabelführung im Rack",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/24.webp",
+    "category": "kablo",
+    "caption_tr": "Kablo demetleme",
+    "caption_en": "Cable loom dressing",
+    "caption_de": "Kabelbaum",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/25.webp",
+    "category": "kablo",
+    "caption_tr": "Sistem odası kablolama",
+    "caption_en": "Equipment room cabling",
+    "caption_de": "Verkabelung Geräteraum",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/26.webp",
+    "category": "kablo",
+    "caption_tr": "Sistem odası · Körfez",
+    "caption_en": "Equipment room · Gulf",
+    "caption_de": "Geräteraum · Golf",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/27.webp",
+    "category": "kablo",
+    "caption_tr": "Rack sırası entegrasyonu · Körfez",
+    "caption_en": "Rack row integration · Gulf",
+    "caption_de": "Rackreihen-Integration · Golf",
+    "multiviewer": "tile"
+  },
+  {
+    "image": "/photos/kablo/28.webp",
+    "category": "kablo",
+    "caption_tr": "Sistem entegrasyonu",
+    "caption_en": "System integration",
+    "caption_de": "Systemintegration",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/29.webp",
+    "category": "kablo",
+    "caption_tr": "Encoder rack'i",
+    "caption_en": "Encoder rack",
+    "caption_de": "Encoder-Rack",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/30.webp",
+    "category": "kablo",
+    "caption_tr": "Medya merkezi kablolama · Kafkasya",
+    "caption_en": "Media centre cabling · Caucasus",
+    "caption_de": "Medienzentrum-Verkabelung · Kaukasus",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/31.webp",
+    "category": "kablo",
+    "caption_tr": "OB van kablolama · Orta Asya",
+    "caption_en": "OB van cabling · Central Asia",
+    "caption_de": "Ü-Wagen-Verkabelung · Zentralasien",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/saha/32.webp",
+    "category": "saha",
+    "caption_tr": "Sıkıştırma (compression) sistemi · Afrika",
+    "caption_en": "Compression system · Africa",
+    "caption_de": "Kompressionssystem · Afrika",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/saha/33.webp",
+    "category": "saha",
+    "caption_tr": "Uydu anteni kurulumu · Orta Asya",
+    "caption_en": "Satellite dish installation · Central Asia",
+    "caption_de": "Satellitenantennen-Montage · Zentralasien",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/saha/34.webp",
+    "category": "saha",
+    "caption_tr": "Vinçle uydu anteni kurulumu · Pasifik",
+    "caption_en": "Crane-lifted satellite dish · Pacific",
+    "caption_de": "Satellitenantenne per Kran · Pazifik",
+    "multiviewer": "tile"
+  },
+  {
+    "image": "/photos/saha/35.webp",
+    "category": "saha",
+    "caption_tr": "Anten montajı sahada · Pasifik",
+    "caption_en": "Antenna assembly on site · Pacific",
+    "caption_de": "Antennenmontage vor Ort · Pazifik",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/saha/36.webp",
+    "category": "saha",
+    "caption_tr": "Saha sistemi kablolama · Orta Doğu",
+    "caption_en": "Field system cabling · Middle East",
+    "caption_de": "Feldsystem-Verkabelung · Naher Osten",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/egitim/37.webp",
+    "category": "egitim",
+    "caption_tr": "Teknik eğitim · Londra",
+    "caption_en": "Technical training · London",
+    "caption_de": "Technische Schulung · London",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/egitim/38.webp",
+    "category": "egitim",
+    "caption_tr": "Eğitim laboratuvarı · BAE",
+    "caption_en": "Training lab · UAE",
+    "caption_de": "Schulungslabor · VAE",
+    "multiviewer": "none"
+  }
+]
