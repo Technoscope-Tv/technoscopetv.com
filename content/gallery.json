@@ -190,5 +190,125 @@
     "caption_en": "Training lab · UAE",
     "caption_de": "Schulungslabor · VAE",
     "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/23.webp",
+    "category": "kablo",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/24.webp",
+    "category": "kablo",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/29.webp",
+    "category": "kablo",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/kablo/31.webp",
+    "category": "kablo",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/00.webp",
+    "category": "egitim",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/01.webp",
+    "category": "egitim",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/03.webp",
+    "category": "egitim",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/04.webp",
+    "category": "egitim",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/05.webp",
+    "category": "egitim",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/06.webp",
+    "category": "egitim",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/ob/11.webp",
+    "category": "egitim",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/reji/17.webp",
+    "category": "reji",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/saha/32.webp",
+    "category": "saha",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/saha/34.webp",
+    "category": "saha",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
+  },
+  {
+    "image": "/photos/saha/36.webp",
+    "category": "saha",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
+    "multiviewer": "none"
   }
 ]
