@@ -30,7 +30,7 @@ jobs:
           [ -d thumbs ] && cp -r thumbs _site/ || true
           [ -f 404.html ] && cp 404.html _site/ || true
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - id: deployment
