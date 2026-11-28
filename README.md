@@ -34,6 +34,7 @@ data/                    otomatik üretilen veriler (elle düzenleme)
 photos/<kategori>/       galeri fotoğrafları
 thumbs/                  otomatik küçük kopyalar (elle düzenleme)
 scripts/                 otomasyon betikleri
+tools/foto-secici.html   bilgisayarda açılan fotoğraf seçme aracı (siteye yüklenmez)
 ```
 
 Yayına girmeden önce fotoğraflarda müşteri logosu, ekranda görünen bilgi veya yaka kartı olmadığını kontrol et.
