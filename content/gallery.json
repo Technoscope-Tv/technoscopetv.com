@@ -1,43 +1,11 @@
 [
   {
-    "image": "/photos/ob/00.webp",
-    "category": "ob",
-    "caption_tr": "OB araç kasa imalatı",
-    "caption_en": "OB truck body build",
-    "caption_de": "OB-Aufbau",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/ob/01.webp",
-    "category": "ob",
-    "caption_tr": "OB araç güç ve dağıtım paneli",
-    "caption_en": "OB truck power distribution",
-    "caption_de": "Stromverteilung im Ü-Wagen",
-    "multiviewer": "none"
-  },
-  {
     "image": "/photos/ob/02.webp",
     "category": "ob",
     "caption_tr": "Canlı yayın aracı içi · Türkiye",
     "caption_en": "Live broadcast van interior · Türkiye",
     "caption_de": "Übertragungswagen innen · Türkei",
     "multiviewer": "none"
-  },
-  {
-    "image": "/photos/ob/03.webp",
-    "category": "ob",
-    "caption_tr": "OB van reji masası · Türkiye",
-    "caption_en": "OB van production desk · Türkiye",
-    "caption_de": "Regiepult im Ü-Wagen · Türkei",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/ob/04.webp",
-    "category": "ob",
-    "caption_tr": "OB van entegrasyonu · Orta Doğu",
-    "caption_en": "OB van integration · Middle East",
-    "caption_de": "Ü-Wagen-Integration · Naher Osten",
-    "multiviewer": "tile"
   },
   {
     "image": "/photos/ob/05.webp",
