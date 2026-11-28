@@ -60,5 +60,36 @@
         "de": "Unbegrenzte Lease und Wahl der Subnetzmaske"
       }
     ]
+  },
+  {
+    "name": "Technoscope NTP Sunucusu",
+    "repo": "Technoscope-Tv/ntp-sunucusu",
+    "shot_light": "/assets/img/ntp-acik.webp",
+    "shot_dark": "/assets/img/ntp-koyu.webp",
+    "desc_tr": "Bilgisayarı ağdaki kamera, intercom ve yayın cihazları için saat (NTP) sunucusuna çevirir. İnternet olmayan ağlar için.",
+    "desc_en": "Turns the computer into a time (NTP) server for cameras, intercoms and broadcast devices. For networks without internet.",
+    "desc_de": "Macht den Computer zum Zeitserver (NTP) für Kameras, Intercoms und Sendetechnik. Für Netze ohne Internet.",
+    "features": [
+      {
+        "tr": "Kaynak: bu bilgisayarın saati ya da başka bir NTP sunucusu",
+        "en": "Source: this computer's clock or another NTP server",
+        "de": "Quelle: Uhr dieses Computers oder ein anderer NTP-Server"
+      },
+      {
+        "tr": "Saat isteyen cihazlar ve saat farkları listesi",
+        "en": "List of devices asking for the time and their clock offsets",
+        "de": "Liste der anfragenden Geräte mit Zeitabweichung"
+      },
+      {
+        "tr": "Üst sunucu kopunca yanlış saat dağıtmaz",
+        "en": "Never serves a wrong time if the upstream server is lost",
+        "de": "Verteilt keine falsche Zeit, wenn der Server ausfällt"
+      },
+      {
+        "tr": "Windows Saat hizmeti çakışmasını kendisi çözer, Excel'e aktarır",
+        "en": "Handles the Windows Time service conflict, exports to Excel",
+        "de": "Löst den Konflikt mit dem Windows-Zeitdienst, Excel-Export"
+      }
+    ]
   }
 ]
