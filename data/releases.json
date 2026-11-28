@@ -1,1 +1,14 @@
-{}
+{
+  "Technoscope-Tv/ip-ayarla": {
+    "version": "v1.18",
+    "date": "2026-11-28",
+    "page": "https://github.com/Technoscope-Tv/ip-ayarla/releases/tag/v1.18",
+    "download": "https://github.com/Technoscope-Tv/ip-ayarla/releases/download/v1.18/Technoscope_IP_Ayarla_v1.18.zip"
+  },
+  "Technoscope-Tv/dhcp-sunucusu": {
+    "version": "v1.2",
+    "date": "2026-11-28",
+    "page": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/tag/v1.2",
+    "download": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/download/v1.2/Technoscope_DHCP_Sunucusu_v1.2.zip"
+  }
+}
