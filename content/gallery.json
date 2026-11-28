@@ -40,14 +40,6 @@
     "multiviewer": "none"
   },
   {
-    "image": "/photos/ob/11.webp",
-    "category": "ob",
-    "caption_tr": "OB araç tasarımı (3D)",
-    "caption_en": "OB truck design (3D)",
-    "caption_de": "Ü-Wagen-Entwurf (3D)",
-    "multiviewer": "none"
-  },
-  {
     "image": "/photos/reji/12.webp",
     "category": "reji",
     "caption_tr": "TV kanalı rejisi · Türkiye",
@@ -85,14 +77,6 @@
     "caption_tr": "Yayın merkezi taşıma projesi",
     "caption_en": "Broadcast centre relocation",
     "caption_de": "Umzug eines Sendezentrums",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/reji/17.webp",
-    "category": "reji",
-    "caption_tr": "Reji mobilyası tasarımı",
-    "caption_en": "Control room furniture design",
-    "caption_de": "Regiemöbel-Design",
     "multiviewer": "none"
   },
   {
@@ -136,22 +120,6 @@
     "multiviewer": "pvw"
   },
   {
-    "image": "/photos/kablo/23.webp",
-    "category": "kablo",
-    "caption_tr": "Rack içi kablo düzeni",
-    "caption_en": "Rack cable dressing",
-    "caption_de": "Kabelführung im Rack",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/kablo/24.webp",
-    "category": "kablo",
-    "caption_tr": "Kablo demetleme",
-    "caption_en": "Cable loom dressing",
-    "caption_de": "Kabelbaum",
-    "multiviewer": "none"
-  },
-  {
     "image": "/photos/kablo/25.webp",
     "category": "kablo",
     "caption_tr": "Sistem odası kablolama",
@@ -184,35 +152,11 @@
     "multiviewer": "none"
   },
   {
-    "image": "/photos/kablo/29.webp",
-    "category": "kablo",
-    "caption_tr": "Encoder rack'i",
-    "caption_en": "Encoder rack",
-    "caption_de": "Encoder-Rack",
-    "multiviewer": "none"
-  },
-  {
     "image": "/photos/kablo/30.webp",
     "category": "kablo",
     "caption_tr": "Medya merkezi kablolama · Kafkasya",
     "caption_en": "Media centre cabling · Caucasus",
     "caption_de": "Medienzentrum-Verkabelung · Kaukasus",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/kablo/31.webp",
-    "category": "kablo",
-    "caption_tr": "OB van kablolama · Orta Asya",
-    "caption_en": "OB van cabling · Central Asia",
-    "caption_de": "Ü-Wagen-Verkabelung · Zentralasien",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/saha/32.webp",
-    "category": "saha",
-    "caption_tr": "Sıkıştırma (compression) sistemi · Afrika",
-    "caption_en": "Compression system · Africa",
-    "caption_de": "Kompressionssystem · Afrika",
     "multiviewer": "none"
   },
   {
@@ -224,27 +168,11 @@
     "multiviewer": "none"
   },
   {
-    "image": "/photos/saha/34.webp",
-    "category": "saha",
-    "caption_tr": "Vinçle uydu anteni kurulumu · Pasifik",
-    "caption_en": "Crane-lifted satellite dish · Pacific",
-    "caption_de": "Satellitenantenne per Kran · Pazifik",
-    "multiviewer": "tile"
-  },
-  {
     "image": "/photos/saha/35.webp",
     "category": "saha",
     "caption_tr": "Anten montajı sahada · Pasifik",
     "caption_en": "Antenna assembly on site · Pacific",
     "caption_de": "Antennenmontage vor Ort · Pazifik",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/saha/36.webp",
-    "category": "saha",
-    "caption_tr": "Saha sistemi kablolama · Orta Doğu",
-    "caption_en": "Field system cabling · Middle East",
-    "caption_de": "Feldsystem-Verkabelung · Naher Osten",
     "multiviewer": "none"
   },
   {
@@ -261,38 +189,6 @@
     "caption_tr": "Eğitim laboratuvarı · BAE",
     "caption_en": "Training lab · UAE",
     "caption_de": "Schulungslabor · VAE",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/ob/00.webp",
-    "category": "egitim",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/ob/01.webp",
-    "category": "egitim",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/ob/03.webp",
-    "category": "egitim",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
-    "multiviewer": "none"
-  },
-  {
-    "image": "/photos/ob/04.webp",
-    "category": "egitim",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
     "multiviewer": "none"
   }
 ]
