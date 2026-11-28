@@ -16,5 +16,11 @@
     "date": "2026-11-28",
     "page": "https://github.com/Technoscope-Tv/ntp-sunucusu/releases/tag/v1.1",
     "download": "https://github.com/Technoscope-Tv/ntp-sunucusu/releases/download/v1.1/Technoscope_NTP_Sunucusu_v1.1.zip"
+  },
+  "Technoscope-Tv/dns-sunucusu": {
+    "version": "v1.0",
+    "date": "2026-11-28",
+    "page": "https://github.com/Technoscope-Tv/Dns-sunucusu/releases/tag/v1.0",
+    "download": "https://github.com/Technoscope-Tv/Dns-sunucusu/releases/download/v1.0/Technoscope_DNS_Sunucusu_v1.0.zip"
   }
 }
