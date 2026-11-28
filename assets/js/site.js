@@ -23,7 +23,14 @@
   function renderMV() {
     const sel = gallery.filter(g => g.multiviewer && g.multiviewer !== 'none');
     sel.sort((a, b) => ({ pgm: 0, pvw: 1 }[a.multiviewer] ?? 2) - ({ pgm: 0, pvw: 1 }[b.multiviewer] ?? 2));
+    // Az fotoğraf işaretliyse boş kalmasın: galeriden farklı kategorilerden tamamla
     const six = sel.slice(0, 6);
+    const kalan = gallery.filter(g => g.image && !six.includes(g));
+    while (six.length < 6 && kalan.length) {
+      const kul = new Set(six.map(g => g.category));
+      const i = Math.max(0, kalan.findIndex(g => !kul.has(g.category)));
+      six.push(kalan.splice(i, 1)[0]);
+    }
     const tiles = six.map((g, i) => {
       const tag = g.multiviewer === 'pgm' ? 'PGM' : g.multiviewer === 'pvw' ? 'PVW' : '';
       const cls = tag === 'PGM' ? ' t-pgm' : tag === 'PVW' ? ' t-pvw' : '';
