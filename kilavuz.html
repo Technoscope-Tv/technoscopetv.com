@@ -36,7 +36,7 @@
 <nav>
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/img/logo.webp" alt="">technoscope</a>
-    <div class="links"><a href="/#araclar" id="back">Araçlar</a></div>
+    <div class="links"><a href="/#araclar" id="back">Programlar</a></div>
     <div class="tools" id="langs">
       <button data-l="tr" aria-pressed="true">TR</button><button data-l="en" aria-pressed="false">EN</button><button data-l="de" aria-pressed="false">DE</button>
       <button id="theme" aria-label="Tema" title="Tema">☾</button>
@@ -50,7 +50,7 @@
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const L = {
-    tr: { back: 'Araçlar', title: 'Kılavuz', choose: 'Kılavuzunu okumak istediğiniz aracı seçin.', err: 'Kılavuz yüklenemedi. GitHub\'da okuyun:', dl: 'İndir' },
+    tr: { back: 'Programlar', title: 'Kılavuz', choose: 'Kılavuzunu okumak istediğiniz aracı seçin.', err: 'Kılavuz yüklenemedi. GitHub\'da okuyun:', dl: 'İndir' },
     en: { back: 'Tools', title: 'Manual', choose: 'Choose the tool whose manual you want to read.', err: 'The manual could not be loaded. Read it on GitHub:', dl: 'Download' },
     de: { back: 'Werkzeuge', title: 'Handbuch', choose: 'Wählen Sie das Werkzeug, dessen Handbuch Sie lesen möchten.', err: 'Das Handbuch konnte nicht geladen werden. Auf GitHub lesen:', dl: 'Download' }
   };
