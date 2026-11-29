@@ -1,5 +1,5 @@
 {
-  "nTools": "Tools",
+  "nTools": "Programme",
   "nVideos": "Videos",
   "nProjects": "Projekte",
   "nAbout": "Über mich",
@@ -7,8 +7,8 @@
   "h1": "Sendetechnik, Netzwerke und digitale Technik – verständlich erklärt",
   "lead": "Der Kanal von Kamil Özgen, Broadcast-Ingenieur mit {years} Jahren Erfahrung im Bau von Übertragungswagen, Regien und IP-Audio-/Videosystemen. Videos zu vMix, Dante, Live-Produktion und Drohnen; kostenlose Windows-Tools.",
   "watch": "Auf YouTube ansehen",
-  "getTools": "Kostenlose Tools",
-  "toolsH": "Kostenlose Tools",
+  "getTools": "Kostenlose Programme",
+  "toolsH": "Kostenlose Programme",
   "toolsLead": "Kleine Windows-Programme, die ich täglich im Einsatz nutze. Ohne Installation, auf Türkçe, English und Deutsch.",
   "dl": "Herunterladen",
   "src": "Quellcode",

@@ -1,5 +1,5 @@
 {
-  "nTools": "Tools",
+  "nTools": "Programs",
   "nVideos": "Videos",
   "nProjects": "Projects",
   "nAbout": "About",
@@ -7,8 +7,8 @@
   "h1": "Broadcast, networking and digital technology, explained plainly",
   "lead": "The channel of Kamil Özgen, a broadcast engineer who has built OB vans, control rooms and IP audio/video systems for {years} years. Videos on vMix, Dante, live production and drones; free Windows tools.",
   "watch": "Watch on YouTube",
-  "getTools": "Free tools",
-  "toolsH": "Free tools",
+  "getTools": "Free programs",
+  "toolsH": "Free programs",
   "toolsLead": "Small Windows programs I use in the field every day. No installation, in Türkçe, English and Deutsch.",
   "dl": "Download",
   "src": "Source code",
