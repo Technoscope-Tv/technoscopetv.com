@@ -64,14 +64,6 @@
     "multiviewer": "none"
   },
   {
-    "image": "/photos/reji/19.webp",
-    "category": "reji",
-    "caption_tr": "Haber stüdyosu · Türkiye",
-    "caption_en": "News studio · Türkiye",
-    "caption_de": "Nachrichtenstudio · Türkei",
-    "multiviewer": "tile"
-  },
-  {
     "image": "/photos/reji/20.webp",
     "category": "reji",
     "caption_tr": "Görüntü mikseri paneli",
@@ -162,49 +154,31 @@
   {
     "image": "/photos/kablo/24.webp",
     "category": "kablo",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
     "multiviewer": "none"
   },
   {
     "image": "/photos/ob/03.webp",
     "category": "egitim",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
     "multiviewer": "none"
   },
   {
     "image": "/photos/saha/34.webp",
     "category": "saha",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
     "multiviewer": "none"
   },
   {
     "image": "/photos/saha/36.webp",
     "category": "saha",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
     "multiviewer": "none"
   },
   {
     "image": "/photos/ob/ktrk-71.webp",
     "category": "egitim",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
     "multiviewer": "none"
   },
   {
     "image": "/photos/ob/ktrk-119.webp",
     "category": "egitim",
-    "caption_tr": "",
-    "caption_en": "",
-    "caption_de": "",
     "multiviewer": "none"
   }
 ]
