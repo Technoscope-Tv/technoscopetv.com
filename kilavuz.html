@@ -51,7 +51,7 @@
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const L = {
     tr: { back: 'Programlar', title: 'Kılavuz', choose: 'Kılavuzunu okumak istediğiniz aracı seçin.', err: 'Kılavuz yüklenemedi. GitHub\'da okuyun:', dl: 'İndir' },
-    en: { back: 'Programs', title: 'Manual', choose: 'Choose the tool whose manual you want to read.', err: 'The manual could not be loaded. Read it on GitHub:', dl: 'Download' },
+    en: { back: 'Software', title: 'Manual', choose: 'Choose the tool whose manual you want to read.', err: 'The manual could not be loaded. Read it on GitHub:', dl: 'Download' },
     de: { back: 'Programme', title: 'Handbuch', choose: 'Wählen Sie das Werkzeug, dessen Handbuch Sie lesen möchten.', err: 'Das Handbuch konnte nicht geladen werden. Auf GitHub lesen:', dl: 'Download' }
   };
   const q = new URLSearchParams(location.search);
