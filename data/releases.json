@@ -6,10 +6,10 @@
     "download": "https://github.com/Technoscope-Tv/ip-ayarla/releases/download/v1.18/Technoscope_IP_Ayarla_v1.18.zip"
   },
   "Technoscope-Tv/dhcp-sunucusu": {
-    "version": "v1.2",
-    "date": "2026-11-28",
-    "page": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/tag/v1.2",
-    "download": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/download/v1.2/Technoscope_DHCP_Sunucusu_v1.2.zip"
+    "version": "v1.3",
+    "date": "2026-11-29",
+    "page": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/tag/v1.3",
+    "download": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/download/v1.3/Technoscope_DHCP_Sunucusu_v1.3.zip"
   },
   "Technoscope-Tv/ntp-sunucusu": {
     "version": "v1.1",
@@ -18,9 +18,9 @@
     "download": "https://github.com/Technoscope-Tv/ntp-sunucusu/releases/download/v1.1/Technoscope_NTP_Sunucusu_v1.1.zip"
   },
   "Technoscope-Tv/dns-sunucusu": {
-    "version": "v1.0",
-    "date": "2026-11-28",
-    "page": "https://github.com/Technoscope-Tv/Dns-sunucusu/releases/tag/v1.0",
-    "download": "https://github.com/Technoscope-Tv/Dns-sunucusu/releases/download/v1.0/Technoscope_DNS_Sunucusu_v1.0.zip"
+    "version": "v1.1",
+    "date": "2026-11-29",
+    "page": "https://github.com/Technoscope-Tv/Dns-sunucusu/releases/tag/v1.1",
+    "download": "https://github.com/Technoscope-Tv/Dns-sunucusu/releases/download/v1.1/Technoscope_DNS_Sunucusu_v1.1.zip"
   }
 }
