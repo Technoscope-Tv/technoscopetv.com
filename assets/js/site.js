@@ -120,6 +120,8 @@
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-t]').forEach(e => { const v = t(e.dataset.t); if (v) e.textContent = v; });
     document.querySelectorAll('#langs [data-l]').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === lang));
+    { const v = $('toolVid'), vl = lang === 'tr' ? 'tr' : 'en', src = '/assets/video/araclar-' + vl + '.mp4';
+      if (v && v.dataset.src !== src) { v.dataset.src = src; v.poster = '/assets/video/araclar-' + vl + '.jpg'; v.src = src; } }
     renderMV(); renderTools(); renderVideos(); renderChips(); renderGal(); renderAbout(); renderContact();
     try { localStorage.setItem('ts-lang', lang); } catch (e) { }
   }
