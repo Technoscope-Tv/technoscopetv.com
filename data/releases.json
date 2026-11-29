@@ -6,10 +6,10 @@
     "download": "https://github.com/Technoscope-Tv/ip-ayarla/releases/download/v1.19/Technoscope_IP_Ayarla_v1.19.zip"
   },
   "Technoscope-Tv/dhcp-sunucusu": {
-    "version": "v1.4",
+    "version": "v1.5",
     "date": "2026-11-29",
-    "page": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/tag/v1.4",
-    "download": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/download/v1.4/Technoscope_DHCP_Sunucusu_v1.4.zip"
+    "page": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/tag/v1.5",
+    "download": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/download/v1.5/Technoscope_DHCP_Sunucusu_v1.5.zip"
   },
   "Technoscope-Tv/ntp-sunucusu": {
     "version": "v1.2",
