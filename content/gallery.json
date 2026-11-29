@@ -154,31 +154,57 @@
   {
     "image": "/photos/kablo/24.webp",
     "category": "kablo",
-    "multiviewer": "none"
+    "multiviewer": "none",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": ""
   },
   {
     "image": "/photos/ob/03.webp",
     "category": "egitim",
-    "multiviewer": "none"
+    "multiviewer": "none",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": ""
   },
   {
     "image": "/photos/saha/34.webp",
     "category": "saha",
-    "multiviewer": "none"
+    "multiviewer": "none",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": ""
   },
   {
     "image": "/photos/saha/36.webp",
     "category": "saha",
-    "multiviewer": "none"
+    "multiviewer": "none",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": ""
   },
   {
     "image": "/photos/ob/ktrk-71.webp",
     "category": "egitim",
-    "multiviewer": "none"
+    "multiviewer": "none",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": ""
   },
   {
     "image": "/photos/ob/ktrk-119.webp",
     "category": "egitim",
+    "multiviewer": "none",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": ""
+  },
+  {
+    "image": "/photos/reji/19.webp",
+    "category": "reji",
+    "caption_tr": "",
+    "caption_en": "",
+    "caption_de": "",
     "multiviewer": "none"
   }
 ]
