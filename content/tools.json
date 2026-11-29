@@ -28,7 +28,8 @@
         "en": "Adds a second IP to the same card and remembers settings",
         "de": "Zweite IP auf derselben Karte, merkt sich Einstellungen"
       }
-    ]
+    ],
+    "manual": true
   },
   {
     "name": "Technoscope DHCP Sunucusu",
@@ -59,7 +60,8 @@
         "en": "Unlimited lease and subnet mask selection",
         "de": "Unbegrenzte Lease und Wahl der Subnetzmaske"
       }
-    ]
+    ],
+    "manual": true
   },
   {
     "name": "Technoscope NTP Sunucusu",
@@ -90,7 +92,8 @@
         "en": "Handles the Windows Time service conflict, exports to Excel",
         "de": "Löst den Konflikt mit dem Windows-Zeitdienst, Excel-Export"
       }
-    ]
+    ],
+    "manual": true
   },
   {
     "name": "Technoscope DNS Sunucusu",
