@@ -22,5 +22,11 @@
     "date": "2026-11-29",
     "page": "https://github.com/Technoscope-Tv/Dns-sunucusu/releases/tag/v1.2",
     "download": "https://github.com/Technoscope-Tv/Dns-sunucusu/releases/download/v1.2/Technoscope_DNS_Sunucusu_v1.2.zip"
+  },
+  "Technoscope-Tv/ptp-kontrol": {
+    "version": "v1.1",
+    "date": "2026-11-29",
+    "page": "https://github.com/Technoscope-Tv/ptp-kontrol/releases/tag/v1.1",
+    "download": "https://github.com/Technoscope-Tv/ptp-kontrol/releases/download/v1.1/Technoscope_PTP_Kontrol_v1.1.zip"
   }
 }
