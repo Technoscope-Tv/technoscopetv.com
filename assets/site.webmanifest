@@ -1,6 +1,6 @@
 {
-  "name": "Technoscope TV",
-  "short_name": "Technoscope TV",
+  "name": "Technoscope",
+  "short_name": "Technoscope",
   "start_url": "/",
   "display": "browser",
   "background_color": "#070d1a",

@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kılavuz · Technoscope TV</title>
+<title>Kılavuz · Technoscope</title>
 <meta name="description" content="Technoscope Windows araçlarının kullanım kılavuzları · User manuals · Handbücher">
 <link rel="icon" href="/assets/img/favicon.png">
-<meta name="apple-mobile-web-app-title" content="Technoscope TV">
+<meta name="apple-mobile-web-app-title" content="Technoscope">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
 <link rel="manifest" href="/assets/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +35,7 @@
 <body>
 <nav>
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/img/logo.webp" alt="">Technoscope TV</a>
+    <a class="brand" href="/"><img src="/assets/img/logo.webp" alt="">technoscope</a>
     <div class="links"><a href="/#araclar" id="back">Programlar</a></div>
     <div class="tools" id="langs">
       <button data-l="tr" aria-pressed="true">TR</button><button data-l="en" aria-pressed="false">EN</button><button data-l="de" aria-pressed="false">DE</button>
@@ -109,7 +109,7 @@
     document.querySelectorAll('#langs [data-l]').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === lang));
     $('back').textContent = L[lang].back;
     if (!tool) {
-      document.title = L[lang].title + ' · Technoscope TV';
+      document.title = L[lang].title + ' · Technoscope';
       const list = tools.filter(t => t.manual);
       $('man').innerHTML = `<h1>${L[lang].title}</h1><p>${L[lang].choose}</p><div class="pick">` +
         list.map(t => `<a class="btn" href="?arac=${t.repo.split('/')[1].toLowerCase()}">${esc(t.name)}</a>`).join('') + '</div>';
@@ -121,7 +121,7 @@
       if (!r.ok) throw 0;
       $('man').innerHTML = md2html(await r.text(), base);
       const h1 = $('man').querySelector('h1');
-      document.title = (h1 ? h1.textContent : tool.name) + ' · Technoscope TV';
+      document.title = (h1 ? h1.textContent : tool.name) + ' · Technoscope';
       if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
     } catch (e) {
       const gh = `https://github.com/${tool.repo}/blob/main/kilavuz/${lang}.md`;
