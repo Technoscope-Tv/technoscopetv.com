@@ -23,7 +23,7 @@ jobs:
       - name: Yayın klasörünü hazırla
         run: |
           mkdir _site
-          cp -r index.html CNAME .nojekyll assets content data photos _site/
+          cp -r index.html kilavuz.html CNAME .nojekyll assets content data photos _site/
           [ -d thumbs ] && cp -r thumbs _site/ || true
           [ -f 404.html ] && cp 404.html _site/ || true
       - uses: actions/configure-pages@v6

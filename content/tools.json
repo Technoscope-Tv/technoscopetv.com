@@ -121,6 +121,7 @@
         "en": "Live query log; names the program holding port 53",
         "de": "Live-Abfrageprotokoll; zeigt, welches Programm Port 53 belegt"
       }
-    ]
+    ],
+    "manual": true
   }
 ]
