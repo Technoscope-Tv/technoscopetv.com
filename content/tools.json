@@ -126,5 +126,37 @@
       }
     ],
     "manual": true
+  },
+  {
+    "name": "Technoscope PTP Kontrol",
+    "repo": "Technoscope-Tv/ptp-kontrol",
+    "shot_light": "/assets/img/ptp-acik.webp",
+    "shot_dark": "/assets/img/ptp-koyu.webp",
+    "desc_tr": "Ağdaki PTP saatlerini izler: hangi cihaz grandmaster, kaç master var, hangi domain ve profil kullanılıyor. ST 2110, AES67 ve Dante ağlarında sahada hızlı teşhis için.",
+    "desc_en": "Monitors the PTP clocks on the network: which device is grandmaster, how many masters there are, which domain and profile are used. For quick troubleshooting on ST 2110, AES67 and Dante networks.",
+    "desc_de": "Überwacht die PTP-Uhren im Netz: welches Gerät Grandmaster ist, wie viele Master es gibt, welche Domain und welches Profil genutzt werden. Für die schnelle Fehlersuche in ST-2110-, AES67- und Dante-Netzen.",
+    "features": [
+      {
+        "tr": "PTPv2 ve PTPv1 (Dante), tüm domain'ler; BMCA'ya göre en iyi master ve olası profil",
+        "en": "PTPv2 and PTPv1 (Dante), all domains; best master by BMCA and likely profile",
+        "de": "PTPv2 und PTPv1 (Dante), alle Domains; bester Master laut BMCA und wahrscheinliches Profil"
+      },
+      {
+        "tr": "Canlı tablo: Clock ID ve üretici, Priority, Class, Accuracy, Sync/Announce hızı, jitter",
+        "en": "Live table: clock ID and manufacturer, priority, class, accuracy, Sync/Announce rate, jitter",
+        "de": "Live-Tabelle: Clock ID und Hersteller, Priority, Class, Genauigkeit, Sync-/Announce-Rate, Jitter"
+      },
+      {
+        "tr": "Uyarılar: birden fazla grandmaster, susan master, holdover, seyrek Sync",
+        "en": "Warnings: multiple grandmasters, silent master, holdover, sparse Sync",
+        "de": "Warnungen: mehrere Grandmaster, stummer Master, Holdover, zu seltene Sync"
+      },
+      {
+        "tr": "Dante Controller ile port paylaşımı; test ve lab için PTP master (simülatör) modu",
+        "en": "Port sharing with Dante Controller; PTP master (simulator) mode for tests and labs",
+        "de": "Port-Sharing mit Dante Controller; PTP-Master-Modus (Simulator) für Tests und Labor"
+      }
+    ],
+    "manual": true
   }
 ]
