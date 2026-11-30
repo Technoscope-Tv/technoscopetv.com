@@ -12,10 +12,10 @@
     "download": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/download/v1.5/Technoscope_DHCP_Sunucusu_v1.5.zip"
   },
   "Technoscope-Tv/ntp-sunucusu": {
-    "version": "v1.2",
+    "version": "v1.3",
     "date": "2026-11-29",
-    "page": "https://github.com/Technoscope-Tv/ntp-sunucusu/releases/tag/v1.2",
-    "download": "https://github.com/Technoscope-Tv/ntp-sunucusu/releases/download/v1.2/Technoscope_NTP_Sunucusu_v1.2.zip"
+    "page": "https://github.com/Technoscope-Tv/ntp-sunucusu/releases/tag/v1.3",
+    "download": "https://github.com/Technoscope-Tv/ntp-sunucusu/releases/download/v1.3/Technoscope_NTP_Sunucusu_v1.3.zip"
   },
   "Technoscope-Tv/dns-sunucusu": {
     "version": "v1.2",

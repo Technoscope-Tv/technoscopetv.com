@@ -1,5 +1,17 @@
 [
   {
+    "id": "E63wMm9gQUM",
+    "title": "Kadim Dostlar 02 Yapay Zeka mp4",
+    "short": false,
+    "published": "2026-11-29"
+  },
+  {
+    "id": "rG1abPIt_wU",
+    "title": "Televizyon da internete taşınıyor 📺 ST 2110 · İnternet Nasıl Çalışır? Bölüm 7",
+    "short": true,
+    "published": "2026-11-29"
+  },
+  {
     "id": "_0hjqk3dbrg",
     "title": "VPN gerçekte ne işe yarar? 🕶️ İnternet Nasıl Çalışır? Bölüm 6",
     "short": true,
@@ -40,17 +52,5 @@
     "title": "4 milyar adres yetmedi! 😱 IPv4 ve IPv6 · İnternet Nasıl Çalışır? Bölüm 3",
     "short": true,
     "published": "2026-11-27"
-  },
-  {
-    "id": "vEmw3Cqw1u8",
-    "title": "Neden iki IP adresin var? 🔀 NAT · İnternet Nasıl Çalışır? Bölüm 2",
-    "short": true,
-    "published": "2026-11-26"
-  },
-  {
-    "id": "DAwIYK91p3Q",
-    "title": "WhatsApp'ta mesaj zamanlama geliyor! ⏰ Nasıl kullanılır?",
-    "short": true,
-    "published": "2026-11-26"
   }
 ]
