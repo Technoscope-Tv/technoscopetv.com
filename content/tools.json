@@ -158,5 +158,37 @@
       }
     ],
     "manual": true
+  },
+  {
+    "name": "Technoscope Tools",
+    "repo": "Technoscope-Tv/technoscope-tools-windows",
+    "shot_light": "/assets/img/tools-acik.webp",
+    "shot_dark": "/assets/img/tools-koyu.webp",
+    "desc_tr": "Saha hesaplayıcıları ve ağ araçları tek pencerede: referans fazı (genlock), ST 2110 bant genişliği, alt ağ, timecode, NTP, DNS, ping, port. iPhone uygulamasının Windows sürümü.",
+    "desc_en": "Field calculators and network tools in one window: reference phase (genlock), ST 2110 bandwidth, subnet, timecode, NTP, DNS, ping, port. The Windows version of the iPhone app.",
+    "desc_de": "Feldrechner und Netzwerk-Tools in einem Fenster: Referenzphase (Genlock), ST-2110-Bandbreite, Subnetz, Timecode, NTP, DNS, Ping, Port. Die Windows-Version der iPhone-App.",
+    "features": [
+      {
+        "tr": "Genlock gecikmesini satır + µs ve satır + piksele çevirir, ters hesap ve kayıtlı seviyeler",
+        "en": "Converts genlock delay to lines + µs and lines + pixels, with reverse calculation and saved levels",
+        "de": "Rechnet Genlock-Verzögerung in Zeilen + µs und Zeilen + Pixel um, mit Rückrechnung und gespeicherten Ebenen"
+      },
+      {
+        "tr": "ST 2110-20 video ve ST 2110-30 / AES67 ses bant genişliği, MTU uyarısı",
+        "en": "ST 2110-20 video and ST 2110-30 / AES67 audio bandwidth, MTU warning",
+        "de": "Bandbreite für ST 2110-20 Video und ST 2110-30 / AES67 Audio, MTU-Warnung"
+      },
+      {
+        "tr": "Alt ağ ve multicast MAC, drop-frame timecode",
+        "en": "Subnet and multicast MAC, drop-frame timecode",
+        "de": "Subnetz und Multicast-MAC, Drop-Frame-Timecode"
+      },
+      {
+        "tr": "NTP kontrol, DNS sorgu (SRV dahil), ping ve port testi",
+        "en": "NTP check, DNS lookup (incl. SRV), ping and port test",
+        "de": "NTP-Prüfung, DNS-Abfrage (inkl. SRV), Ping und Port-Test"
+      }
+    ],
+    "manual": true
   }
 ]
