@@ -1,32 +1,32 @@
 {
   "Technoscope-Tv/ip-setup": {
-    "version": "v1.19",
-    "date": "2026-11-29",
-    "page": "https://github.com/Technoscope-Tv/ip-ayarla/releases/tag/v1.19",
-    "download": "https://github.com/Technoscope-Tv/ip-ayarla/releases/download/v1.19/Technoscope_IP_Ayarla_v1.19.zip"
+    "version": "v1.20",
+    "date": "2026-12-03",
+    "page": "https://github.com/Technoscope-Tv/ip-setup/releases/tag/v1.20",
+    "download": "https://github.com/Technoscope-Tv/ip-setup/releases/download/v1.20/Technoscope_IP_Setup_v1.20.zip"
   },
   "Technoscope-Tv/dhcp-server": {
-    "version": "v1.5",
-    "date": "2026-11-29",
-    "page": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/tag/v1.5",
-    "download": "https://github.com/Technoscope-Tv/dhcp-sunucusu/releases/download/v1.5/Technoscope_DHCP_Sunucusu_v1.5.zip"
+    "version": "v1.6",
+    "date": "2026-12-03",
+    "page": "https://github.com/Technoscope-Tv/dhcp-server/releases/tag/v1.6",
+    "download": "https://github.com/Technoscope-Tv/dhcp-server/releases/download/v1.6/Technoscope_DHCP_Server_v1.6.zip"
   },
   "Technoscope-Tv/ntp-server": {
-    "version": "v1.3",
-    "date": "2026-11-29",
-    "page": "https://github.com/Technoscope-Tv/ntp-sunucusu/releases/tag/v1.3",
-    "download": "https://github.com/Technoscope-Tv/ntp-sunucusu/releases/download/v1.3/Technoscope_NTP_Sunucusu_v1.3.zip"
+    "version": "v1.4",
+    "date": "2026-12-03",
+    "page": "https://github.com/Technoscope-Tv/ntp-server/releases/tag/v1.4",
+    "download": "https://github.com/Technoscope-Tv/ntp-server/releases/download/v1.4/Technoscope_NTP_Server_v1.4.zip"
   },
   "Technoscope-Tv/dns-server": {
-    "version": "v1.2",
-    "date": "2026-11-29",
-    "page": "https://github.com/Technoscope-Tv/Dns-sunucusu/releases/tag/v1.2",
-    "download": "https://github.com/Technoscope-Tv/Dns-sunucusu/releases/download/v1.2/Technoscope_DNS_Sunucusu_v1.2.zip"
+    "version": "v1.3",
+    "date": "2026-12-03",
+    "page": "https://github.com/Technoscope-Tv/dns-server/releases/tag/v1.3",
+    "download": "https://github.com/Technoscope-Tv/dns-server/releases/download/v1.3/Technoscope_DNS_Server_v1.3.zip"
   },
   "Technoscope-Tv/ptp-monitor": {
-    "version": "v1.1",
-    "date": "2026-11-29",
-    "page": "https://github.com/Technoscope-Tv/ptp-kontrol/releases/tag/v1.1",
-    "download": "https://github.com/Technoscope-Tv/ptp-kontrol/releases/download/v1.1/Technoscope_PTP_Kontrol_v1.1.zip"
+    "version": "v1.2",
+    "date": "2026-12-03",
+    "page": "https://github.com/Technoscope-Tv/ptp-monitor/releases/tag/v1.2",
+    "download": "https://github.com/Technoscope-Tv/ptp-monitor/releases/download/v1.2/Technoscope_PTP_Monitor_v1.2.zip"
   }
 }
