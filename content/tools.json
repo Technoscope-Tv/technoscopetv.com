@@ -1,7 +1,7 @@
 [
   {
-    "name": "Technoscope IP Ayarla",
-    "repo": "Technoscope-Tv/ip-ayarla",
+    "name": "Technoscope IP Setup",
+    "repo": "Technoscope-Tv/ip-setup",
     "shot_light": "/assets/img/ip-acik.webp",
     "shot_dark": "/assets/img/ip-koyu.webp",
     "desc_tr": "Ağ kartına tek tıkla statik IP, Dante için 169.254 adresi ya da otomatik IP (DHCP) verir.",
@@ -32,8 +32,8 @@
     "manual": true
   },
   {
-    "name": "Technoscope DHCP Sunucusu",
-    "repo": "Technoscope-Tv/dhcp-sunucusu",
+    "name": "Technoscope DHCP Server",
+    "repo": "Technoscope-Tv/dhcp-server",
     "shot_light": "/assets/img/dhcp-acik.webp",
     "shot_dark": "/assets/img/dhcp-koyu.webp",
     "desc_tr": "Router olmayan izole ağlarda cihazlara otomatik IP dağıtır.",
@@ -64,8 +64,8 @@
     "manual": true
   },
   {
-    "name": "Technoscope NTP Sunucusu",
-    "repo": "Technoscope-Tv/ntp-sunucusu",
+    "name": "Technoscope NTP Server",
+    "repo": "Technoscope-Tv/ntp-server",
     "shot_light": "/assets/img/ntp-acik.webp",
     "shot_dark": "/assets/img/ntp-koyu.webp",
     "desc_tr": "Bilgisayarı ağdaki kamera, intercom ve yayın cihazları için saat (NTP) sunucusuna çevirir. İnternet olmayan ağlar için.",
@@ -96,8 +96,8 @@
     "manual": true
   },
   {
-    "name": "Technoscope DNS Sunucusu",
-    "repo": "Technoscope-Tv/dns-sunucusu",
+    "name": "Technoscope DNS Server",
+    "repo": "Technoscope-Tv/dns-server",
     "shot_light": "/assets/img/dns-acik.webp",
     "shot_dark": "/assets/img/dns-koyu.webp",
     "desc_tr": "Yayın ağında cihazlara IP yerine isim kullandırır (kamera1.yayin) ve NMOS cihazlarının registry'yi DNS-SD ile kendiliğinden bulmasını sağlar.",
@@ -128,8 +128,8 @@
     "manual": true
   },
   {
-    "name": "Technoscope PTP Kontrol",
-    "repo": "Technoscope-Tv/ptp-kontrol",
+    "name": "Technoscope PTP Monitor",
+    "repo": "Technoscope-Tv/ptp-monitor",
     "shot_light": "/assets/img/ptp-acik.webp",
     "shot_dark": "/assets/img/ptp-koyu.webp",
     "desc_tr": "Ağdaki PTP saatlerini izler: hangi cihaz grandmaster, kaç master var, hangi domain ve profil kullanılıyor. ST 2110, AES67 ve Dante ağlarında sahada hızlı teşhis için.",

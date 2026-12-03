@@ -55,7 +55,7 @@
         <div><h3>${name}${r.version ? `<span class="ver">${esc(r.version)}</span>` : ''}</h3>
           <p>${esc(pick(a, 'desc'))}</p>
           <ul>${(a.features || []).map(f => `<li>${esc(pick(f))}</li>`).join('')}</ul>
-          <div class="acts"><a class="btn p" href="${esc(dl)}">${esc(t('dl'))}</a>${a.manual ? `<a class="btn" href="/kilavuz.html?arac=${esc(a.repo.split('/')[1].toLowerCase())}&dil=${lang}">${esc({ tr: 'Kılavuz', en: 'Manual', de: 'Handbuch' }[lang])}</a>` : ''}<a class="btn" href="https://github.com/${esc(a.repo)}">${esc(t('src'))}</a></div>
+          <div class="acts"><a class="btn p" href="${esc(dl)}">${esc(t('dl'))}</a>${a.manual ? `<a class="btn" href="/kilavuz.html?arac=${esc(a.repo.split('/')[1].toLowerCase())}&dil=${lang}">${esc({ tr: 'Kılavuz', en: 'Manual', de: 'Handbuch' }[lang])}</a>` : ''}</div>
         </div></article>`;
     }).join('');
   }
