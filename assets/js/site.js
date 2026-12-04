@@ -139,5 +139,22 @@
   if (saved && T[saved]) start = saved;
   else { const n = (navigator.language || '').slice(0, 2); if (n === 'de' || n === 'en') start = n; }
   setLang(start);
+  /* canlı sürüm: yeni sürüm çıkar çıkmaz doğrudan GitHub'dan (10 dk önbellek) */
+  (async () => {
+    let c = null; try { c = JSON.parse(sessionStorage.getItem('ts-rel') || 'null'); } catch (e) { }
+    if (!c || Date.now() - c.t > 600000) {
+      const r = await Promise.all(tools.filter(a => a.repo).map(a => fetch(`https://api.github.com/repos/${a.repo}/releases/latest`).then(x => x.ok ? x.json() : null).catch(() => null).then(j => [a.repo, j])));
+      const d = {};
+      for (const [repo, j] of r) {
+        if (!j || !j.tag_name) continue;
+        const as = (j.assets || []).find(x => /\.(exe|zip|msi)$/i.test(x.name));
+        d[repo] = { version: j.tag_name, date: (j.published_at || '').slice(0, 10), page: j.html_url, download: as ? as.browser_download_url : j.html_url };
+      }
+      c = { t: Date.now(), d }; try { sessionStorage.setItem('ts-rel', JSON.stringify(c)); } catch (e) { }
+    }
+    let ch = false;
+    for (const k in c.d) if (!releases[k] || releases[k].version !== c.d[k].version) { releases[k] = c.d[k]; ch = true; }
+    if (ch) renderTools();
+  })();
   if (videos.length) playVideo(Math.max(0, videos.findIndex(v => !v.short)), false);
 })();
