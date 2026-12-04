@@ -51,7 +51,7 @@
       const dl = r.download || `https://github.com/${a.repo}/releases/latest`;
       const name = esc(a.name);
       return `<article class="app">
-        <div><img class="shot l" src="${esc(url(a.shot_light))}" alt="${name}" loading="lazy"><img class="shot d" src="${esc(url(a.shot_dark || a.shot_light))}" alt="${name}" loading="lazy"></div>
+        <div><img class="shot l" src="${esc(url(a['shot_light_' + lang] || a.shot_light))}" alt="${name}" loading="lazy"><img class="shot d" src="${esc(url(a['shot_dark_' + lang] || a.shot_dark || a.shot_light))}" alt="${name}" loading="lazy"></div>
         <div><h3>${name}${r.version ? `<span class="ver">${esc(r.version)}</span>` : ''}</h3>
           <p>${esc(pick(a, 'desc'))}</p>
           <ul>${(a.features || []).map(f => `<li>${esc(pick(f))}</li>`).join('')}</ul>

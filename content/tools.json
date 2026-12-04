@@ -93,7 +93,11 @@
         "de": "Löst den Konflikt mit dem Windows-Zeitdienst, Excel-Export"
       }
     ],
-    "manual": true
+    "manual": true,
+    "shot_light_en": "/assets/img/ntp-en-acik.webp",
+    "shot_dark_en": "/assets/img/ntp-en-koyu.webp",
+    "shot_light_de": "/assets/img/ntp-de-acik.webp",
+    "shot_dark_de": "/assets/img/ntp-de-koyu.webp"
   },
   {
     "name": "Technoscope DNS Server",
@@ -125,7 +129,11 @@
         "de": "Live-Abfrageprotokoll; zeigt, welches Programm Port 53 belegt"
       }
     ],
-    "manual": true
+    "manual": true,
+    "shot_light_en": "/assets/img/dns-en-acik.webp",
+    "shot_dark_en": "/assets/img/dns-en-koyu.webp",
+    "shot_light_de": "/assets/img/dns-de-acik.webp",
+    "shot_dark_de": "/assets/img/dns-de-koyu.webp"
   },
   {
     "name": "Technoscope PTP Monitor",
@@ -157,7 +165,11 @@
         "de": "Port-Sharing mit Dante Controller; PTP-Master-Modus (Simulator) für Tests und Labor"
       }
     ],
-    "manual": true
+    "manual": true,
+    "shot_light_en": "/assets/img/ptp-en-acik.webp",
+    "shot_dark_en": "/assets/img/ptp-en-koyu.webp",
+    "shot_light_de": "/assets/img/ptp-de-acik.webp",
+    "shot_dark_de": "/assets/img/ptp-de-koyu.webp"
   },
   {
     "name": "Technoscope Tools",
@@ -187,6 +199,46 @@
         "tr": "NTP kontrol, DNS sorgu (SRV dahil), ping ve port testi",
         "en": "NTP check, DNS lookup (incl. SRV), ping and port test",
         "de": "NTP-Prüfung, DNS-Abfrage (inkl. SRV), Ping und Port-Test"
+      }
+    ],
+    "manual": true,
+    "shot_light_en": "/assets/img/tools-en-acik.webp",
+    "shot_dark_en": "/assets/img/tools-en-koyu.webp",
+    "shot_light_de": "/assets/img/tools-de-acik.webp",
+    "shot_dark_de": "/assets/img/tools-de-koyu.webp"
+  },
+  {
+    "name": "Technoscope vMix Guest Panel",
+    "repo": "Technoscope-Tv/Technoscope-Tv-vmix-guest-panel",
+    "shot_light": "/assets/img/vmix-acik.webp",
+    "shot_dark": "/assets/img/vmix-koyu.webp",
+    "shot_light_en": "/assets/img/vmix-en-acik.webp",
+    "shot_dark_en": "/assets/img/vmix-en-koyu.webp",
+    "shot_light_de": "/assets/img/vmix-de-acik.webp",
+    "shot_dark_de": "/assets/img/vmix-de-koyu.webp",
+    "desc_tr": "1–9 konuklu canlı yayınlar için hazır vMix grafiği ve onu yöneten Windows programı. Grafik vMix'e Web Browser girişi olarak eklenir; yazılar programdan girilir, Reload gerekmeden yaklaşık 1 saniyede yayına geçer.",
+    "desc_en": "A ready-made vMix graphic for live shows with 1–9 guests and a Windows program that controls it. Added to vMix as a Web Browser input; text is typed in the program and goes to air in about 1 second, no Reload.",
+    "desc_de": "Fertige vMix-Grafik für Live-Sendungen mit 1–9 Gästen und ein Windows-Programm zur Steuerung. Wird in vMix als Web-Browser-Eingang hinzugefügt; Texte werden im Programm eingegeben und sind in etwa 1 Sekunde auf Sendung, ohne Reload.",
+    "features": [
+      {
+        "tr": "1–9 konuk, farklı yerleşimler (örn. 3 + 2); her konuğa isim / unvan bandı, konuk listesi",
+        "en": "1–9 guests, several layouts (e.g. 3 + 2); name / title strap per guest, guest list",
+        "de": "1–9 Gäste, mehrere Layouts (z. B. 3 + 2); Namens-/Titelbalken pro Gast, Gästeliste"
+      },
+      {
+        "tr": "Alt bant: logo, gündem, kayan yazı, saat, tarih ve yer bilgisi; CANLI rozeti",
+        "en": "Bottom bar: logo, topic, ticker, clock, date and location; LIVE badge",
+        "de": "Unterer Balken: Logo, Thema, Laufschrift, Uhr, Datum und Ort; LIVE-Badge"
+      },
+      {
+        "tr": "Renkler, yazı tipleri ve kendi logonuz; vMix için pencere konumları",
+        "en": "Colours, fonts and your own logo; window positions for vMix",
+        "de": "Farben, Schriften und eigenes Logo; Fensterpositionen für vMix"
+      },
+      {
+        "tr": "2160p ve 1080p, otomatik gönder, F5 kısayolu",
+        "en": "2160p and 1080p, auto send, F5 shortcut",
+        "de": "2160p und 1080p, automatisch senden, Taste F5"
       }
     ],
     "manual": true

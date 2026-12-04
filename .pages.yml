@@ -173,6 +173,26 @@ content:
     type: image
     options:
       media: assets
+  - name: shot_light_en
+    label: Ekran görüntüsü (açık tema, English)
+    type: image
+    options:
+      media: assets
+  - name: shot_dark_en
+    label: Ekran görüntüsü (koyu tema, English)
+    type: image
+    options:
+      media: assets
+  - name: shot_light_de
+    label: Ekran görüntüsü (açık tema, Deutsch)
+    type: image
+    options:
+      media: assets
+  - name: shot_dark_de
+    label: Ekran görüntüsü (koyu tema, Deutsch)
+    type: image
+    options:
+      media: assets
   - name: desc_tr
     label: Açıklama (Türkçe)
     type: text
@@ -196,6 +216,9 @@ content:
     - name: de
       label: Deutsch
       type: string
+  - name: manual
+    label: Kılavuz düğmesi
+    type: boolean
 - name: series
   label: Video serileri
   type: file
