@@ -29,7 +29,11 @@
         "de": "Zweite IP auf derselben Karte, merkt sich Einstellungen"
       }
     ],
-    "manual": true
+    "manual": true,
+    "shot_light_en": "/assets/img/ip-en-acik.webp",
+    "shot_dark_en": "/assets/img/ip-en-koyu.webp",
+    "shot_light_de": "/assets/img/ip-de-acik.webp",
+    "shot_dark_de": "/assets/img/ip-de-koyu.webp"
   },
   {
     "name": "Technoscope DHCP Server",
@@ -61,7 +65,11 @@
         "de": "Unbegrenzte Lease und Wahl der Subnetzmaske"
       }
     ],
-    "manual": true
+    "manual": true,
+    "shot_light_en": "/assets/img/dhcp-en-acik.webp",
+    "shot_dark_en": "/assets/img/dhcp-en-koyu.webp",
+    "shot_light_de": "/assets/img/dhcp-de-acik.webp",
+    "shot_dark_de": "/assets/img/dhcp-de-koyu.webp"
   },
   {
     "name": "Technoscope NTP Server",
