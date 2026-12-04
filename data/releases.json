@@ -36,9 +36,9 @@
     "download": "https://github.com/Technoscope-Tv/technoscope-tools-windows/releases/download/v1.1/Technoscope_Tools_v1.1.zip"
   },
   "Technoscope-Tv/Technoscope-Tv-vmix-guest-panel": {
-    "version": "v1.12",
+    "version": "v1.15",
     "date": "2026-12-04",
-    "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-guest-panel/releases/tag/v1.12",
-    "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-guest-panel/releases/download/v1.12/Technoscope_vMix_Guest_Panel_v1.12.zip"
+    "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-guest-panel/releases/tag/v1.15",
+    "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-guest-panel/releases/download/v1.15/Technoscope_vMix_Guest_Panel_v1.15.zip"
   }
 }
