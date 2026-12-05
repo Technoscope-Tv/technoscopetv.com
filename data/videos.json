@@ -1,5 +1,11 @@
 [
   {
+    "id": "Kzf9pJJqIoU",
+    "title": "MADI: 64 kanal ses tek bir kabloda! 🎯 Kablodan Ağa · Bölüm 2",
+    "short": true,
+    "published": "2026-12-05"
+  },
+  {
     "id": "tVvhth1uuZ0",
     "title": "AES3: Mikrofon kablosu gibi görünür, dijital ses taşır! 🎯 Kablodan Ağa · Bölüm 1",
     "short": true,
@@ -46,11 +52,5 @@
     "title": "Web sitemiz yayında! technoscopetv.com",
     "short": true,
     "published": "2026-11-28"
-  },
-  {
-    "id": "0Apa7ow-0mM",
-    "title": "Neden port açamıyorsun? 🚪 CGNAT · İnternet Nasıl Çalışır? Bölüm 4",
-    "short": true,
-    "published": "2026-11-27"
   }
 ]
