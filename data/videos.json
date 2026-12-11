@@ -1,5 +1,11 @@
 [
   {
+    "id": "2_eYHR8HNcY",
+    "title": "Dante: Tek ağ kablosu, onlarca ses kanalı! 🔌 Ağdaki Ses · Bölüm 1",
+    "short": true,
+    "published": "2026-12-11"
+  },
+  {
     "id": "ZmJ8zmmEv9A",
     "title": "Kadim Dostlar 3. Bölüm",
     "short": false,
@@ -46,11 +52,5 @@
     "title": "AES3: Mikrofon kablosu gibi görünür, dijital ses taşır! 🎯 Kablodan Ağa · Bölüm 1",
     "short": true,
     "published": "2026-12-04"
-  },
-  {
-    "id": "TWzWXWEPoYQ",
-    "title": "Nvidia sürücüsü SSD'ye 5 ayda 27 TB veri yazdı!",
-    "short": true,
-    "published": "2026-11-30"
   }
 ]
