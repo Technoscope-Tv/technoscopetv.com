@@ -216,8 +216,8 @@
     "shot_dark_de": "/assets/img/tools-de-koyu.webp"
   },
   {
-    "name": "Technoscope vMix Guest Panel",
-    "repo": "Technoscope-Tv/Technoscope-Tv-vmix-guest-panel",
+    "name": "Technoscope vMix Panel",
+    "repo": "Technoscope-Tv/Technoscope-Tv-vmix-panel",
     "shot_light": "/assets/img/vmix-acik.webp",
     "shot_dark": "/assets/img/vmix-koyu.webp",
     "shot_light_en": "/assets/img/vmix-en-acik.webp",
