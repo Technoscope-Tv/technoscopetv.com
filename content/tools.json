@@ -180,6 +180,42 @@
     "shot_dark_de": "/assets/img/ptp-de-koyu.webp"
   },
   {
+    "name": "Technoscope ST 2110 Monitor",
+    "repo": "Technoscope-Tv/Technoscope-Tv-ST2110_Mv",
+    "shot_light": "/assets/img/st2110-acik.webp",
+    "shot_dark": "/assets/img/st2110-koyu.webp",
+    "shot_light_en": "/assets/img/st2110-en-acik.webp",
+    "shot_dark_en": "/assets/img/st2110-en-koyu.webp",
+    "shot_light_de": "/assets/img/st2110-de-acik.webp",
+    "shot_dark_de": "/assets/img/st2110-de-koyu.webp",
+    "desc_tr": "ST 2110 görüntü ve ses akışlarını SDP ya da NMOS üzerinden açar. Dört kanalı aynı anda gösterir, sesi dinletir, bir kanalı ikinci monitöre ya da DeckLink'e verir. Bilgisayarda kurulu GStreamer ile çalışır.",
+    "desc_en": "Opens ST 2110 video and audio streams from an SDP or NMOS. Shows four channels at once, plays the audio and sends a channel to a second monitor or DeckLink. Works with GStreamer installed on the computer.",
+    "desc_de": "Öffnet ST-2110-Bild- und Tonstreams per SDP oder NMOS. Zeigt vier Kanäle gleichzeitig, gibt den Ton wieder und schickt einen Kanal auf einen zweiten Monitor oder DeckLink. Arbeitet mit dem installierten GStreamer.",
+    "features": [
+      {
+        "tr": "SDP dosyası, SDP yapıştırma (canlı özet) ve NMOS IS-04 registry'den kaynak seçme",
+        "en": "SDP file, paste SDP (live summary) and pick senders from an NMOS IS-04 registry",
+        "de": "SDP-Datei, SDP einfügen (Live-Übersicht) und Sender aus einer NMOS-IS-04-Registry wählen"
+      },
+      {
+        "tr": "1, 2 ya da 4 kanal; ST 2110-20 görüntü ve ST 2110-30 ses (L24 / L16), bütün ses akışları seçilebilir",
+        "en": "1, 2 or 4 channels; ST 2110-20 video and ST 2110-30 audio (L24 / L16), every audio stream selectable",
+        "de": "1, 2 oder 4 Kanäle; ST-2110-20-Video und ST-2110-30-Audio (L24 / L16), jeder Audiostream wählbar"
+      },
+      {
+        "tr": "Kanal sayısı kadar VU metre, Solo ve kanal başına ses çıkışı (Dante Virtual Soundcard dahil)",
+        "en": "VU meter for every audio channel, Solo and audio output per channel (Dante Virtual Soundcard included)",
+        "de": "VU-Meter für jeden Audiokanal, Solo und Audioausgang pro Kanal (auch Dante Virtual Soundcard)"
+      },
+      {
+        "tr": "İkinci monitörde tam ekran ve DeckLink çıkışı; dahili test vericisi (720p25 1 GbE için)",
+        "en": "Full screen on a second monitor and DeckLink output; built-in test transmitter (720p25 for 1 GbE)",
+        "de": "Vollbild auf zweitem Monitor und DeckLink-Ausgang; eingebauter Testsender (720p25 für 1 GbE)"
+      }
+    ],
+    "manual": true
+  },
+  {
     "name": "Technoscope Tools",
     "repo": "Technoscope-Tv/technoscope-tools-windows",
     "shot_light": "/assets/img/tools-acik.webp",
