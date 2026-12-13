@@ -29,6 +29,12 @@
     "page": "https://github.com/Technoscope-Tv/ptp-monitor/releases/tag/v1.3",
     "download": "https://github.com/Technoscope-Tv/ptp-monitor/releases/download/v1.3/Technoscope_PTP_Monitor_v1.3.zip"
   },
+  "Technoscope-Tv/Technoscope-Tv-ST2110_Mv": {
+    "version": "v1.0",
+    "date": "2026-12-13",
+    "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-ST2110_Mv/releases/tag/v1.0",
+    "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-ST2110_Mv/releases/download/v1.0/Technoscope_ST2110_Monitor_v1.0.zip"
+  },
   "Technoscope-Tv/technoscope-tools-windows": {
     "version": "v1.1",
     "date": "2026-12-04",
