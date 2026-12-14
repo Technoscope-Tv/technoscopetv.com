@@ -24,10 +24,10 @@
     "download": "https://github.com/Technoscope-Tv/dns-server/releases/download/v1.4/Technoscope_DNS_Server_v1.4.zip"
   },
   "Technoscope-Tv/ptp-monitor": {
-    "version": "v1.3",
-    "date": "2026-12-04",
-    "page": "https://github.com/Technoscope-Tv/ptp-monitor/releases/tag/v1.3",
-    "download": "https://github.com/Technoscope-Tv/ptp-monitor/releases/download/v1.3/Technoscope_PTP_Monitor_v1.3.zip"
+    "version": "v1.4",
+    "date": "2026-12-14",
+    "page": "https://github.com/Technoscope-Tv/ptp-monitor/releases/tag/v1.4",
+    "download": "https://github.com/Technoscope-Tv/ptp-monitor/releases/download/v1.4/Technoscope_PTP_Monitor_v1.4.zip"
   },
   "Technoscope-Tv/Technoscope-Tv-ST2110_Mv": {
     "version": "v1.0",
