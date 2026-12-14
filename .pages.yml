@@ -357,6 +357,9 @@ content:
   - name: newVer
     label: Yeni sürüm işareti
     type: text
+  - name: toolsMail
+    label: Programlar: yorum e-posta satırı ({m} = adres)
+    type: text
   - name: downloads
     label: İndirme sayısı ({n} = sayı)
     type: text
@@ -471,6 +474,9 @@ content:
   - name: newVer
     label: Yeni sürüm işareti
     type: text
+  - name: toolsMail
+    label: Programlar: yorum e-posta satırı ({m} = adres)
+    type: text
   - name: downloads
     label: İndirme sayısı ({n} = sayı)
     type: text
@@ -584,6 +590,9 @@ content:
     type: text
   - name: newVer
     label: Yeni sürüm işareti
+    type: text
+  - name: toolsMail
+    label: Programlar: yorum e-posta satırı ({m} = adres)
     type: text
   - name: downloads
     label: İndirme sayısı ({n} = sayı)

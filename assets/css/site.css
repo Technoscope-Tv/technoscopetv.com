@@ -84,6 +84,7 @@ nav .wrap{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wra
 .new::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pvw);box-shadow:0 0 0 3px color-mix(in srgb,var(--pvw) 25%,transparent)}
 .unit .acts{display:flex;gap:8px}
 .tools-note{margin-top:16px}
+.tools-mail{margin:10px 0 0;color:var(--soft)}
 /* videos */
 .vid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:start}
 .series{list-style:none;padding:0;margin:0;display:grid}

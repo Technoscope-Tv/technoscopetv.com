@@ -34,5 +34,6 @@
   "fManuals": "Kılavuzlar",
   "newVer": "Yeni sürüm",
   "manual": "Kılavuz ve ayrıntılar",
-  "downloads": "{n} indirme"
+  "downloads": "{n} indirme",
+  "toolsMail": "Programlarla ilgili yorumlarını ve sorularını lütfen {m} adresine bildir."
 }

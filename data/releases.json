@@ -4,55 +4,55 @@
     "date": "2026-12-04",
     "page": "https://github.com/Technoscope-Tv/ip-setup/releases/tag/v1.21",
     "download": "https://github.com/Technoscope-Tv/ip-setup/releases/download/v1.21/Technoscope_IP_Setup_v1.21.zip",
-    "downloads": 0
+    "downloads": 28
   },
   "Technoscope-Tv/dhcp-server": {
     "version": "v1.7",
     "date": "2026-12-04",
     "page": "https://github.com/Technoscope-Tv/dhcp-server/releases/tag/v1.7",
     "download": "https://github.com/Technoscope-Tv/dhcp-server/releases/download/v1.7/Technoscope_DHCP_Server_v1.7.zip",
-    "downloads": 0
+    "downloads": 21
   },
   "Technoscope-Tv/ntp-server": {
     "version": "v1.5",
     "date": "2026-12-04",
     "page": "https://github.com/Technoscope-Tv/ntp-server/releases/tag/v1.5",
     "download": "https://github.com/Technoscope-Tv/ntp-server/releases/download/v1.5/Technoscope_NTP_Server_v1.5.zip",
-    "downloads": 0
+    "downloads": 31
   },
   "Technoscope-Tv/dns-server": {
     "version": "v1.4",
     "date": "2026-12-04",
     "page": "https://github.com/Technoscope-Tv/dns-server/releases/tag/v1.4",
     "download": "https://github.com/Technoscope-Tv/dns-server/releases/download/v1.4/Technoscope_DNS_Server_v1.4.zip",
-    "downloads": 0
+    "downloads": 22
   },
   "Technoscope-Tv/ptp-monitor": {
     "version": "v1.4",
     "date": "2026-12-14",
     "page": "https://github.com/Technoscope-Tv/ptp-monitor/releases/tag/v1.4",
     "download": "https://github.com/Technoscope-Tv/ptp-monitor/releases/download/v1.4/Technoscope_PTP_Monitor_v1.4.zip",
-    "downloads": 0
+    "downloads": 21
   },
   "Technoscope-Tv/Technoscope-Tv-ST2110_Mv": {
     "version": "v1.1",
     "date": "2026-12-14",
     "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-ST2110_Mv/releases/tag/v1.1",
     "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-ST2110_Mv/releases/download/v1.1/Technoscope_ST2110_Monitor_v1.1.zip",
-    "downloads": 0
+    "downloads": 4
   },
   "Technoscope-Tv/technoscope-tools-windows": {
     "version": "v1.1",
     "date": "2026-12-04",
     "page": "https://github.com/Technoscope-Tv/technoscope-tools-windows/releases/tag/v1.1",
     "download": "https://github.com/Technoscope-Tv/technoscope-tools-windows/releases/download/v1.1/Technoscope_Tools_v1.1.zip",
-    "downloads": 0
+    "downloads": 7
   },
   "Technoscope-Tv/Technoscope-Tv-vmix-panel": {
     "version": "v3.13",
     "date": "2026-12-13",
     "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/tag/v3.13",
     "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/download/v3.13/Technoscope_vMix_Panel_v3.13.zip",
-    "downloads": 0
+    "downloads": 174
   }
 }

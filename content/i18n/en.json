@@ -34,5 +34,6 @@
   "fManuals": "Manuals",
   "newVer": "New version",
   "manual": "Manual and details",
-  "downloads": "{n} downloads"
+  "downloads": "{n} downloads",
+  "toolsMail": "Please send your comments and questions about the tools to {m}."
 }
