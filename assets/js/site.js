@@ -154,7 +154,9 @@
   let start = 'tr';
   let saved = null;
   try { saved = localStorage.getItem('ts-lang'); } catch (e) { }
-  if (saved && T[saved]) start = saved;
+  const qd = new URLSearchParams(location.search).get('dil');
+  if (qd && T[qd]) start = qd;
+  else if (saved && T[saved]) start = saved;
   else { const n = (navigator.language || '').slice(0, 2); if (n === 'de' || n === 'en') start = n; }
   setLang(start);
   /* canlı sürüm: yeni sürüm çıkar çıkmaz doğrudan GitHub'dan (10 dk önbellek) */
