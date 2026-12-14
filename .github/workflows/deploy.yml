@@ -26,6 +26,7 @@ jobs:
           cp -r index.html kilavuz.html CNAME .nojekyll assets content data photos _site/
           [ -d thumbs ] && cp -r thumbs _site/ || true
           [ -f 404.html ] && cp 404.html _site/ || true
+          cp google*.html _site/ 2>/dev/null || true
           python3 scripts/build_sitemap.py _site
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
