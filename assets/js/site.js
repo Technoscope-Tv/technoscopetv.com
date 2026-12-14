@@ -44,14 +44,18 @@
       if (i < 0) i = Math.max(0, withImg.findIndex(g => !kul.has(g.category)));
       small.push(withImg.splice(i, 1)[0]);
     }
-    const tile = (g, cls, tag) => g ? `<div class="tile ${cls}"><img src="${esc(thumb(g.image))}" onerror="this.onerror=null;this.src='${esc(url(g.image))}'" alt="${esc(cap(g))}">${tag ? `<span class="tag">${tag}</span>` : ''}<span class="umd">${esc(cap(g))}</span></div>` : '';
+    // UMD: gerçek multiviewer gibi kısa kaynak adı (kategoriye göre), tam başlık alt/title'da
+    const UMD = { obvan: ['OB VAN', 'OB VAN', 'Ü-WAGEN'], ob: ['OB VAN', 'OB VAN', 'Ü-WAGEN'], reji: ['REJİ', 'GALLERY', 'REGIE'], kablo: ['KABLO', 'CABLE', 'KABEL'], saha: ['SAHA', 'FIELD', 'AUSSEN'], egitim: ['EĞİTİM', 'TRAINING', 'SCHULUNG'] };
+    const used = {};
+    const umd = g => { const n = (UMD[g.category] || ['KAYNAK', 'SOURCE', 'QUELLE'])[{ tr: 0, en: 1, de: 2 }[lang]]; used[n] = (used[n] || 0) + 1; return used[n] > 1 ? `${n} ${used[n]}` : n; };
+    const tile = (g, cls, tag) => g ? `<div class="tile ${cls}" title="${esc(cap(g))}"><img src="${esc(thumb(g.image))}" onerror="this.onerror=null;this.src='${esc(url(g.image))}'" alt="${esc(cap(g))}">${tag ? `<span class="tag">${tag}</span>` : ''}<span class="umd">${esc(umd(g))}</span></div>` : '';
     const meters = [78, 64, 88, 70, 92, 60, 82, 74].map((h, i) => `<i style="--h:${h}%;--d:${(i * .17).toFixed(2)}s"></i>`).join('');
     $('mv').innerHTML = tile(pvw, 't-pvw', 'PVW') + tile(pgm, 't-pgm', 'PGM')
-      + `<div class="tile clock"><b id="clk">--:--:--</b><span id="dat"></span><span class="umd">${esc(t('clockLabel'))}</span></div>`
+      + `<div class="tile clock"><b id="clk">--:--:--</b><span class="umd">${esc(t('clockLabel'))}</span></div>`
       + small.map(g => tile(g, 'sm', '')).join('')
       + `<div class="tile sm"><div class="meters">${meters}</div><span class="umd">AUDIO 1–8</span></div>`; tick();
   }
-  function tick() { const d = new Date(), c = $('clk'), dt = $('dat'); if (!c) return; c.textContent = d.toLocaleTimeString('de-DE', { hour12: false }); dt.textContent = d.toLocaleDateString(locale(), { weekday: 'short', day: 'numeric', month: 'short' }); }
+  function tick() { const d = new Date(), c = $('clk'); if (!c) return; c.textContent = d.toLocaleTimeString('de-DE', { hour12: false }); }
   setInterval(tick, 1000);
 
   /* programs: rack list; ayrıntılar kılavuz sayfasında */

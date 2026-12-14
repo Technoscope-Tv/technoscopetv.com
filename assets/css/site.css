@@ -48,7 +48,7 @@ nav .wrap{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wra
 .mv{background:#02050b;border:1px solid #1b2944;border-radius:8px;padding:8px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;box-shadow:0 30px 80px -30px #000}
 .tile{position:relative;aspect-ratio:16/9;background:#0b1220;overflow:hidden;border:2px solid #111b2e;border-radius:2px}
 .tile img{width:100%;height:100%;object-fit:cover}
-.umd{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.8);color:#fff;font:600 13px var(--display);padding:3px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.umd{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.8);color:#fff;font:600 13px var(--display);letter-spacing:.04em;padding:3px 8px;text-align:center;white-space:nowrap;overflow:hidden}
 .tag{position:absolute;top:8px;left:8px;font:700 13px var(--display);padding:2px 8px;border-radius:2px;color:#fff;letter-spacing:.04em}
 .t-pgm{border-color:var(--tally)}.t-pgm .tag{background:var(--tally)}
 .t-pvw{border-color:var(--pvw)}.t-pvw .tag{background:var(--pvw);color:#03200f}
@@ -144,6 +144,7 @@ footer a:hover{color:#fff}
   .tools{margin-inline-start:auto}
   .hero .top,.vid,.about,.contact .wrap{grid-template-columns:minmax(0,1fr)}
   .hero .acts{justify-content:flex-start}
+  .mv{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:700px){
   .unit{grid-template-columns:96px minmax(0,1fr);padding:14px 16px;align-items:start}
