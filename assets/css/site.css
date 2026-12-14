@@ -50,7 +50,9 @@ nav .wrap{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wra
 @media(prefers-reduced-motion:reduce){.meters i{animation:none}html{scroll-behavior:auto}}
 /* tools */
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.app{background:var(--card);border:1px solid var(--line);border-radius:12px;display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:22px;padding:22px;align-items:start}
+.app{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;container-type:inline-size}
+.app>.in{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:22px;align-items:start}
+@container (max-width:520px){.app>.in{grid-template-columns:minmax(0,1fr)}.app .shot{width:100%}}
 .app .shot{border-radius:6px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.18)}
 .shot.d{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .shot.l{display:none}:root:not([data-theme=light]) .shot.d{display:block}}
@@ -102,7 +104,7 @@ dialog img{width:100%;max-height:78vh;object-fit:contain;background:#000}
 footer{background:#040912;color:#7c8fae;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:18px}
 @media(max-width:900px){.links{display:none}.hero .top,.vid,.about,.contact .wrap{grid-template-columns:minmax(0,1fr)}.hero .acts{justify-content:flex-start}.grid2{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.mv{grid-template-columns:repeat(2,minmax(0,1fr))}.mv .hide-s{display:none}.app{grid-template-columns:minmax(0,1fr)}.app .shot{max-width:320px}.cols,.soc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.mv{grid-template-columns:repeat(2,minmax(0,1fr))}.mv .hide-s{display:none}.cols,.soc{grid-template-columns:minmax(0,1fr)}}
 /* additions: release badge, video list, two addresses */
 .ver{display:inline-block;margin-inline-start:8px;padding:1px 8px;border-radius:4px;background:var(--bg2);border:1px solid var(--line);font:600 13px Barlow,sans-serif;color:var(--soft);vertical-align:middle}
 .vlist{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}

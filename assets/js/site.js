@@ -50,13 +50,13 @@
       const r = releases[a.repo] || {};
       const dl = r.download || `https://github.com/${a.repo}/releases/latest`;
       const name = esc(a.name);
-      return `<article class="app">
+      return `<article class="app"><div class="in">
         <div><img class="shot l" src="${esc(url(a['shot_light_' + lang] || a.shot_light))}" alt="${name}" loading="lazy"><img class="shot d" src="${esc(url(a['shot_dark_' + lang] || a.shot_dark || a.shot_light))}" alt="${name}" loading="lazy"></div>
         <div><h3>${name}${r.version ? `<span class="ver">${esc(r.version)}</span>` : ''}</h3>
           <p>${esc(pick(a, 'desc'))}</p>
           <ul>${(a.features || []).map(f => `<li>${esc(pick(f))}</li>`).join('')}</ul>
           <div class="acts"><a class="btn p" href="${esc(dl)}">${esc(t('dl'))}</a>${a.manual ? `<a class="btn" href="/kilavuz.html?arac=${esc(a.repo.split('/')[1].toLowerCase())}&dil=${lang}">${esc({ tr: 'Kılavuz', en: 'Manual', de: 'Handbuch' }[lang])}</a>` : ''}</div>
-        </div></article>`;
+        </div></div></article>`;
     }).join('');
   }
 
