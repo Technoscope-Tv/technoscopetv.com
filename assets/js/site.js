@@ -19,44 +19,43 @@
   const cap = g => pick(g, 'caption');
   const locale = () => lang === 'en' ? 'en-GB' : lang === 'de' ? 'de-DE' : 'tr-TR';
 
-  /* multiviewer */
+  /* multiviewer: üstte büyük PVW + PGM, altta küçük kaynaklar, saat ve ses metresi */
   function renderMV() {
-    const sel = gallery.filter(g => g.multiviewer && g.multiviewer !== 'none');
-    sel.sort((a, b) => ({ pgm: 0, pvw: 1 }[a.multiviewer] ?? 2) - ({ pgm: 0, pvw: 1 }[b.multiviewer] ?? 2));
-    // Az fotoğraf işaretliyse boş kalmasın: galeriden farklı kategorilerden tamamla
-    const six = sel.slice(0, 6);
-    const kalan = gallery.filter(g => g.image && !six.includes(g));
-    while (six.length < 6 && kalan.length) {
-      const kul = new Set(six.map(g => g.category));
-      const i = Math.max(0, kalan.findIndex(g => !kul.has(g.category)));
-      six.push(kalan.splice(i, 1)[0]);
+    const withImg = gallery.filter(g => g.image);
+    const take = (f) => { const i = withImg.findIndex(f); return i < 0 ? null : withImg.splice(i, 1)[0]; };
+    const pvw = take(g => g.multiviewer === 'pvw') || take(() => true);
+    const pgm = take(g => g.multiviewer === 'pgm') || take(() => true);
+    // küçük kareler: işaretliler önce, sonra farklı kategorilerden
+    const small = [];
+    while (small.length < 4 && withImg.length) {
+      const kul = new Set(small.map(g => g.category));
+      let i = withImg.findIndex(g => g.multiviewer && g.multiviewer !== 'none');
+      if (i < 0) i = Math.max(0, withImg.findIndex(g => !kul.has(g.category)));
+      small.push(withImg.splice(i, 1)[0]);
     }
-    const tiles = six.map((g, i) => {
-      const tag = g.multiviewer === 'pgm' ? 'PGM' : g.multiviewer === 'pvw' ? 'PVW' : '';
-      const cls = tag === 'PGM' ? ' t-pgm' : tag === 'PVW' ? ' t-pvw' : '';
-      return `<div class="tile${cls}${i > 3 ? ' hide-s' : ''}"><img src="${esc(thumb(g.image))}" onerror="this.onerror=null;this.src='${esc(url(g.image))}'" alt="${esc(cap(g))}">${tag ? `<span class="tag">${tag}</span>` : ''}<span class="umd">${esc(cap(g))}</span></div>`;
-    });
+    const tile = (g, cls, tag) => g ? `<div class="tile ${cls}"><img src="${esc(thumb(g.image))}" onerror="this.onerror=null;this.src='${esc(url(g.image))}'" alt="${esc(cap(g))}">${tag ? `<span class="tag">${tag}</span>` : ''}<span class="umd">${esc(cap(g))}</span></div>` : '';
     const meters = [78, 64, 88, 70, 92, 60, 82, 74].map((h, i) => `<i style="--h:${h}%;--d:${(i * .17).toFixed(2)}s"></i>`).join('');
-    tiles.splice(Math.min(3, tiles.length), 0, `<div class="tile clock"><b id="clk">--:--:--</b><span id="dat"></span><span class="umd">${esc(t('clockLabel'))}</span></div>`);
-    tiles.push(`<div class="tile"><div class="meters">${meters}</div><span class="umd">AUDIO 1–8</span></div>`);
-    $('mv').innerHTML = tiles.join(''); tick();
+    const sm = small.map(g => tile(g, 'sm', ''));
+    sm.splice(Math.min(2, sm.length), 0, `<div class="tile clock"><b id="clk">--:--:--</b><span id="dat"></span><span class="umd">${esc(t('clockLabel'))}</span></div>`);
+    sm.push(`<div class="tile sm"><div class="meters">${meters}</div><span class="umd">AUDIO 1–8</span></div>`);
+    $('mv').innerHTML = tile(pvw, 'big t-pvw', 'PVW') + tile(pgm, 'big t-pgm', 'PGM') + sm.join(''); tick();
   }
   function tick() { const d = new Date(), c = $('clk'), dt = $('dat'); if (!c) return; c.textContent = d.toLocaleTimeString('de-DE', { hour12: false }); dt.textContent = d.toLocaleDateString(locale(), { weekday: 'short', day: 'numeric', month: 'short' }); }
   setInterval(tick, 1000);
 
-  /* tools */
+  /* programs: rack list; ayrıntılar kılavuz sayfasında */
+  const isNew = r => r.date && (Date.now() - Date.parse(r.date)) < 7 * 864e5;
   function renderTools() {
     $('toolList').innerHTML = tools.map(a => {
       const r = releases[a.repo] || {};
       const dl = r.download || `https://github.com/${a.repo}/releases/latest`;
       const name = esc(a.name);
-      return `<article class="app"><div class="in">
-        <div><img class="shot l" src="${esc(url(a['shot_light_' + lang] || a.shot_light))}" alt="${name}" loading="lazy"><img class="shot d" src="${esc(url(a['shot_dark_' + lang] || a.shot_dark || a.shot_light))}" alt="${name}" loading="lazy"></div>
-        <div><h3>${name}${r.version ? `<span class="ver">${esc(r.version)}</span>` : ''}</h3>
-          <p>${esc(pick(a, 'desc'))}</p>
-          <ul>${(a.features || []).map(f => `<li>${esc(pick(f))}</li>`).join('')}</ul>
-          <div class="acts"><a class="btn p" href="${esc(dl)}">${esc(t('dl'))}</a>${a.manual ? `<a class="btn" href="/kilavuz.html?arac=${esc(a.repo.split('/')[1].toLowerCase())}&dil=${lang}">${esc({ tr: 'Kılavuz', en: 'Manual', de: 'Handbuch' }[lang])}</a>` : ''}</div>
-        </div></div></article>`;
+      const man = `/kilavuz.html?arac=${esc(a.repo.split('/')[1].toLowerCase())}&dil=${lang}`;
+      return `<li class="unit">
+        <a class="th" href="${man}" tabindex="-1" aria-hidden="true"><img class="shot l" src="${esc(url(a['shot_light_' + lang] || a.shot_light))}" alt="" loading="lazy"><img class="shot d" src="${esc(url(a['shot_dark_' + lang] || a.shot_dark || a.shot_light))}" alt="" loading="lazy"></a>
+        <div><h3><a href="${man}">${name}</a>${r.version ? `<span class="ver">${esc(r.version)}</span>` : ''}${isNew(r) ? `<span class="new">${esc(t('newVer'))}</span>` : ''}</h3>
+          <p>${esc(pick(a, 'desc'))}</p></div>
+        <div class="acts"><a class="btn" href="${man}">${esc(t('manual'))}</a><a class="btn p" href="${esc(dl)}">${esc(t('dl'))}</a></div></li>`;
     }).join('');
   }
 
@@ -94,7 +93,6 @@
 
   /* about + contact */
   function renderAbout() {
-    $('years').textContent = profile.years ?? '';
     $('pname').textContent = profile.name || 'Kamil Özgen';
     $('role').textContent = profile.role || '';
     $('expertise').innerHTML = (profile.expertise || []).map(x => `<li>${esc(pick(x))}</li>`).join('');
@@ -128,7 +126,12 @@
   $('langs').addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (b) setLang(b.dataset.l); });
   const root = document.documentElement, tb = $('theme');
   const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-  const syncTheme = () => tb.textContent = isDark() ? '☀' : '☾';
+  const ICON = { sun: '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>', moon: '<svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>' };
+  const syncTheme = () => tb.innerHTML = isDark() ? ICON.sun : ICON.moon;
+  /* mobil menü */
+  const nav = document.querySelector('nav'), mb = $('menu');
+  mb.onclick = () => { const o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o); };
+  $('links').addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); } });
   tb.onclick = () => { root.dataset.theme = isDark() ? 'light' : 'dark'; syncTheme(); try { localStorage.setItem('ts-theme', root.dataset.theme); } catch (e) { } };
   syncTheme();
   $('yr').textContent = new Date().getFullYear();

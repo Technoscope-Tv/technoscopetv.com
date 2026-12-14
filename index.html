@@ -4,11 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google" content="notranslate">
-<title>Technoscope</title>
+<title>Technoscope · Kamil Özgen</title>
 <meta name="description" content="Kamil Özgen'in yayın teknolojisi kanalı: vMix, Dante, canlı yayın, ücretsiz Windows araçları ve yayın mühendisliği deneyimi.">
 <meta property="og:title" content="Technoscope · Kamil Özgen">
 <meta property="og:description" content="Yayın, ağ ve dijital teknoloji, anlaşılır Türkçeyle. vMix, Dante, canlı yayın ve ücretsiz Windows araçları.">
-<meta property="og:image" content="https://technoscopetv.com/assets/img/logo.webp">
+<meta property="og:image" content="https://technoscopetv.com/assets/img/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://technoscopetv.com/">
 <link rel="icon" href="/assets/img/favicon.png">
 <meta name="apple-mobile-web-app-title" content="Technoscope">
@@ -24,7 +28,7 @@
 <nav>
   <div class="wrap">
     <a class="brand" href="#top"><img src="/assets/img/logo.webp" alt="">Technoscope</a>
-    <div class="links">
+    <div class="links" id="links">
       <a href="#araclar" data-t="nTools">Programlar</a>
       <a href="#videolar" data-t="nVideos">Videolar</a>
       <a href="#projeler" data-t="nProjects">Sahadan</a>
@@ -33,7 +37,8 @@
     </div>
     <div class="tools" id="langs">
       <button data-l="tr" aria-pressed="true">TR</button><button data-l="en" aria-pressed="false">EN</button><button data-l="de" aria-pressed="false">DE</button>
-      <button id="theme" aria-label="Tema" title="Tema">☾</button>
+      <button id="theme" aria-label="Tema" title="Tema"></button>
+      <button class="menu" id="menu" aria-label="Menü" aria-expanded="false" aria-controls="links"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </nav>
@@ -42,7 +47,7 @@
   <div class="wrap">
     <div class="top">
       <div>
-        <h1 data-t="h1">Yayın, ağ ve dijital teknoloji, anlaşılır Türkçeyle</h1>
+        <h1 data-t="h1">33 yıldır yayın sistemleri kuruyorum.</h1>
         <p class="lead" data-t="lead"></p>
       </div>
       <div class="acts">
@@ -56,15 +61,15 @@
 
 <section class="band" id="araclar">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="tools-head">
       <div>
         <h2 data-t="toolsH">Ücretsiz programlar</h2>
         <p class="lead" data-t="toolsLead"></p>
       </div>
+      <div class="frame"><video id="toolVid" controls playsinline preload="none"></video></div>
     </div>
-    <div class="frame tanitim"><video id="toolVid" controls playsinline preload="none"></video></div>
-    <div class="grid2" id="toolList"></div>
-    <p class="small" data-t="toolsNote"></p>
+    <ul class="rack" id="toolList"></ul>
+    <p class="small tools-note" data-t="toolsNote"></p>
   </div>
 </section>
 
@@ -103,9 +108,8 @@
 <section class="band alt" id="hakkinda">
   <div class="wrap about">
     <div>
-      <div class="big"><span id="years"></span><small data-t="years">yıl yayın mühendisliği</small></div>
-      <h2 style="margin-top:22px" id="pname">Kamil Özgen</h2>
-      <p class="lead" id="role"></p>
+      <h2 id="pname">Kamil Özgen</h2>
+      <p class="role" id="role"></p>
     </div>
     <div>
       <p data-t="ab1"></p>
@@ -121,16 +125,16 @@
   <div class="wrap">
     <div>
       <h2 data-t="ctH">İletişim</h2>
-      <p class="lead" style="color:#a9bbd4" data-t="ctLead"></p>
+      <p class="lead" data-t="ctLead"></p>
       <div class="mails" id="mails"></div>
     </div>
     <div class="soc" id="soc"></div>
   </div>
 </section>
 
-<footer><div class="wrap"><span>© <span id="yr">2026</span> Kamil Özgen · Technoscope</span><span>technoscopetv.com</span></div></footer>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Kamil Özgen</span><div class="fl"><a href="/kilavuz.html" data-t="fManuals">Kılavuzlar</a><a href="https://www.youtube.com/@Technoscope_Tv">YouTube</a><a href="https://github.com/Technoscope-Tv">GitHub</a><a href="mailto:info@technoscopetv.com">info@technoscopetv.com</a></div></div></footer>
 
-<dialog id="dlg"><img id="dimg" alt=""><div class="dlg-bar"><button id="prev" aria-label="Önceki">‹</button><p id="dcap"></p><button id="next" aria-label="Sonraki">›</button><button id="close" aria-label="Kapat">✕</button></div></dialog>
+<dialog id="dlg"><img id="dimg" alt=""><div class="dlg-bar"><button id="prev" aria-label="Önceki"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><p id="dcap"></p><button id="next" aria-label="Sonraki"><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button><button id="close" aria-label="Kapat"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></dialog>
 
 <script src="/assets/js/site.js"></script>
 </body>

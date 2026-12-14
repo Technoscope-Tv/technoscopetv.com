@@ -1,11 +1,11 @@
 {
   "nTools": "Tools",
   "nVideos": "Videos",
-  "nProjects": "Projects",
+  "nProjects": "From the field",
   "nAbout": "About",
   "nContact": "Contact",
-  "h1": "Broadcast, networking and digital technology, explained plainly",
-  "lead": "The channel of Kamil Özgen, a broadcast engineer who has built OB vans, control rooms and IP audio/video systems for {years} years. Videos on vMix, Dante, live production and drones; free Windows tools.",
+  "h1": "Building broadcast systems for {years} years.",
+  "lead": "OB vans, control rooms and IP audio/video networks. On Technoscope I explain what I have learned in plain language and share the tools I use in the field for free.",
   "watch": "Watch on YouTube",
   "getTools": "Free Tools",
   "toolsH": "Free tools",
@@ -30,5 +30,10 @@
   "clockLabel": "STATION CLOCK",
   "latest": "Latest videos",
   "kamilMail": "Personal",
-  "infoMail": "General"
+  "infoMail": "General",
+  "fManuals": "Manuals",
+  "newVer": "New version",
+  "manual": "Manual and details",
+  "comH": "Comments and questions",
+  "comLead": "Write a question or suggestion about the tool. Comments appear after approval."
 }

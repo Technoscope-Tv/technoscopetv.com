@@ -133,6 +133,9 @@ content:
   - name: email_personal
     label: Kişisel e-posta
     type: string
+  - name: cusdis_app_id
+    label: Cusdis App ID (kılavuz yorumları)
+    type: string
   - name: youtube
     label: YouTube adresi
     type: string
@@ -348,6 +351,21 @@ content:
   - name: infoMail
     label: Genel
     type: text
+  - name: fManuals
+    label: Altbilgi: Kılavuzlar
+    type: text
+  - name: newVer
+    label: Yeni sürüm işareti
+    type: text
+  - name: manual
+    label: Kılavuz butonu
+    type: text
+  - name: comH
+    label: Kılavuz: yorum başlığı
+    type: text
+  - name: comLead
+    label: Kılavuz: yorum açıklaması
+    type: text
 - name: texts_en
   label: Site metinleri · English
   type: file
@@ -450,6 +468,21 @@ content:
   - name: infoMail
     label: Genel
     type: text
+  - name: fManuals
+    label: Altbilgi: Kılavuzlar
+    type: text
+  - name: newVer
+    label: Yeni sürüm işareti
+    type: text
+  - name: manual
+    label: Kılavuz butonu
+    type: text
+  - name: comH
+    label: Kılavuz: yorum başlığı
+    type: text
+  - name: comLead
+    label: Kılavuz: yorum açıklaması
+    type: text
 - name: texts_de
   label: Site metinleri · Deutsch
   type: file
@@ -551,4 +584,19 @@ content:
     type: text
   - name: infoMail
     label: Genel
+    type: text
+  - name: fManuals
+    label: Altbilgi: Kılavuzlar
+    type: text
+  - name: newVer
+    label: Yeni sürüm işareti
+    type: text
+  - name: manual
+    label: Kılavuz butonu
+    type: text
+  - name: comH
+    label: Kılavuz: yorum başlığı
+    type: text
+  - name: comLead
+    label: Kılavuz: yorum açıklaması
     type: text

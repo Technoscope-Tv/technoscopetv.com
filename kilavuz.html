@@ -6,6 +6,11 @@
 <meta name="google" content="notranslate">
 <title>Kılavuz · Technoscope</title>
 <meta name="description" content="Technoscope Windows araçlarının kullanım kılavuzları · User manuals · Handbücher">
+<meta property="og:title" content="Kılavuz · Technoscope">
+<meta property="og:image" content="https://technoscopetv.com/assets/img/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/img/favicon.png">
 <meta name="apple-mobile-web-app-title" content="Technoscope">
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
@@ -15,7 +20,7 @@
 <link rel="stylesheet" href="/assets/css/site.css">
 <script>try{var t=localStorage.getItem('ts-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-.man{max-width:860px;margin:0 auto;padding:28px max(5vw,16px) 64px}
+.man{max-width:820px;margin:0 auto;padding:28px max(5vw,16px) 64px}
 .man h1{font-size:clamp(30px,4vw,42px);margin:8px 0 6px}
 .man h2{font-size:28px;margin:44px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
 .man h3{font-size:21px;margin:26px 0 8px}
@@ -31,16 +36,29 @@
 .toc a{display:inline-block;padding:4px 10px;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-size:15px}
 .toc a:hover{border-color:var(--blue)}
 .pick{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.back{display:inline-flex;align-items:center;gap:4px;margin-inline-start:auto;color:#c3d0e4;text-decoration:none;font-weight:500}
+.back:hover{color:#fff}
+@media(max-width:900px){.back{margin-inline-start:auto}.tools{margin-inline-start:0}}
+.sum{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px 28px;align-items:start;margin:20px 0 8px;padding:20px;border:1px solid var(--line);border-radius:10px;background:var(--bg2)}
+.sum .lead{margin-top:0;font-size:17px;line-height:1.5}
+.sum ul{font-size:16px}
+.man .sum img{margin:0;max-width:100%}
+.sum ul{margin:.4em 0 1em;padding-inline-start:18px;color:var(--soft)}
+.sum .acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){.sum{grid-template-columns:minmax(0,1fr)}}
+.com{margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
+.man .com h2{margin:0 0 4px;padding:0;border:0}
+.com p{color:var(--soft);margin-top:0}
 </style>
 </head>
 <body>
 <nav>
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/img/logo.webp" alt="">Technoscope</a>
-    <div class="links"><a href="/#araclar" id="back">Programlar</a></div>
+    <a class="back" href="/#araclar"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg><span id="back">Programlar</span></a>
     <div class="tools" id="langs">
       <button data-l="tr" aria-pressed="true">TR</button><button data-l="en" aria-pressed="false">EN</button><button data-l="de" aria-pressed="false">DE</button>
-      <button id="theme" aria-label="Tema" title="Tema">☾</button>
+      <button id="theme" aria-label="Tema" title="Tema"></button>
     </div>
   </div>
 </nav>
@@ -51,18 +69,53 @@
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const L = {
-    tr: { back: 'Programlar', title: 'Kılavuz', choose: 'Kılavuzunu okumak istediğiniz aracı seçin.', err: 'Kılavuz yüklenemedi. GitHub\'da okuyun:', dl: 'İndir' },
-    en: { back: 'Software', title: 'Manual', choose: 'Choose the tool whose manual you want to read.', err: 'The manual could not be loaded. Read it on GitHub:', dl: 'Download' },
-    de: { back: 'Programme', title: 'Handbuch', choose: 'Wählen Sie das Werkzeug, dessen Handbuch Sie lesen möchten.', err: 'Das Handbuch konnte nicht geladen werden. Auf GitHub lesen:', dl: 'Download' }
+    tr: { back: 'Programlar', title: 'Kılavuz', choose: 'Kılavuzunu okumak istediğiniz aracı seçin.', err: 'Kılavuz yüklenemedi. GitHub\'da okuyun:', dl: 'İndir', src: 'Kaynak kodu' },
+    en: { back: 'Software', title: 'Manual', choose: 'Choose the tool whose manual you want to read.', err: 'The manual could not be loaded. Read it on GitHub:', dl: 'Download', src: 'Source code' },
+    de: { back: 'Programme', title: 'Handbuch', choose: 'Wählen Sie das Werkzeug, dessen Handbuch Sie lesen möchten.', err: 'Das Handbuch konnte nicht geladen werden. Auf GitHub lesen:', dl: 'Herunterladen', src: 'Quellcode' }
+  };
+  /* Cusdis yorum dizgileri (cusdis/widget/lang'dan) */
+  const CL = {
+    tr: { powered_by: 'Cusdis ile çalışır', post_comment: 'Yorumu gönder', loading: 'Yükleniyor', email: 'E-posta (isteğe bağlı)', nickname: 'İsim', reply_placeholder: 'Yanıtla...', reply_btn: 'Yanıtla', sending: 'gönderiliyor...', mod_badge: 'MOD', content_is_required: 'Yorum yazmalısın', nickname_is_required: 'İsim yazmalısın', comment_has_been_sent: 'Yorumun gönderildi. Onaylandıktan sonra görünecek.' },
+    en: { powered_by: 'Comments powered by Cusdis', post_comment: 'Post comment', loading: 'Loading', email: 'Email (optional)', nickname: 'Name', reply_placeholder: 'Reply...', reply_btn: 'Reply', sending: 'sending...', mod_badge: 'MOD', content_is_required: 'Write a comment first', nickname_is_required: 'Enter your name', comment_has_been_sent: 'Your comment was sent. It will appear after approval.' },
+    de: { powered_by: 'Kommentare mit Cusdis', post_comment: 'Kommentar senden', loading: 'Lädt', email: 'E-Mail (optional)', nickname: 'Name', reply_placeholder: 'Antworten...', reply_btn: 'Antworten', sending: 'wird gesendet...', mod_badge: 'MOD', content_is_required: 'Bitte einen Kommentar schreiben', nickname_is_required: 'Bitte einen Namen eingeben', comment_has_been_sent: 'Dein Kommentar wurde gesendet. Er erscheint nach der Freigabe.' }
   };
   const q = new URLSearchParams(location.search);
   const arac = (q.get('arac') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');
   let lang = q.get('dil');
   if (!L[lang]) { try { lang = localStorage.getItem('ts-lang'); } catch (e) { } }
   if (!L[lang]) { const n = (navigator.language || '').slice(0, 2); lang = n === 'de' || n === 'en' ? n : 'tr'; }
-  let tools = [];
-  try { tools = await (await fetch('/content/tools.json', { cache: 'no-cache' })).json(); } catch (e) { }
-  const tool = tools.find(t => t.repo.split('/')[1].toLowerCase() === arac && t.manual);
+  const get = async (p, fb) => { try { const r = await fetch(p, { cache: 'no-cache' }); if (!r.ok) throw 0; return await r.json(); } catch (e) { return fb; } };
+  const [tools, releases, profile, T] = await Promise.all([get('/content/tools.json', []), get('/data/releases.json', {}), get('/content/profile.json', {}),
+    Promise.all(['tr', 'en', 'de'].map(l => get(`/content/i18n/${l}.json`, {}))).then(([tr, en, de]) => ({ tr, en, de }))]);
+  const tx = k => T[lang][k] || T.tr[k] || '';
+  const tool = tools.find(t => t.repo.split('/')[1].toLowerCase() === arac);
+  const pick = (o, b) => o[b ? b + '_' + lang : lang] || o[b ? b + '_tr' : 'tr'] || '';
+  const root = document.documentElement;
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+
+  function summary() {
+    const r = releases[tool.repo] || {};
+    const dl = r.download || `https://github.com/${tool.repo}/releases/latest`;
+    const fresh = r.date && (Date.now() - Date.parse(r.date)) < 7 * 864e5;
+    return `<div class="sum"><div><img class="shot l" src="${esc(tool['shot_light_' + lang] || tool.shot_light)}" alt="${esc(tool.name)}"><img class="shot d" src="${esc(tool['shot_dark_' + lang] || tool.shot_dark || tool.shot_light)}" alt="${esc(tool.name)}"></div>
+      <div><p class="lead">${esc(pick(tool, 'desc'))}</p><ul>${(tool.features || []).map(f => `<li>${esc(pick(f))}</li>`).join('')}</ul>
+      <div class="acts"><a class="btn p" href="${esc(dl)}">${L[lang].dl}${r.version ? ' ' + esc(r.version) : ''}</a><a class="btn" href="https://github.com/${esc(tool.repo)}">${L[lang].src}</a>${fresh ? `<span class="new">${esc(tx('newVer'))}</span>` : ''}</div></div></div>`;
+  }
+  /* Cusdis: App ID Pages CMS > Hakkımda ve iletişim > Cusdis App ID alanından gelir; boşsa yorum bölümü gösterilmez */
+  let cusdisLoaded = null;
+  function comments() {
+    if (!profile.cusdis_app_id || !tool) return;
+    const box = document.createElement('section'); box.className = 'com';
+    const page = tool.repo.split('/')[1].toLowerCase();
+    box.innerHTML = `<h2>${esc(tx('comH'))}</h2><p>${esc(tx('comLead'))}</p><div id="cusdis_thread"></div>`;
+    $('man').appendChild(box);
+    const el = box.querySelector('#cusdis_thread');
+    Object.assign(el.dataset, { host: 'https://cusdis.com', appId: profile.cusdis_app_id, pageId: page, pageUrl: 'https://technoscopetv.com/kilavuz.html?arac=' + page, pageTitle: tool.name, theme: isDark() ? 'dark' : 'light' });
+    window.CUSDIS_LOCALE = CL[lang];
+    window.CUSDIS_PREVENT_INITIAL_RENDER = true;
+    cusdisLoaded = cusdisLoaded || new Promise(ok => { const s = document.createElement('script'); s.src = 'https://cusdis.com/js/cusdis.es.js'; s.async = true; s.onload = ok; document.head.appendChild(s); });
+    cusdisLoaded.then(() => window.CUSDIS && window.CUSDIS.renderTo(el));
+  }
 
   function inline(s) {
     return esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
@@ -111,23 +164,28 @@
     $('back').textContent = L[lang].back;
     if (!tool) {
       document.title = L[lang].title + ' · Technoscope';
-      const list = tools.filter(t => t.manual);
+      const list = tools;
       $('man').innerHTML = `<h1>${L[lang].title}</h1><p>${L[lang].choose}</p><div class="pick">` +
         list.map(t => `<a class="btn" href="?arac=${t.repo.split('/')[1].toLowerCase()}">${esc(t.name)}</a>`).join('') + '</div>';
       return;
     }
     const base = `https://raw.githubusercontent.com/${tool.repo}/main/kilavuz/`;
     try {
+      if (!tool.manual) throw 0;
       const r = await fetch(base + lang + '.md', { cache: 'no-cache' });
       if (!r.ok) throw 0;
       $('man').innerHTML = md2html(await r.text(), base);
-      const h1 = $('man').querySelector('h1');
-      document.title = (h1 ? h1.textContent : tool.name) + ' · Technoscope';
+      let h1 = $('man').querySelector('h1');
+      if (!h1) { $('man').insertAdjacentHTML('afterbegin', `<h1>${esc(tool.name)}</h1>`); h1 = $('man').querySelector('h1'); }
+      h1.insertAdjacentHTML('afterend', summary());
+      document.title = h1.textContent + ' · Technoscope';
       if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
     } catch (e) {
       const gh = `https://github.com/${tool.repo}/blob/main/kilavuz/${lang}.md`;
-      $('man').innerHTML = `<h1>${esc(tool.name)}</h1><p>${L[lang].err} <a href="${gh}">${gh}</a></p>`;
+      document.title = tool.name + ' · Technoscope';
+      $('man').innerHTML = `<h1>${esc(tool.name)}</h1>${summary()}` + (tool.manual ? `<p>${L[lang].err} <a href="${gh}">${gh}</a></p>` : '');
     }
+    comments();
   }
 
   $('langs').addEventListener('click', e => {
@@ -136,10 +194,14 @@
     const u = new URL(location); u.searchParams.set('dil', lang); u.hash = ''; history.replaceState(null, '', u);
     render();
   });
-  const root = document.documentElement, tb = $('theme');
-  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-  const sync = () => tb.textContent = isDark() ? '☀' : '☾';
-  tb.onclick = () => { root.dataset.theme = isDark() ? 'light' : 'dark'; sync(); try { localStorage.setItem('ts-theme', root.dataset.theme); } catch (e) { } };
+  const tb = $('theme');
+  const sync = () => tb.innerHTML = isDark()
+    ? '<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
+    : '<svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>';
+  tb.onclick = () => {
+    root.dataset.theme = isDark() ? 'light' : 'dark'; sync(); try { localStorage.setItem('ts-theme', root.dataset.theme); } catch (e) { }
+    const el = $('cusdis_thread'); if (el && window.CUSDIS) { el.dataset.theme = isDark() ? 'dark' : 'light'; window.CUSDIS.setTheme(el.dataset.theme); }
+  };
   sync();
   render();
 })();

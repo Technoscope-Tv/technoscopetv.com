@@ -1,11 +1,11 @@
 {
   "nTools": "Programlar",
   "nVideos": "Videolar",
-  "nProjects": "Projeler",
+  "nProjects": "Sahadan",
   "nAbout": "Hakkımda",
   "nContact": "İletişim",
-  "h1": "Yayın, ağ ve dijital teknoloji, anlaşılır Türkçeyle",
-  "lead": "{years} yıldır canlı yayın araçları, rejiler ve IP ses/görüntü sistemleri kuran yayın mühendisi Kamil Özgen'in kanalı. vMix, Dante, canlı yayın ve drone üzerine videolar; ücretsiz Windows araçları.",
+  "h1": "{years} yıldır yayın sistemleri kuruyorum.",
+  "lead": "Canlı yayın araçları, rejiler ve IP ses/görüntü ağları. Technoscope'ta öğrendiklerimi anlaşılır Türkçeyle anlatıyor, sahada kullandığım programları ücretsiz paylaşıyorum.",
   "watch": "YouTube'da izle",
   "getTools": "Ücretsiz programlar",
   "toolsH": "Ücretsiz programlar",
@@ -30,5 +30,10 @@
   "clockLabel": "YAYIN SAATİ",
   "latest": "Son videolar",
   "kamilMail": "Kişisel",
-  "infoMail": "Genel"
+  "infoMail": "Genel",
+  "fManuals": "Kılavuzlar",
+  "newVer": "Yeni sürüm",
+  "manual": "Kılavuz ve ayrıntılar",
+  "comH": "Yorumlar ve sorular",
+  "comLead": "Programla ilgili sorunu ya da önerini yaz. Yorumlar onaylandıktan sonra görünür."
 }

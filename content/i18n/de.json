@@ -1,11 +1,11 @@
 {
   "nTools": "Programme",
   "nVideos": "Videos",
-  "nProjects": "Projekte",
+  "nProjects": "Aus der Praxis",
   "nAbout": "Über mich",
   "nContact": "Kontakt",
-  "h1": "Sendetechnik, Netzwerke und digitale Technik – verständlich erklärt",
-  "lead": "Der Kanal von Kamil Özgen, Broadcast-Ingenieur mit {years} Jahren Erfahrung im Bau von Übertragungswagen, Regien und IP-Audio-/Videosystemen. Videos zu vMix, Dante, Live-Produktion und Drohnen; kostenlose Windows-Tools.",
+  "h1": "Seit {years} Jahren baue ich Sendesysteme.",
+  "lead": "Übertragungswagen, Regien und IP-Audio-/Videonetze. Auf Technoscope erkläre ich verständlich, was ich gelernt habe, und teile meine Werkzeuge aus der Praxis kostenlos.",
   "watch": "Auf YouTube ansehen",
   "getTools": "Kostenlose Programme",
   "toolsH": "Kostenlose Programme",
@@ -30,5 +30,10 @@
   "clockLabel": "SENDEZEIT",
   "latest": "Neueste Videos",
   "kamilMail": "Persönlich",
-  "infoMail": "Allgemein"
+  "infoMail": "Allgemein",
+  "fManuals": "Handbücher",
+  "newVer": "Neue Version",
+  "manual": "Handbuch und Details",
+  "comH": "Kommentare und Fragen",
+  "comLead": "Schreib eine Frage oder einen Vorschlag zum Programm. Kommentare erscheinen nach der Freigabe."
 }

@@ -9,7 +9,7 @@ Kamil Özgen'in technoscope sitesi. GitHub Pages'te yayınlanıyor, içerik **Pa
 3. Soldaki menü:
    - **Sahadan (galeri):** fotoğraf ekle/çıkar, sırayı sürükle-bırak ile değiştir, TR/EN/DE başlık yaz, kategori seç. *Multiviewer* alanı fotoğrafın üstteki multiviewer bölümünde görünüp görünmeyeceğini belirler (1 PGM, 1 PVW, 4 normal kare idealdir).
    - **Galeri kategorileri:** kategori adları. Yeni kategori eklersen `.pages.yml` içindeki kategori listesine de eklenmeli.
-   - **Hakkımda ve iletişim:** deneyim yılı, unvan, uzmanlık alanları, ülkeler, e-posta adresleri, sosyal medya.
+   - **Hakkımda ve iletişim:** deneyim yılı, unvan, uzmanlık alanları, ülkeler, e-posta adresleri, sosyal medya. *Cusdis App ID* alanı kılavuz sayfalarındaki yorum bölümünü açar (boşsa yorum bölümü görünmez).
    - **Araçlar:** program açıklamaları ve özellikleri. Sürüm numarası ve indirme linki GitHub Releases'tan otomatik gelir.
    - **Video serileri:** Videolar bölümündeki seri kartları.
    - **Site metinleri (TR/EN/DE):** başlıklar ve paragraflar. `{years}` yazan yere deneyim yılı otomatik yazılır.
@@ -36,5 +36,9 @@ thumbs/                  otomatik küçük kopyalar (elle düzenleme)
 scripts/                 otomasyon betikleri
 tools/foto-secici.html   bilgisayarda açılan fotoğraf seçme aracı (siteye yüklenmez)
 ```
+
+## Kılavuz yorumları (Cusdis)
+
+Her programın kılavuz sayfasının altında yorum bölümü var. Yorumlar https://cusdis.com panelinde onaylanmadan sitede görünmez. Yeni yorum gelince e-posta bildirimi panelden açılır.
 
 Yayına girmeden önce fotoğraflarda müşteri logosu, ekranda görünen bilgi veya yaka kartı olmadığını kontrol et.
