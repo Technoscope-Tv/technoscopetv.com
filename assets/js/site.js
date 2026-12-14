@@ -19,7 +19,7 @@
   const cap = g => pick(g, 'caption');
   const locale = () => lang === 'en' ? 'en-GB' : lang === 'de' ? 'de-DE' : 'tr-TR';
 
-  /* multiviewer: üstte büyük PVW + PGM, altta küçük kaynaklar, saat ve ses metresi */
+  /* multiviewer: tek sıra; PVW, PGM, saat, iki kaynak, ses metresi */
   function renderMV() {
     const withImg = gallery.filter(g => g.image);
     const take = (f) => { const i = withImg.findIndex(f); return i < 0 ? null : withImg.splice(i, 1)[0]; };
@@ -27,7 +27,7 @@
     const pgm = take(g => g.multiviewer === 'pgm') || take(() => true);
     // küçük kareler: işaretliler önce, sonra farklı kategorilerden
     const small = [];
-    while (small.length < 4 && withImg.length) {
+    while (small.length < 2 && withImg.length) {
       const kul = new Set(small.map(g => g.category));
       let i = withImg.findIndex(g => g.multiviewer && g.multiviewer !== 'none');
       if (i < 0) i = Math.max(0, withImg.findIndex(g => !kul.has(g.category)));
@@ -35,10 +35,10 @@
     }
     const tile = (g, cls, tag) => g ? `<div class="tile ${cls}"><img src="${esc(thumb(g.image))}" onerror="this.onerror=null;this.src='${esc(url(g.image))}'" alt="${esc(cap(g))}">${tag ? `<span class="tag">${tag}</span>` : ''}<span class="umd">${esc(cap(g))}</span></div>` : '';
     const meters = [78, 64, 88, 70, 92, 60, 82, 74].map((h, i) => `<i style="--h:${h}%;--d:${(i * .17).toFixed(2)}s"></i>`).join('');
-    const sm = small.map(g => tile(g, 'sm', ''));
-    sm.splice(Math.min(2, sm.length), 0, `<div class="tile clock"><b id="clk">--:--:--</b><span id="dat"></span><span class="umd">${esc(t('clockLabel'))}</span></div>`);
-    sm.push(`<div class="tile sm"><div class="meters">${meters}</div><span class="umd">AUDIO 1–8</span></div>`);
-    $('mv').innerHTML = tile(pvw, 'big t-pvw', 'PVW') + tile(pgm, 'big t-pgm', 'PGM') + sm.join(''); tick();
+    $('mv').innerHTML = tile(pvw, 't-pvw', 'PVW') + tile(pgm, 't-pgm', 'PGM')
+      + `<div class="tile clock"><b id="clk">--:--:--</b><span id="dat"></span><span class="umd">${esc(t('clockLabel'))}</span></div>`
+      + small.map(g => tile(g, 'sm', '')).join('')
+      + `<div class="tile sm"><div class="meters">${meters}</div><span class="umd">AUDIO 1–8</span></div>`; tick();
   }
   function tick() { const d = new Date(), c = $('clk'), dt = $('dat'); if (!c) return; c.textContent = d.toLocaleTimeString('de-DE', { hour12: false }); dt.textContent = d.toLocaleDateString(locale(), { weekday: 'short', day: 'numeric', month: 'short' }); }
   setInterval(tick, 1000);
