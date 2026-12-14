@@ -53,7 +53,7 @@
       const man = `/kilavuz.html?arac=${esc(a.repo.split('/')[1].toLowerCase())}&dil=${lang}`;
       return `<li class="unit">
         <a class="th" href="${man}" tabindex="-1" aria-hidden="true"><img class="shot l" src="${esc(url(a['shot_light_' + lang] || a.shot_light))}" alt="" loading="lazy"><img class="shot d" src="${esc(url(a['shot_dark_' + lang] || a.shot_dark || a.shot_light))}" alt="" loading="lazy"></a>
-        <div><h3><a href="${man}">${name}</a>${r.version ? `<span class="ver">${esc(r.version)}</span>` : ''}${isNew(r) ? `<span class="new">${esc(t('newVer'))}</span>` : ''}</h3>
+        <div><h3><a href="${man}">${name}</a>${r.version ? `<span class="ver">${esc(r.version)}</span>` : ''}${r.downloads ? `<span class="ver">${esc(t('downloads').replace('{n}', r.downloads.toLocaleString(locale())))}</span>` : ''}${isNew(r) ? `<span class="new">${esc(t('newVer'))}</span>` : ''}</h3>
           <p>${esc(pick(a, 'desc'))}</p></div>
         <div class="acts"><a class="btn" href="${man}">${esc(t('manual'))}</a><a class="btn p" href="${esc(dl)}">${esc(t('dl'))}</a></div></li>`;
     }).join('');
@@ -156,7 +156,7 @@
       c = { t: Date.now(), d }; try { sessionStorage.setItem('ts-rel', JSON.stringify(c)); } catch (e) { }
     }
     let ch = false;
-    for (const k in c.d) if (!releases[k] || releases[k].version !== c.d[k].version) { releases[k] = c.d[k]; ch = true; }
+    for (const k in c.d) if (!releases[k] || releases[k].version !== c.d[k].version) { releases[k] = { ...c.d[k], downloads: (releases[k] || {}).downloads }; ch = true; }
     if (ch) renderTools();
   })();
   if (videos.length) playVideo(Math.max(0, videos.findIndex(v => !v.short)), false);

@@ -46,6 +46,14 @@ for t in tools:
             "page": r.get("html_url", ""),
             "download": asset["browser_download_url"] if asset else r.get("html_url", ""),
         }
+        # toplam indirme: tüm sürümlerin dosyaları
+        total = 0
+        for page in range(1, 6):
+            rs = json.loads(get(f"https://api.github.com/repos/{repo}/releases?per_page=100&page={page}", h))
+            total += sum(a.get("download_count", 0) for x in rs for a in x.get("assets", []))
+            if len(rs) < 100:
+                break
+        releases[repo]["downloads"] = total
     except Exception as e:  # ağ hatasında eski bilgiyi koru
         print("Sürüm alınamadı:", repo, e)
         if repo in old_rel:

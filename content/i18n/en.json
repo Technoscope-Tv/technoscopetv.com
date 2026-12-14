@@ -35,5 +35,6 @@
   "newVer": "New version",
   "manual": "Manual and details",
   "comH": "Comments and questions",
-  "comLead": "Write a question or suggestion about the tool. Comments appear after approval."
+  "comLead": "Write a question or suggestion about the tool. Comments appear after approval.",
+  "downloads": "{n} downloads"
 }

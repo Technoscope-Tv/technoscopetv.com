@@ -357,6 +357,9 @@ content:
   - name: newVer
     label: Yeni sürüm işareti
     type: text
+  - name: downloads
+    label: İndirme sayısı ({n} = sayı)
+    type: text
   - name: manual
     label: Kılavuz butonu
     type: text
@@ -474,6 +477,9 @@ content:
   - name: newVer
     label: Yeni sürüm işareti
     type: text
+  - name: downloads
+    label: İndirme sayısı ({n} = sayı)
+    type: text
   - name: manual
     label: Kılavuz butonu
     type: text
@@ -590,6 +596,9 @@ content:
     type: text
   - name: newVer
     label: Yeni sürüm işareti
+    type: text
+  - name: downloads
+    label: İndirme sayısı ({n} = sayı)
     type: text
   - name: manual
     label: Kılavuz butonu
