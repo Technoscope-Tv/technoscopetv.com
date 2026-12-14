@@ -1,0 +1,11 @@
+{
+  "_not": "Sitedeki indirme sayısı = GitHub toplamı - bu değer. 14.12.2026'da sıfırlandı.",
+  "Technoscope-Tv/ip-setup": 28,
+  "Technoscope-Tv/dhcp-server": 21,
+  "Technoscope-Tv/ntp-server": 31,
+  "Technoscope-Tv/dns-server": 22,
+  "Technoscope-Tv/ptp-monitor": 21,
+  "Technoscope-Tv/Technoscope-Tv-ST2110_Mv": 4,
+  "Technoscope-Tv/technoscope-tools-windows": 7,
+  "Technoscope-Tv/Technoscope-Tv-vmix-panel": 174
+}

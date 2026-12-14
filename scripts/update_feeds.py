@@ -30,6 +30,9 @@ def write(path, obj):
 tools = json.loads((ROOT / "content" / "tools.json").read_text("utf-8"))
 old_rel = json.loads((DATA / "releases.json").read_text("utf-8")) if (DATA / "releases.json").exists() else {}
 releases = {}
+# sitede gösterilen sayaç bu tarihten itibaren sayar (GitHub'daki gerçek toplam değişmez)
+bp = ROOT / "content" / "download_baseline.json"
+baseline = json.loads(bp.read_text("utf-8")) if bp.exists() else {}
 for t in tools:
     repo = t.get("repo")
     if not repo:
@@ -53,7 +56,7 @@ for t in tools:
             total += sum(a.get("download_count", 0) for x in rs for a in x.get("assets", []))
             if len(rs) < 100:
                 break
-        releases[repo]["downloads"] = total
+        releases[repo]["downloads"] = max(0, total - int(baseline.get(repo, 0)))
     except Exception as e:  # ağ hatasında eski bilgiyi koru
         print("Sürüm alınamadı:", repo, e)
         if repo in old_rel:
