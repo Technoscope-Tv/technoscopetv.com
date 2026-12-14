@@ -213,6 +213,11 @@
         "de": "VU-Meter für jeden Audiokanal, Solo und Audioausgang pro Kanal (auch Dante Virtual Soundcard)"
       },
       {
+        "tr": "PTP durumu tek satırda: grandmaster, profil, class, Sync hızı ve uyarılar; ayrıntı penceresinde bütün PTP cihazları",
+        "en": "PTP status in one line: grandmaster, profile, class, Sync rate and warnings; all PTP devices in the detail window",
+        "de": "PTP-Status in einer Zeile: Grandmaster, Profil, Class, Sync-Rate und Warnungen; alle PTP-Geräte im Detailfenster"
+      },
+      {
         "tr": "İkinci monitörde tam ekran ve DeckLink çıkışı; dahili test vericisi (720p25 1 GbE için)",
         "en": "Full screen on a second monitor and DeckLink output; built-in test transmitter (720p25 for 1 GbE)",
         "de": "Vollbild auf zweitem Monitor und DeckLink-Ausgang; eingebauter Testsender (720p25 für 1 GbE)"
