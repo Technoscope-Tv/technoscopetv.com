@@ -67,9 +67,9 @@
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const L = {
-    tr: { back: 'Programlar', title: 'Kılavuz', choose: 'Kılavuzunu okumak istediğiniz aracı seçin.', err: 'Kılavuz yüklenemedi. GitHub\'da okuyun:', dl: 'İndir', src: 'Kaynak kodu', mail: 'Yorumların ve soruların için lütfen {m} adresine e-posta gönder.' },
+    tr: { back: 'Programlar', title: 'Kılavuz', choose: 'Kılavuzunu okumak istediğiniz aracı seçin.', err: 'Kılavuz yüklenemedi. GitHub\'da okuyun:', dl: 'İndir', src: 'Kaynak kodu', mail: 'Yorumlarınızı ve sorularınızı lütfen {m} adresine bildirin.' },
     en: { back: 'Software', title: 'Manual', choose: 'Choose the tool whose manual you want to read.', err: 'The manual could not be loaded. Read it on GitHub:', dl: 'Download', src: 'Source code', mail: 'For comments and questions, please email {m}.' },
-    de: { back: 'Programme', title: 'Handbuch', choose: 'Wählen Sie das Werkzeug, dessen Handbuch Sie lesen möchten.', err: 'Das Handbuch konnte nicht geladen werden. Auf GitHub lesen:', dl: 'Herunterladen', src: 'Quellcode', mail: 'Für Kommentare und Fragen schreib bitte an {m}.' }
+    de: { back: 'Programme', title: 'Handbuch', choose: 'Wählen Sie das Werkzeug, dessen Handbuch Sie lesen möchten.', err: 'Das Handbuch konnte nicht geladen werden. Auf GitHub lesen:', dl: 'Herunterladen', src: 'Quellcode', mail: 'Für Kommentare und Fragen schreiben Sie bitte an {m}.' }
   };
   const q = new URLSearchParams(location.search);
   const arac = (q.get('arac') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');
