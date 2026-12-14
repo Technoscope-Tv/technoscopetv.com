@@ -168,6 +168,11 @@
         "de": "Warnungen: mehrere Grandmaster, stummer Master, Holdover, zu seltene Sync"
       },
       {
+        "tr": "Kayıt: seçilen süre boyunca (15 dakika, 1 saat, bütün gece) olaylar, uyarılar ve grandmaster özeti Excel ve / veya .log dosyasına",
+        "en": "Logging: events, warnings and a grandmaster summary for a chosen time (15 minutes, 1 hour, overnight) to Excel and / or a .log file",
+        "de": "Protokoll: Ereignisse, Warnungen und Grandmaster-Übersicht für eine gewählte Zeit (15 Minuten, 1 Stunde, über Nacht) als Excel und / oder .log"
+      },
+      {
         "tr": "Dante Controller ile port paylaşımı; test ve lab için PTP master (simülatör) modu",
         "en": "Port sharing with Dante Controller; PTP master (simulator) mode for tests and labs",
         "de": "Port-Sharing mit Dante Controller; PTP-Master-Modus (Simulator) für Tests und Labor"
