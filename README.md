@@ -37,6 +37,10 @@ scripts/                 otomasyon betikleri
 tools/foto-secici.html   bilgisayarda açılan fotoğraf seçme aracı (siteye yüklenmez)
 ```
 
+## İndirme sayacı (GoatCounter)
+
+Sitedeki ve kılavuzlardaki İndir butonları, Pages CMS'te *GoatCounter kodu* doluysa her tıklamayı GoatCounter'a `indir/<program>` olarak kaydeder (ülke ve tarihle, çerezsiz). Sayfa ziyaretleri de sayılır. Kod boşsa sayaç yüklenmez.
+
 ## Kılavuz yorumları (Cusdis)
 
 Her programın kılavuz sayfasının altında yorum bölümü var. Yorumlar https://cusdis.com panelinde onaylanmadan sitede görünmez. Yeni yorum gelince e-posta bildirimi panelden açılır.

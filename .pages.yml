@@ -136,6 +136,9 @@ content:
   - name: cusdis_app_id
     label: Cusdis App ID (kılavuz yorumları)
     type: string
+  - name: goatcounter_code
+    label: GoatCounter kodu (indirme sayacı)
+    type: string
   - name: youtube
     label: YouTube adresi
     type: string

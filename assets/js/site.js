@@ -19,6 +19,17 @@
   const cap = g => pick(g, 'caption');
   const locale = () => lang === 'en' ? 'en-GB' : lang === 'de' ? 'de-DE' : 'tr-TR';
 
+  /* GoatCounter: kod Pages CMS > Hakkımda ve iletişim > GoatCounter kodu; boşsa sayaç yüklenmez */
+  const gcCode = String(profile.goatcounter_code || '').trim().toLowerCase().replace(/[^a-z0-9-]/g, '');
+  if (gcCode) {
+    const g = document.createElement('script'); g.async = true; g.src = 'https://gc.zgo.at/count.js';
+    g.dataset.goatcounter = `https://${gcCode}.goatcounter.com/count`; document.head.appendChild(g);
+    document.addEventListener('click', e => {
+      const a = e.target.closest('[data-dl]');
+      if (a && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'indir/' + a.dataset.dl, title: a.dataset.name || a.dataset.dl, event: true });
+    });
+  }
+
   /* multiviewer: tek sıra; PVW, PGM, saat, iki kaynak, ses metresi */
   function renderMV() {
     const withImg = gallery.filter(g => g.image);
@@ -55,7 +66,7 @@
         <a class="th" href="${man}" tabindex="-1" aria-hidden="true"><img class="shot l" src="${esc(url(a['shot_light_' + lang] || a.shot_light))}" alt="" loading="lazy"><img class="shot d" src="${esc(url(a['shot_dark_' + lang] || a.shot_dark || a.shot_light))}" alt="" loading="lazy"></a>
         <div><h3><a href="${man}">${name}</a>${r.version ? `<span class="ver">${esc(r.version)}</span>` : ''}${r.downloads ? `<span class="ver">${esc(t('downloads').replace('{n}', r.downloads.toLocaleString(locale())))}</span>` : ''}${isNew(r) ? `<span class="new">${esc(t('newVer'))}</span>` : ''}</h3>
           <p>${esc(pick(a, 'desc'))}</p></div>
-        <div class="acts"><a class="btn" href="${man}">${esc(t('manual'))}</a><a class="btn p" href="${esc(dl)}">${esc(t('dl'))}</a></div></li>`;
+        <div class="acts"><a class="btn" href="${man}">${esc(t('manual'))}</a><a class="btn p" href="${esc(dl)}" data-dl="${esc(a.repo.split('/')[1].toLowerCase())}" data-name="${name}">${esc(t('dl'))}</a></div></li>`;
     }).join('');
   }
 
