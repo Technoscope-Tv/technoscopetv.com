@@ -36,6 +36,7 @@
 .toc a{display:inline-block;padding:4px 10px;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-size:15px}
 .toc a:hover{border-color:var(--blue)}
 .pick{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.fb{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft)}
 .back{display:inline-flex;align-items:center;gap:4px;margin-inline-start:auto;color:#c3d0e4;text-decoration:none;font-weight:500}
 .back:hover{color:#fff}
 @media(max-width:900px){.back{margin-inline-start:auto}.tools{margin-inline-start:0}}
@@ -66,9 +67,9 @@
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const L = {
-    tr: { back: 'Programlar', title: 'Kılavuz', choose: 'Kılavuzunu okumak istediğiniz aracı seçin.', err: 'Kılavuz yüklenemedi. GitHub\'da okuyun:', dl: 'İndir', src: 'Kaynak kodu' },
-    en: { back: 'Software', title: 'Manual', choose: 'Choose the tool whose manual you want to read.', err: 'The manual could not be loaded. Read it on GitHub:', dl: 'Download', src: 'Source code' },
-    de: { back: 'Programme', title: 'Handbuch', choose: 'Wählen Sie das Werkzeug, dessen Handbuch Sie lesen möchten.', err: 'Das Handbuch konnte nicht geladen werden. Auf GitHub lesen:', dl: 'Herunterladen', src: 'Quellcode' }
+    tr: { back: 'Programlar', title: 'Kılavuz', choose: 'Kılavuzunu okumak istediğiniz aracı seçin.', err: 'Kılavuz yüklenemedi. GitHub\'da okuyun:', dl: 'İndir', src: 'Kaynak kodu', mail: 'Yorumların ve soruların için lütfen {m} adresine e-posta gönder.' },
+    en: { back: 'Software', title: 'Manual', choose: 'Choose the tool whose manual you want to read.', err: 'The manual could not be loaded. Read it on GitHub:', dl: 'Download', src: 'Source code', mail: 'For comments and questions, please email {m}.' },
+    de: { back: 'Programme', title: 'Handbuch', choose: 'Wählen Sie das Werkzeug, dessen Handbuch Sie lesen möchten.', err: 'Das Handbuch konnte nicht geladen werden. Auf GitHub lesen:', dl: 'Herunterladen', src: 'Quellcode', mail: 'Für Kommentare und Fragen schreib bitte an {m}.' }
   };
   const q = new URLSearchParams(location.search);
   const arac = (q.get('arac') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');
@@ -172,6 +173,8 @@
       document.title = tool.name + ' · Technoscope';
       $('man').innerHTML = `<h1>${esc(tool.name)}</h1>${summary()}` + (tool.manual ? `<p>${L[lang].err} <a href="${gh}">${gh}</a></p>` : '');
     }
+    const m = profile.email_info || 'info@technoscopetv.com';
+    $('man').insertAdjacentHTML('beforeend', `<p class="fb">${esc(L[lang].mail).replace('{m}', `<a href="mailto:${esc(m)}?subject=${encodeURIComponent(tool.name)}">${esc(m)}</a>`)}</p>`);
   }
 
   $('langs').addEventListener('click', e => {
