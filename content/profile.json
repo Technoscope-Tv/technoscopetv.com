@@ -31,6 +31,11 @@
       "de": "Türkei"
     },
     {
+      "tr": "KKTC",
+      "en": "Northern Cyprus",
+      "de": "Nordzypern"
+    },
+    {
       "tr": "Almanya",
       "en": "Germany",
       "de": "Deutschland"
@@ -39,6 +44,11 @@
       "tr": "Azerbaycan",
       "en": "Azerbaijan",
       "de": "Aserbaidschan"
+    },
+    {
+      "tr": "Gürcistan",
+      "en": "Georgia",
+      "de": "Georgien"
     },
     {
       "tr": "Türkmenistan",
@@ -74,6 +84,11 @@
       "tr": "BAE",
       "en": "UAE",
       "de": "VAE"
+    },
+    {
+      "tr": "Katar",
+      "en": "Qatar",
+      "de": "Katar"
     },
     {
       "tr": "Yemen",
