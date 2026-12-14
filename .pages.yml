@@ -133,9 +133,6 @@ content:
   - name: email_personal
     label: Kişisel e-posta
     type: string
-  - name: cusdis_app_id
-    label: Cusdis App ID (kılavuz yorumları)
-    type: string
   - name: goatcounter_code
     label: GoatCounter kodu (indirme sayacı)
     type: string
@@ -366,12 +363,6 @@ content:
   - name: manual
     label: Kılavuz butonu
     type: text
-  - name: comH
-    label: Kılavuz: yorum başlığı
-    type: text
-  - name: comLead
-    label: Kılavuz: yorum açıklaması
-    type: text
 - name: texts_en
   label: Site metinleri · English
   type: file
@@ -486,12 +477,6 @@ content:
   - name: manual
     label: Kılavuz butonu
     type: text
-  - name: comH
-    label: Kılavuz: yorum başlığı
-    type: text
-  - name: comLead
-    label: Kılavuz: yorum açıklaması
-    type: text
 - name: texts_de
   label: Site metinleri · Deutsch
   type: file
@@ -605,10 +590,4 @@ content:
     type: text
   - name: manual
     label: Kılavuz butonu
-    type: text
-  - name: comH
-    label: Kılavuz: yorum başlığı
-    type: text
-  - name: comLead
-    label: Kılavuz: yorum açıklaması
     type: text

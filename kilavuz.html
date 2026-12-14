@@ -46,9 +46,6 @@
 .sum ul{margin:.4em 0 1em;padding-inline-start:18px;color:var(--soft)}
 .sum .acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 @media(max-width:700px){.sum{grid-template-columns:minmax(0,1fr)}}
-.com{margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
-.man .com h2{margin:0 0 4px;padding:0;border:0}
-.com p{color:var(--soft);margin-top:0}
 </style>
 </head>
 <body>
@@ -72,12 +69,6 @@
     tr: { back: 'Programlar', title: 'Kılavuz', choose: 'Kılavuzunu okumak istediğiniz aracı seçin.', err: 'Kılavuz yüklenemedi. GitHub\'da okuyun:', dl: 'İndir', src: 'Kaynak kodu' },
     en: { back: 'Software', title: 'Manual', choose: 'Choose the tool whose manual you want to read.', err: 'The manual could not be loaded. Read it on GitHub:', dl: 'Download', src: 'Source code' },
     de: { back: 'Programme', title: 'Handbuch', choose: 'Wählen Sie das Werkzeug, dessen Handbuch Sie lesen möchten.', err: 'Das Handbuch konnte nicht geladen werden. Auf GitHub lesen:', dl: 'Herunterladen', src: 'Quellcode' }
-  };
-  /* Cusdis yorum dizgileri (cusdis/widget/lang'dan) */
-  const CL = {
-    tr: { powered_by: 'Cusdis ile çalışır', post_comment: 'Yorumu gönder', loading: 'Yükleniyor', email: 'E-posta (isteğe bağlı)', nickname: 'İsim', reply_placeholder: 'Yanıtla...', reply_btn: 'Yanıtla', sending: 'gönderiliyor...', mod_badge: 'MOD', content_is_required: 'Yorum yazmalısın', nickname_is_required: 'İsim yazmalısın', comment_has_been_sent: 'Yorumun gönderildi. Onaylandıktan sonra görünecek.' },
-    en: { powered_by: 'Comments powered by Cusdis', post_comment: 'Post comment', loading: 'Loading', email: 'Email (optional)', nickname: 'Name', reply_placeholder: 'Reply...', reply_btn: 'Reply', sending: 'sending...', mod_badge: 'MOD', content_is_required: 'Write a comment first', nickname_is_required: 'Enter your name', comment_has_been_sent: 'Your comment was sent. It will appear after approval.' },
-    de: { powered_by: 'Kommentare mit Cusdis', post_comment: 'Kommentar senden', loading: 'Lädt', email: 'E-Mail (optional)', nickname: 'Name', reply_placeholder: 'Antworten...', reply_btn: 'Antworten', sending: 'wird gesendet...', mod_badge: 'MOD', content_is_required: 'Bitte einen Kommentar schreiben', nickname_is_required: 'Bitte einen Namen eingeben', comment_has_been_sent: 'Dein Kommentar wurde gesendet. Er erscheint nach der Freigabe.' }
   };
   const q = new URLSearchParams(location.search);
   const arac = (q.get('arac') || '').toLowerCase().replace(/[^a-z0-9-]/g, '');
@@ -111,21 +102,6 @@
     return `<div class="sum"><div><img class="shot l" src="${esc(tool['shot_light_' + lang] || tool.shot_light)}" alt="${esc(tool.name)}"><img class="shot d" src="${esc(tool['shot_dark_' + lang] || tool.shot_dark || tool.shot_light)}" alt="${esc(tool.name)}"></div>
       <div><p class="lead">${esc(pick(tool, 'desc'))}</p><ul>${(tool.features || []).map(f => `<li>${esc(pick(f))}</li>`).join('')}</ul>
       <div class="acts"><a class="btn p" href="${esc(dl)}" data-dl="${esc(tool.repo.split('/')[1].toLowerCase())}" data-name="${esc(tool.name)}">${L[lang].dl}${r.version ? ' ' + esc(r.version) : ''}</a><a class="btn" href="https://github.com/${esc(tool.repo)}">${L[lang].src}</a>${fresh ? `<span class="new">${esc(tx('newVer'))}</span>` : ''}</div></div></div>`;
-  }
-  /* Cusdis: App ID Pages CMS > Hakkımda ve iletişim > Cusdis App ID alanından gelir; boşsa yorum bölümü gösterilmez */
-  let cusdisLoaded = null;
-  function comments() {
-    if (!profile.cusdis_app_id || !tool) return;
-    const box = document.createElement('section'); box.className = 'com';
-    const page = tool.repo.split('/')[1].toLowerCase();
-    box.innerHTML = `<h2>${esc(tx('comH'))}</h2><p>${esc(tx('comLead'))}</p><div id="cusdis_thread"></div>`;
-    $('man').appendChild(box);
-    const el = box.querySelector('#cusdis_thread');
-    Object.assign(el.dataset, { host: 'https://cusdis.com', appId: profile.cusdis_app_id, pageId: page, pageUrl: 'https://technoscopetv.com/kilavuz.html?arac=' + page, pageTitle: tool.name, theme: isDark() ? 'dark' : 'light' });
-    window.CUSDIS_LOCALE = CL[lang];
-    window.CUSDIS_PREVENT_INITIAL_RENDER = true;
-    cusdisLoaded = cusdisLoaded || new Promise(ok => { const s = document.createElement('script'); s.src = 'https://cusdis.com/js/cusdis.es.js'; s.async = true; s.onload = ok; document.head.appendChild(s); });
-    cusdisLoaded.then(() => window.CUSDIS && window.CUSDIS.renderTo(el));
   }
 
   function inline(s) {
@@ -196,7 +172,6 @@
       document.title = tool.name + ' · Technoscope';
       $('man').innerHTML = `<h1>${esc(tool.name)}</h1>${summary()}` + (tool.manual ? `<p>${L[lang].err} <a href="${gh}">${gh}</a></p>` : '');
     }
-    comments();
   }
 
   $('langs').addEventListener('click', e => {
@@ -211,7 +186,6 @@
     : '<svg class="i" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>';
   tb.onclick = () => {
     root.dataset.theme = isDark() ? 'light' : 'dark'; sync(); try { localStorage.setItem('ts-theme', root.dataset.theme); } catch (e) { }
-    const el = $('cusdis_thread'); if (el && window.CUSDIS) { el.dataset.theme = isDark() ? 'dark' : 'light'; window.CUSDIS.setTheme(el.dataset.theme); }
   };
   sync();
   render();
