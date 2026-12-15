@@ -39,7 +39,7 @@
     "date": "2026-12-14",
     "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-ST2110_Mv/releases/tag/v1.1",
     "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-ST2110_Mv/releases/download/v1.1/Technoscope_ST2110_Monitor_v1.1.zip",
-    "downloads": 4
+    "downloads": 5
   },
   "Technoscope-Tv/technoscope-tools-windows": {
     "version": "v1.1",
@@ -49,10 +49,10 @@
     "downloads": 7
   },
   "Technoscope-Tv/Technoscope-Tv-vmix-panel": {
-    "version": "v3.13",
-    "date": "2026-12-13",
-    "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/tag/v3.13",
-    "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/download/v3.13/Technoscope_vMix_Panel_v3.13.zip",
-    "downloads": 174
+    "version": "v4.2",
+    "date": "2026-12-15",
+    "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/tag/v4.2",
+    "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/download/v4.2/Technoscope_vMix_Panel_v4.2.zip",
+    "downloads": 189
   }
 }

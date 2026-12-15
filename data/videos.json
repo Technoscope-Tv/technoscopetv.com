@@ -1,5 +1,11 @@
 [
   {
+    "id": "cbOQPNXCdC0",
+    "title": "Dante: Gecikmeyi sen seçersin! ⚡ Ağdaki Ses · Bölüm 5",
+    "short": true,
+    "published": "2026-12-15"
+  },
+  {
     "id": "Aqw0WbttWMc",
     "title": "Dante: Ağdaki her cihaz aynı saate bakar! ⏱️ Ağdaki Ses · Bölüm 4",
     "short": true,
@@ -46,11 +52,5 @@
     "title": "AES67: Ağdaki ses şifresiz dolaşıyor! 🎯 Kablodan Ağa · Bonus",
     "short": true,
     "published": "2026-12-08"
-  },
-  {
-    "id": "ExL08_F_fHg",
-    "title": "AES67: Rakip ses sistemleri aynı dili konuşuyor! 🎯 Kablodan Ağa · Bölüm 4",
-    "short": true,
-    "published": "2026-12-07"
   }
 ]
