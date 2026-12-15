@@ -4,7 +4,7 @@
     "date": "2026-12-04",
     "page": "https://github.com/Technoscope-Tv/ip-setup/releases/tag/v1.21",
     "download": "https://github.com/Technoscope-Tv/ip-setup/releases/download/v1.21/Technoscope_IP_Setup_v1.21.zip",
-    "downloads": 28
+    "downloads": 29
   },
   "Technoscope-Tv/dhcp-server": {
     "version": "v1.7",
@@ -53,6 +53,6 @@
     "date": "2026-12-15",
     "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/tag/v4.4",
     "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/download/v4.4/Technoscope_vMix_Panel_v4.4.zip",
-    "downloads": 193
+    "downloads": 194
   }
 }
