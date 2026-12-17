@@ -1,5 +1,11 @@
 [
   {
+    "id": "dXNWPn4FNJ0",
+    "title": "Dante: Bilgisayarın da Dante cihazı olur! 💻 Ağdaki Ses · Bölüm 7",
+    "short": true,
+    "published": "2026-12-17"
+  },
+  {
     "id": "QPD7BdnlGQs",
     "title": "Dante: İkinci kablo, sıfır kesinti! 🛡️ Ağdaki Ses · Bölüm 6",
     "short": true,
@@ -46,11 +52,5 @@
     "title": "Dante: Tek ağ kablosu, onlarca ses kanalı! 🔌 Ağdaki Ses · Bölüm 1",
     "short": true,
     "published": "2026-12-11"
-  },
-  {
-    "id": "ZmJ8zmmEv9A",
-    "title": "Kadim Dostlar 3. Bölüm",
-    "short": false,
-    "published": "2026-12-09"
   }
 ]
