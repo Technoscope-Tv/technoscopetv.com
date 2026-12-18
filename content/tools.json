@@ -262,6 +262,42 @@
     "shot_dark_de": "/assets/img/tools-de-koyu.webp"
   },
   {
+    "name": "Technoscope Windows Toolbox",
+    "repo": "Technoscope-Tv/windows-toolbox",
+    "shot_light": "/assets/img/toolbox-acik.webp",
+    "shot_dark": "/assets/img/toolbox-koyu.webp",
+    "desc_tr": "Windows'un menülerin arkasında kalan ayar pencerelerini tek tıkla açar: ses, ağ, ekran, sistem. Bozulan Windows dosyalarını onarır ve yer açar.",
+    "desc_en": "Opens the Windows settings windows that hide behind menus with one click: sound, network, display, system. Repairs damaged Windows files and frees up space.",
+    "desc_de": "Öffnet versteckte Windows-Einstellungsfenster mit einem Klick: Ton, Netzwerk, Anzeige, System. Repariert beschädigte Windows-Dateien und schafft Platz.",
+    "features": [
+      {
+        "tr": "Hoparlör, mikrofon, ağ bağdaştırıcıları, Aygıt Yöneticisi ve diğerleri: 32 düğme",
+        "en": "Speakers, microphones, network adapters, Device Manager and more: 32 buttons",
+        "de": "Lautsprecher, Mikrofone, Netzwerkadapter, Geräte-Manager und mehr: 32 Knöpfe"
+      },
+      {
+        "tr": "Windows onarımı (DISM ve sfc /scannow), disk kontrolü, DNS ve ağ sıfırlama, ses hizmetini yeniden başlatma",
+        "en": "Windows repair (DISM and sfc /scannow), disk check, DNS and network reset, audio service restart",
+        "de": "Windows-Reparatur (DISM und sfc /scannow), Datenträgerprüfung, DNS- und Netzwerk-Reset, Neustart des Audiodienstes"
+      },
+      {
+        "tr": "Geçici dosyaları ve güncelleme artıklarını siler; önce sorar, İndirilenler klasörüne dokunmaz",
+        "en": "Deletes temporary files and update leftovers; asks first and never touches the Downloads folder",
+        "de": "Löscht temporäre Dateien und Update-Reste; fragt vorher und lässt den Ordner Downloads unberührt"
+      },
+      {
+        "tr": "Sık kullanılanlar ve kendi komutlarınız",
+        "en": "Favourites and your own commands",
+        "de": "Favoriten und eigene Befehle"
+      }
+    ],
+    "manual": true,
+    "shot_light_en": "/assets/img/toolbox-en-acik.webp",
+    "shot_dark_en": "/assets/img/toolbox-en-koyu.webp",
+    "shot_light_de": "/assets/img/toolbox-de-acik.webp",
+    "shot_dark_de": "/assets/img/toolbox-de-koyu.webp"
+  },
+  {
     "name": "Technoscope vMix Panel",
     "repo": "Technoscope-Tv/Technoscope-Tv-vmix-panel",
     "shot_light": "/assets/img/vmix-acik.webp",
