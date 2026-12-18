@@ -48,6 +48,13 @@
     "download": "https://github.com/Technoscope-Tv/technoscope-tools-windows/releases/download/v1.1/Technoscope_Tools_v1.1.zip",
     "downloads": 7
   },
+  "Technoscope-Tv/windows-toolbox": {
+    "version": "v1.0",
+    "date": "2026-12-18",
+    "page": "https://github.com/Technoscope-Tv/windows-toolbox/releases/tag/v1.0",
+    "download": "https://github.com/Technoscope-Tv/windows-toolbox/releases/download/v1.0/Technoscope_Windows_Toolbox_v1.0.zip",
+    "downloads": 0
+  },
   "Technoscope-Tv/Technoscope-Tv-vmix-panel": {
     "version": "v5.2",
     "date": "2026-12-18",
