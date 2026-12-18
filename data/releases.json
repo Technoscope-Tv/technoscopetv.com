@@ -11,7 +11,7 @@
     "date": "2026-12-04",
     "page": "https://github.com/Technoscope-Tv/dhcp-server/releases/tag/v1.7",
     "download": "https://github.com/Technoscope-Tv/dhcp-server/releases/download/v1.7/Technoscope_DHCP_Server_v1.7.zip",
-    "downloads": 21
+    "downloads": 22
   },
   "Technoscope-Tv/ntp-server": {
     "version": "v1.5",
