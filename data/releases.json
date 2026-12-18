@@ -53,13 +53,13 @@
     "date": "2026-12-18",
     "page": "https://github.com/Technoscope-Tv/windows-toolbox/releases/tag/v1.0",
     "download": "https://github.com/Technoscope-Tv/windows-toolbox/releases/download/v1.0/Technoscope_Windows_Toolbox_v1.0.zip",
-    "downloads": 0
+    "downloads": 3
   },
   "Technoscope-Tv/Technoscope-Tv-vmix-panel": {
-    "version": "v5.2",
+    "version": "v5.3",
     "date": "2026-12-18",
-    "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/tag/v5.2",
-    "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/download/v5.2/Technoscope_vMix_Panel_v5.2.zip",
-    "downloads": 211
+    "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/tag/v5.3",
+    "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/download/v5.3/Technoscope_vMix_Panel_v5.3.zip",
+    "downloads": 213
   }
 }
