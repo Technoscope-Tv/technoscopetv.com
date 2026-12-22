@@ -329,6 +329,26 @@
         "tr": "2160p ve 1080p, otomatik gönder, F5 kısayolu",
         "en": "2160p and 1080p, auto send, F5 shortcut",
         "de": "2160p und 1080p, automatisch senden, Taste F5"
+      },
+      {
+        "tr": "Hazır çıkışlar: 1–6 konuk ve 1–6 konuk + video; tek konukta çerçevesiz tam ekran",
+        "en": "Ready-made outputs: 1–6 guests and 1–6 guests + video; a single guest is full screen without a frame",
+        "de": "Feste Ausgänge: 1–6 Gäste und 1–6 Gäste + Video; ein einzelner Gast ohne Rahmen im Vollbild"
+      },
+      {
+        "tr": "Abone videosu: yeşil perdeli videonuz saatin yerinde oynar; elle, döngüde ya da belirli aralıklarla, sesli ya da sessiz",
+        "en": "Subscribe video: your green screen clip plays in the clock's place; on demand, looped or at intervals, with or without sound",
+        "de": "Abo-Video: Ihr Greenscreen-Clip läuft an der Stelle der Uhr; auf Knopfdruck, in Schleife oder in Intervallen, mit oder ohne Ton"
+      },
+      {
+        "tr": "YouTube yorumlarını programda görün ve soru kartı olarak ekrana verin; kayan yazıda RSS başlıkları ve döviz kurları",
+        "en": "Read YouTube comments in the program and show them as a question card; RSS headlines and exchange rates in the ticker",
+        "de": "YouTube-Kommentare im Programm lesen und als Fragekarte zeigen; RSS-Schlagzeilen und Wechselkurse in der Laufschrift"
+      },
+      {
+        "tr": "Stream Deck / Companion komutları, telefon ve tablet için kontrol paneli, hazır ayarlar ve güncelleme denetimi",
+        "en": "Stream Deck / Companion commands, a control panel for phone and tablet, presets and update check",
+        "de": "Stream-Deck- / Companion-Befehle, Steuerpanel für Handy und Tablet, Vorlagen und Update-Prüfung"
       }
     ],
     "manual": true
