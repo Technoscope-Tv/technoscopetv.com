@@ -163,6 +163,12 @@ content:
   - name: name
     label: Program adı
     type: string
+  - name: name_en
+    label: Program adı (English, boşsa Türkçesi)
+    type: string
+  - name: name_de
+    label: Program adı (Deutsch, boşsa Türkçesi)
+    type: string
   - name: repo
     label: GitHub reposu (hesap/repo)
     type: string

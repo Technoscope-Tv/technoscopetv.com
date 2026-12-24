@@ -64,7 +64,7 @@
     $('toolList').innerHTML = tools.map(a => {
       const r = releases[a.repo] || {};
       const dl = r.download || `https://github.com/${a.repo}/releases/latest`;
-      const name = esc(a.name);
+      const name = esc(pick(a, 'name') || a.name);
       const man = `/kilavuz.html?arac=${esc(a.repo.split('/')[1].toLowerCase())}&dil=${lang}`;
       return `<li class="unit">
         <a class="th" href="${man}" tabindex="-1" aria-hidden="true"><img class="shot l" src="${esc(url(a['shot_light_' + lang] || a.shot_light))}" alt="" loading="lazy"><img class="shot d" src="${esc(url(a['shot_dark_' + lang] || a.shot_dark || a.shot_light))}" alt="" loading="lazy"></a>

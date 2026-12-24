@@ -352,5 +352,99 @@
       }
     ],
     "manual": true
+  },
+  {
+    "name": "Technoscope Canlı Altyazı",
+    "name_en": "Technoscope Live Subtitles",
+    "name_de": "Technoscope Live-Untertitel",
+    "repo": "Technoscope-Tv/canli-altyazi",
+    "shot_light": "/assets/img/altyazi-acik.webp",
+    "shot_dark": "/assets/img/altyazi-koyu.webp",
+    "shot_light_en": "/assets/img/altyazi-en-acik.webp",
+    "shot_dark_en": "/assets/img/altyazi-en-koyu.webp",
+    "shot_light_de": "/assets/img/altyazi-de-acik.webp",
+    "shot_dark_de": "/assets/img/altyazi-de-koyu.webp",
+    "desc_tr": "Bilgisayardan çıkan konuşmayı seçtiğiniz dilde altyazıya çevirir: Teams, Zoom, YouTube ya da video dosyası. İnternetsiz çalışır, ses ve metin bilgisayardan çıkmaz. 8 GB ekran kartı önerilir, modeller bir kez indirilir (10 GB boş disk).",
+    "desc_en": "Turns the speech your computer plays into subtitles in the language you choose: Teams, Zoom, YouTube or a video file. Works offline, sound and text stay on the computer. An 8 GB graphics card is recommended; the models are downloaded once (10 GB free disk space).",
+    "desc_de": "Macht aus der Sprache, die der Computer abspielt, Untertitel in der gewählten Sprache: Teams, Zoom, YouTube oder eine Videodatei. Arbeitet offline, Ton und Text bleiben auf dem Computer. Grafikkarte mit 8 GB empfohlen; die Modelle werden einmal geladen (10 GB freier Speicher).",
+    "features": [
+      {
+        "tr": "Her zaman üstte duran altyazı şeridi; yazı tipi, boy ve renk ayarlanır, istenirse orijinal metin de görünür",
+        "en": "Subtitle bar that stays on top; font, size and colour are adjustable, the original text can be shown too",
+        "de": "Untertitelleiste immer im Vordergrund; Schrift, Größe und Farbe einstellbar, auf Wunsch mit Originaltext"
+      },
+      {
+        "tr": "Şerit tarayıcıdaki videonun altında durur, onunla birlikte taşınır ve ölçeklenir",
+        "en": "The bar stays below the video in your browser, moves and scales with it",
+        "de": "Die Leiste bleibt unter dem Video im Browser, wandert und skaliert mit"
+      },
+      {
+        "tr": "Programın kendi tarayıcısında altyazı önceden hazırlanır ve tam sözün söylendiği anda çıkar",
+        "en": "In the program's own browser, subtitles are prepared ahead and appear exactly when the words are spoken",
+        "de": "Im eigenen Browser des Programms werden Untertitel vorbereitet und erscheinen genau, wenn gesprochen wird"
+      },
+      {
+        "tr": "Ses kaynağı: hoparlör, kulaklık, Dante, tek bir program, mikrofon ya da line-in",
+        "en": "Audio source: speaker, headset, Dante, a single program, microphone or line-in",
+        "de": "Audioquelle: Lautsprecher, Headset, Dante, ein einzelnes Programm, Mikrofon oder Line-in"
+      },
+      {
+        "tr": "Dil öğrenenler için: farenin üstünde durduğu kelimenin o cümledeki anlamı",
+        "en": "For language learners: rest the mouse on a word to see its meaning in that sentence",
+        "de": "Für Sprachlernende: Maus auf ein Wort halten und seine Bedeutung im Satz sehen"
+      },
+      {
+        "tr": "İsterseniz kendi anahtarınızla DeepL ya da Google Gemini çevirisi; yalnız metin gönderilir, kapalı gelir",
+        "en": "Optional DeepL or Google Gemini translation with your own key; only text is sent, off by default",
+        "de": "Auf Wunsch Übersetzung mit DeepL oder Google Gemini und eigenem Schlüssel; nur Text wird gesendet, standardmäßig aus"
+      },
+      {
+        "tr": "Klavye kısayolları, Stream Deck eklentisi, teknik terim listesi ve kayıtlı ayarlar",
+        "en": "Keyboard shortcuts, Stream Deck plugin, technical term list and saved settings",
+        "de": "Tastenkürzel, Stream-Deck-Plug-in, Fachbegriffsliste und gespeicherte Einstellungen"
+      }
+    ],
+    "manual": true
+  },
+  {
+    "name": "Technoscope Deck",
+    "repo": "Technoscope-Tv/technoscope-deck",
+    "shot_light": "/assets/img/deck-acik.webp",
+    "shot_dark": "/assets/img/deck-koyu.webp",
+    "shot_light_en": "/assets/img/deck-en-acik.webp",
+    "shot_dark_en": "/assets/img/deck-en-koyu.webp",
+    "shot_light_de": "/assets/img/deck-de-acik.webp",
+    "shot_dark_de": "/assets/img/deck-de-koyu.webp",
+    "desc_tr": "Ekrandaki tuşlarla vMix'i, programları ve pencereleri yönetir. Fiziksel Stream Deck gerekmez.",
+    "desc_en": "Controls vMix, applications and windows with on-screen buttons. No Stream Deck hardware needed.",
+    "desc_de": "Steuert vMix, Programme und Fenster mit Tasten auf dem Bildschirm. Kein Stream Deck nötig.",
+    "features": [
+      {
+        "tr": "vMix tuşları (vMix'te Web Controller açık olmalı), ses çubukları ve giriş sesleri",
+        "en": "vMix buttons (Web Controller must be on in vMix), audio bars and input audio",
+        "de": "vMix-Tasten (Web Controller in vMix muss aktiv sein), Audiobalken und Eingangston"
+      },
+      {
+        "tr": "vMix Panel, Voicemeeter, Canlı Altyazı, ses cihazı, PTZ, sistem ve pencere tuşları",
+        "en": "Buttons for vMix Panel, Voicemeeter, Live Subtitles, audio devices, PTZ, system and windows",
+        "de": "Tasten für vMix Panel, Voicemeeter, Live-Untertitel, Audiogeräte, PTZ, System und Fenster"
+      },
+      {
+        "tr": "Adlandırılabilen sayfalar; sayfaya program bağlanır, program kapalıysa tek tıkla açılır",
+        "en": "Pages with names; link a page to a program and open it with one click if it is closed",
+        "de": "Seiten mit Namen; ein Programm zuordnen und mit einem Klick öffnen, wenn es geschlossen ist"
+      },
+      {
+        "tr": "4.689 hazır ikon, üç dilde arama; kendi logolarınızı ve ikon klasörlerinizi ekleyebilirsiniz",
+        "en": "4,689 built-in icons with search in three languages; add your own logos and icon folders",
+        "de": "4.689 fertige Symbole mit Suche in drei Sprachen; eigene Logos und Symbolordner hinzufügen"
+      },
+      {
+        "tr": "Stream Deck yedeğini içe aktarır; DaVinci Resolve ve AutoCAD tuşlarını klavye kısayollarına çevirir",
+        "en": "Imports a Stream Deck backup; turns DaVinci Resolve and AutoCAD keys into keyboard shortcuts",
+        "de": "Importiert ein Stream-Deck-Backup; wandelt DaVinci-Resolve- und AutoCAD-Tasten in Tastenkürzel um"
+      }
+    ],
+    "manual": false
   }
 ]

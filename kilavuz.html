@@ -82,6 +82,7 @@
   const tx = k => T[lang][k] || T.tr[k] || '';
   const tool = tools.find(t => t.repo.split('/')[1].toLowerCase() === arac);
   const pick = (o, b) => o[b ? b + '_' + lang : lang] || o[b ? b + '_tr' : 'tr'] || '';
+  const nameOf = o => pick(o, 'name') || o.name;
   const root = document.documentElement;
   const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
 
@@ -100,9 +101,9 @@
     const r = releases[tool.repo] || {};
     const dl = r.download || `https://github.com/${tool.repo}/releases/latest`;
     const fresh = r.date && (Date.now() - Date.parse(r.date)) < 7 * 864e5;
-    return `<div class="sum"><div><img class="shot l" src="${esc(tool['shot_light_' + lang] || tool.shot_light)}" alt="${esc(tool.name)}"><img class="shot d" src="${esc(tool['shot_dark_' + lang] || tool.shot_dark || tool.shot_light)}" alt="${esc(tool.name)}"></div>
+    return `<div class="sum"><div><img class="shot l" src="${esc(tool['shot_light_' + lang] || tool.shot_light)}" alt="${esc(nameOf(tool))}"><img class="shot d" src="${esc(tool['shot_dark_' + lang] || tool.shot_dark || tool.shot_light)}" alt="${esc(nameOf(tool))}"></div>
       <div><p class="lead">${esc(pick(tool, 'desc'))}</p><ul>${(tool.features || []).map(f => `<li>${esc(pick(f))}</li>`).join('')}</ul>
-      <div class="acts"><a class="btn p" href="${esc(dl)}" data-dl="${esc(tool.repo.split('/')[1].toLowerCase())}" data-name="${esc(tool.name)}">${L[lang].dl}${r.version ? ' ' + esc(r.version) : ''}</a><a class="btn" href="https://github.com/${esc(tool.repo)}">${L[lang].src}</a>${fresh ? `<span class="new">${esc(tx('newVer'))}</span>` : ''}</div></div></div>`;
+      <div class="acts"><a class="btn p" href="${esc(dl)}" data-dl="${esc(tool.repo.split('/')[1].toLowerCase())}" data-name="${esc(nameOf(tool))}">${L[lang].dl}${r.version ? ' ' + esc(r.version) : ''}</a><a class="btn" href="https://github.com/${esc(tool.repo)}">${L[lang].src}</a>${fresh ? `<span class="new">${esc(tx('newVer'))}</span>` : ''}</div></div></div>`;
   }
 
   function inline(s) {
@@ -154,7 +155,7 @@
       document.title = L[lang].title + ' · Technoscope';
       const list = tools;
       $('man').innerHTML = `<h1>${L[lang].title}</h1><p>${L[lang].choose}</p><div class="pick">` +
-        list.map(t => `<a class="btn" href="?arac=${t.repo.split('/')[1].toLowerCase()}">${esc(t.name)}</a>`).join('') + '</div>';
+        list.map(t => `<a class="btn" href="?arac=${t.repo.split('/')[1].toLowerCase()}">${esc(nameOf(t))}</a>`).join('') + '</div>';
       return;
     }
     const base = `https://raw.githubusercontent.com/${tool.repo}/main/kilavuz/`;
@@ -164,17 +165,17 @@
       if (!r.ok) throw 0;
       $('man').innerHTML = md2html(await r.text(), base);
       let h1 = $('man').querySelector('h1');
-      if (!h1) { $('man').insertAdjacentHTML('afterbegin', `<h1>${esc(tool.name)}</h1>`); h1 = $('man').querySelector('h1'); }
+      if (!h1) { $('man').insertAdjacentHTML('afterbegin', `<h1>${esc(nameOf(tool))}</h1>`); h1 = $('man').querySelector('h1'); }
       h1.insertAdjacentHTML('afterend', summary());
       document.title = h1.textContent + ' · Technoscope';
       if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
     } catch (e) {
       const gh = `https://github.com/${tool.repo}/blob/main/kilavuz/${lang}.md`;
-      document.title = tool.name + ' · Technoscope';
-      $('man').innerHTML = `<h1>${esc(tool.name)}</h1>${summary()}` + (tool.manual ? `<p>${L[lang].err} <a href="${gh}">${gh}</a></p>` : '');
+      document.title = nameOf(tool) + ' · Technoscope';
+      $('man').innerHTML = `<h1>${esc(nameOf(tool))}</h1>${summary()}` + (tool.manual ? `<p>${L[lang].err} <a href="${gh}">${gh}</a></p>` : '');
     }
     const m = profile.email_info || 'info@technoscopetv.com';
-    $('man').insertAdjacentHTML('beforeend', `<p class="fb">${esc(L[lang].mail).replace('{m}', `<a href="mailto:${esc(m)}?subject=${encodeURIComponent(tool.name)}">${esc(m)}</a>`)}</p>`);
+    $('man').insertAdjacentHTML('beforeend', `<p class="fb">${esc(L[lang].mail).replace('{m}', `<a href="mailto:${esc(m)}?subject=${encodeURIComponent(nameOf(tool))}">${esc(m)}</a>`)}</p>`);
   }
 
   $('langs').addEventListener('click', e => {
