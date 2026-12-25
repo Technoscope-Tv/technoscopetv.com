@@ -49,11 +49,11 @@
     "downloads": 15
   },
   "Technoscope-Tv/windows-toolbox": {
-    "version": "v1.10",
+    "version": "v1.15",
     "date": "2026-12-25",
-    "page": "https://github.com/Technoscope-Tv/windows-toolbox/releases/tag/v1.10",
-    "download": "https://github.com/Technoscope-Tv/windows-toolbox/releases/download/v1.10/Technoscope_Windows_Kokpit_v1.10.zip",
-    "downloads": 19
+    "page": "https://github.com/Technoscope-Tv/windows-toolbox/releases/tag/v1.15",
+    "download": "https://github.com/Technoscope-Tv/windows-toolbox/releases/download/v1.15/Technoscope_Windows_Kokpit_v1.15.zip",
+    "downloads": 24
   },
   "Technoscope-Tv/Technoscope-Tv-vmix-panel": {
     "version": "v6.45",
@@ -70,10 +70,10 @@
     "downloads": 50
   },
   "Technoscope-Tv/technoscope-deck": {
-    "version": "v1.12",
+    "version": "v1.15",
     "date": "2026-12-25",
-    "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v1.12",
-    "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v1.12/Technoscope_Deck_v1.12.zip",
-    "downloads": 24
+    "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v1.15",
+    "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v1.15/Technoscope_Deck_v1.15.zip",
+    "downloads": 28
   }
 }
