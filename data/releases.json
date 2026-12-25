@@ -49,11 +49,11 @@
     "downloads": 15
   },
   "Technoscope-Tv/windows-toolbox": {
-    "version": "v1.21",
+    "version": "v1.23",
     "date": "2026-12-25",
-    "page": "https://github.com/Technoscope-Tv/windows-toolbox/releases/tag/v1.21",
-    "download": "https://github.com/Technoscope-Tv/windows-toolbox/releases/download/v1.21/Technoscope_Windows_Kokpit_v1.21.zip",
-    "downloads": 39
+    "page": "https://github.com/Technoscope-Tv/windows-toolbox/releases/tag/v1.23",
+    "download": "https://github.com/Technoscope-Tv/windows-toolbox/releases/download/v1.23/Technoscope_Windows_Kokpit_v1.23.zip",
+    "downloads": 43
   },
   "Technoscope-Tv/Technoscope-Tv-vmix-panel": {
     "version": "v6.45",
