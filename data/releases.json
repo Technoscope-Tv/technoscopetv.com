@@ -4,7 +4,7 @@
     "date": "2026-12-25",
     "page": "https://github.com/Technoscope-Tv/ip-setup/releases/tag/v1.25",
     "download": "https://github.com/Technoscope-Tv/ip-setup/releases/download/v1.25/Technoscope_IP_Setup_v1.25.zip",
-    "downloads": 13
+    "downloads": 17
   },
   "Technoscope-Tv/dhcp-server": {
     "version": "v1.9",
@@ -18,7 +18,7 @@
     "date": "2026-12-25",
     "page": "https://github.com/Technoscope-Tv/ntp-server/releases/tag/v1.8",
     "download": "https://github.com/Technoscope-Tv/ntp-server/releases/download/v1.8/Technoscope_NTP_Server_v1.8.zip",
-    "downloads": 35
+    "downloads": 36
   },
   "Technoscope-Tv/dns-server": {
     "version": "v1.6",
@@ -39,14 +39,14 @@
     "date": "2026-12-25",
     "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-ST2110_Mv/releases/tag/v1.4",
     "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-ST2110_Mv/releases/download/v1.4/Technoscope_ST2110_Monitor_v1.4.zip",
-    "downloads": 10
+    "downloads": 11
   },
   "Technoscope-Tv/technoscope-tools-windows": {
     "version": "v1.5",
     "date": "2026-12-25",
     "page": "https://github.com/Technoscope-Tv/technoscope-tools-windows/releases/tag/v1.5",
     "download": "https://github.com/Technoscope-Tv/technoscope-tools-windows/releases/download/v1.5/Technoscope_BE_Tools_v1.5.zip",
-    "downloads": 15
+    "downloads": 17
   },
   "Technoscope-Tv/windows-toolbox": {
     "version": "v1.23",
@@ -70,10 +70,10 @@
     "downloads": 50
   },
   "Technoscope-Tv/technoscope-deck": {
-    "version": "v1.24",
+    "version": "v2.1",
     "date": "2026-12-25",
-    "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v1.24",
-    "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v1.24/Technoscope_Deck_v1.24.zip",
-    "downloads": 45
+    "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v2.1",
+    "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v2.1/Technoscope_Deck_v2.1.zip",
+    "downloads": 60
   }
 }
