@@ -4,7 +4,7 @@
     "date": "2026-12-24",
     "page": "https://github.com/Technoscope-Tv/ip-setup/releases/tag/v1.23",
     "download": "https://github.com/Technoscope-Tv/ip-setup/releases/download/v1.23/Technoscope_IP_Setup_v1.23.zip",
-    "downloads": 24
+    "downloads": 11
   },
   "Technoscope-Tv/dhcp-server": {
     "version": "v1.8",
@@ -39,21 +39,21 @@
     "date": "2026-12-24",
     "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-ST2110_Mv/releases/tag/v1.3",
     "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-ST2110_Mv/releases/download/v1.3/Technoscope_ST2110_Monitor_v1.3.zip",
-    "downloads": 7
+    "downloads": 9
   },
   "Technoscope-Tv/technoscope-tools-windows": {
-    "version": "v1.3",
-    "date": "2026-12-24",
-    "page": "https://github.com/Technoscope-Tv/technoscope-tools-windows/releases/tag/v1.3",
-    "download": "https://github.com/Technoscope-Tv/technoscope-tools-windows/releases/download/v1.3/Technoscope_Tools_v1.3.zip",
-    "downloads": 13
+    "version": "v1.4",
+    "date": "2026-12-25",
+    "page": "https://github.com/Technoscope-Tv/technoscope-tools-windows/releases/tag/v1.4",
+    "download": "https://github.com/Technoscope-Tv/technoscope-tools-windows/releases/download/v1.4/Technoscope_BE_Tools_v1.4.zip",
+    "downloads": 15
   },
   "Technoscope-Tv/windows-toolbox": {
-    "version": "v1.2",
-    "date": "2026-12-24",
-    "page": "https://github.com/Technoscope-Tv/windows-toolbox/releases/tag/v1.2",
-    "download": "https://github.com/Technoscope-Tv/windows-toolbox/releases/download/v1.2/Technoscope_Windows_Toolbox_v1.2.zip",
-    "downloads": 8
+    "version": "v1.10",
+    "date": "2026-12-25",
+    "page": "https://github.com/Technoscope-Tv/windows-toolbox/releases/tag/v1.10",
+    "download": "https://github.com/Technoscope-Tv/windows-toolbox/releases/download/v1.10/Technoscope_Windows_Kokpit_v1.10.zip",
+    "downloads": 18
   },
   "Technoscope-Tv/Technoscope-Tv-vmix-panel": {
     "version": "v6.45",
@@ -63,17 +63,17 @@
     "downloads": 337
   },
   "Technoscope-Tv/canli-altyazi": {
-    "version": "v3.9",
+    "version": "v3.10",
     "date": "2026-12-24",
-    "page": "https://github.com/Technoscope-Tv/canli-altyazi/releases/tag/v3.9",
-    "download": "https://github.com/Technoscope-Tv/canli-altyazi/releases/download/v3.9/Technoscope_Canli_Altyazi_v3.9.zip",
-    "downloads": 48
+    "page": "https://github.com/Technoscope-Tv/canli-altyazi/releases/tag/v3.10",
+    "download": "https://github.com/Technoscope-Tv/canli-altyazi/releases/download/v3.10/Technoscope_Canli_Altyazi_v3.10.zip",
+    "downloads": 50
   },
   "Technoscope-Tv/technoscope-deck": {
-    "version": "v1.8",
-    "date": "2026-12-24",
-    "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v1.8",
-    "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v1.8/Technoscope_Deck_v1.8.zip",
-    "downloads": 17
+    "version": "v1.12",
+    "date": "2026-12-25",
+    "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v1.12",
+    "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v1.12/Technoscope_Deck_v1.12.zip",
+    "downloads": 21
   }
 }
