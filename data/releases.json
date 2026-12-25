@@ -53,7 +53,7 @@
     "date": "2026-12-25",
     "page": "https://github.com/Technoscope-Tv/windows-toolbox/releases/tag/v1.10",
     "download": "https://github.com/Technoscope-Tv/windows-toolbox/releases/download/v1.10/Technoscope_Windows_Kokpit_v1.10.zip",
-    "downloads": 18
+    "downloads": 19
   },
   "Technoscope-Tv/Technoscope-Tv-vmix-panel": {
     "version": "v6.45",
@@ -74,6 +74,6 @@
     "date": "2026-12-25",
     "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v1.12",
     "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v1.12/Technoscope_Deck_v1.12.zip",
-    "downloads": 21
+    "downloads": 24
   }
 }
