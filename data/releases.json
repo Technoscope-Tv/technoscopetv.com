@@ -4,7 +4,7 @@
     "date": "2026-12-27",
     "page": "https://github.com/Technoscope-Tv/ip-setup/releases/tag/v3.0",
     "download": "https://github.com/Technoscope-Tv/ip-setup/releases/download/v3.0/Technoscope_IP_Setup_v3.0.zip",
-    "downloads": 22
+    "downloads": 23
   },
   "Technoscope-Tv/dhcp-server": {
     "version": "v3.0",
@@ -18,14 +18,14 @@
     "date": "2026-12-27",
     "page": "https://github.com/Technoscope-Tv/ntp-server/releases/tag/v3.0",
     "download": "https://github.com/Technoscope-Tv/ntp-server/releases/download/v3.0/Technoscope_NTP_Server_v3.0.zip",
-    "downloads": 40
+    "downloads": 41
   },
   "Technoscope-Tv/dns-server": {
     "version": "v3.0",
     "date": "2026-12-27",
     "page": "https://github.com/Technoscope-Tv/dns-server/releases/tag/v3.0",
     "download": "https://github.com/Technoscope-Tv/dns-server/releases/download/v3.0/Technoscope_DNS_Server_v3.0.zip",
-    "downloads": 33
+    "downloads": 34
   },
   "Technoscope-Tv/ptp-monitor": {
     "version": "v3.0",
@@ -56,11 +56,11 @@
     "downloads": 49
   },
   "Technoscope-Tv/Technoscope-Tv-vmix-panel": {
-    "version": "v10.0",
+    "version": "v12.0",
     "date": "2026-12-27",
-    "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/tag/v10.0",
-    "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/download/v10.0/Technoscope_vMix_Panel_v10.0.zip",
-    "downloads": 343
+    "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/tag/v12.0",
+    "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/download/v12.0/Technoscope_vMix_Panel_v12.0.zip",
+    "downloads": 347
   },
   "Technoscope-Tv/canli-altyazi": {
     "version": "v6.0",
@@ -74,6 +74,6 @@
     "date": "2026-12-27",
     "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v29.0",
     "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v29.0/Technoscope_Deck_v29.0.zip",
-    "downloads": 183
+    "downloads": 184
   }
 }
