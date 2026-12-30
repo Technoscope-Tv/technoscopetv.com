@@ -60,20 +60,20 @@
     "date": "2026-12-27",
     "page": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/tag/v13.0",
     "download": "https://github.com/Technoscope-Tv/Technoscope-Tv-vmix-panel/releases/download/v13.0/Technoscope_vMix_Panel_v13.0.zip",
-    "downloads": 351
+    "downloads": 353
   },
   "Technoscope-Tv/canli-altyazi": {
     "version": "v7.0",
     "date": "2026-12-27",
     "page": "https://github.com/Technoscope-Tv/canli-altyazi/releases/tag/v7.0",
     "download": "https://github.com/Technoscope-Tv/canli-altyazi/releases/download/v7.0/Technoscope_Canli_Altyazi_v7.0.zip",
-    "downloads": 57
+    "downloads": 58
   },
   "Technoscope-Tv/technoscope-deck": {
     "version": "v33.0",
     "date": "2026-12-27",
     "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v33.0",
     "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v33.0/Technoscope_Deck_v33.0.zip",
-    "downloads": 193
+    "downloads": 194
   }
 }
