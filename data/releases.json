@@ -28,11 +28,11 @@
     "downloads": 34
   },
   "Technoscope-Tv/ptp-monitor": {
-    "version": "v3.0",
-    "date": "2026-12-27",
-    "page": "https://github.com/Technoscope-Tv/ptp-monitor/releases/tag/v3.0",
-    "download": "https://github.com/Technoscope-Tv/ptp-monitor/releases/download/v3.0/Technoscope_PTP_Monitor_v3.0.zip",
-    "downloads": 29
+    "version": "v4.0",
+    "date": "2027-01-01",
+    "page": "https://github.com/Technoscope-Tv/ptp-monitor/releases/tag/v4.0",
+    "download": "https://github.com/Technoscope-Tv/ptp-monitor/releases/download/v4.0/Technoscope_PTP_Monitor_v4.0.zip",
+    "downloads": 31
   },
   "Technoscope-Tv/Technoscope-Tv-ST2110_Mv": {
     "version": "v3.0",
@@ -70,10 +70,10 @@
     "downloads": 58
   },
   "Technoscope-Tv/technoscope-deck": {
-    "version": "v36.0",
+    "version": "v41.0",
     "date": "2027-01-01",
-    "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v36.0",
-    "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v36.0/Technoscope_Deck_v36.0.zip",
-    "downloads": 199
+    "page": "https://github.com/Technoscope-Tv/technoscope-deck/releases/tag/v41.0",
+    "download": "https://github.com/Technoscope-Tv/technoscope-deck/releases/download/v41.0/Technoscope_Deck_v41.0.zip",
+    "downloads": 211
   }
 }
